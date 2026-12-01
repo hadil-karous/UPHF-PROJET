@@ -1,0 +1,20 @@
+{
+  "weather": null,
+  "traffic_density": null,
+  "sensor_configuration": null,
+  "simulation_configuration": null,
+  "sensor_type": null,
+  "sensor_range_m": null,
+  "station_id_mapping": {},
+  "coordinate_convention": "Read frame, velocity_frame and reference from each producer payload. Missing declarations stay unknown.",
+  "feature_units": {
+    "x": "m",
+    "y": "m",
+    "z": "m",
+    "vx": "m/s",
+    "vy": "m/s",
+    "speed": "m/s",
+    "distance": "m"
+  },
+  "note": "Template only. Replace nulls only with recorded run information. Verify native units before using this template for a new producer."
+}
