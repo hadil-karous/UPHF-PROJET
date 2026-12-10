@@ -1,0 +1,196 @@
+{
+  "passed": true,
+  "cpm_processed": 38,
+  "source": "A1 live attempt-02, original payloads and CSV frame provenance",
+  "object_observations": 76,
+  "a2_regression": {
+    "messages_exact": 76,
+    "evaluated_speed_results_exact": 150
+  },
+  "a3_speed_results_equal_a2": 74,
+  "technical_errors": 0,
+  "checks": [
+    {
+      "check": "direction_consistency",
+      "status": "anomaly",
+      "count": 6
+    },
+    {
+      "check": "direction_consistency",
+      "status": "non_evaluable",
+      "count": 6
+    },
+    {
+      "check": "direction_consistency",
+      "status": "passed",
+      "count": 64
+    },
+    {
+      "check": "distance_plausibility",
+      "status": "non_evaluable",
+      "count": 38
+    },
+    {
+      "check": "kalman_consistency",
+      "status": "non_evaluable",
+      "count": 38
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "anomaly",
+      "count": 2
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "non_evaluable",
+      "count": 6
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "passed",
+      "count": 68
+    },
+    {
+      "check": "speed_consistency",
+      "status": "anomaly",
+      "count": 3
+    },
+    {
+      "check": "speed_consistency",
+      "status": "non_evaluable",
+      "count": 6
+    },
+    {
+      "check": "speed_consistency",
+      "status": "passed",
+      "count": 67
+    },
+    {
+      "check": "speed_plausibility",
+      "status": "non_evaluable",
+      "count": 2
+    },
+    {
+      "check": "speed_plausibility",
+      "status": "passed",
+      "count": 74
+    },
+    {
+      "check": "temporal_order",
+      "status": "non_evaluable",
+      "count": 2
+    },
+    {
+      "check": "temporal_order",
+      "status": "passed",
+      "count": 74
+    }
+  ],
+  "reasons": [
+    {
+      "check": "direction_consistency",
+      "status": "anomaly",
+      "reason": "XY directions in degrees; shortest angular difference",
+      "count": 6
+    },
+    {
+      "check": "direction_consistency",
+      "status": "non_evaluable",
+      "reason": "current/previous velocity unavailable",
+      "count": 2
+    },
+    {
+      "check": "direction_consistency",
+      "status": "non_evaluable",
+      "reason": "no valid history; initialization",
+      "count": 2
+    },
+    {
+      "check": "direction_consistency",
+      "status": "non_evaluable",
+      "reason": "repeated measurement",
+      "count": 2
+    },
+    {
+      "check": "distance_plausibility",
+      "status": "non_evaluable",
+      "reason": "disabled: frame/sensor/confidence contract not validated",
+      "count": 38
+    },
+    {
+      "check": "kalman_consistency",
+      "status": "non_evaluable",
+      "reason": "disabled: frame/sensor/confidence contract not validated",
+      "count": 38
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "anomaly",
+      "reason": "horizontal WGS84 origin motion + ENU, metres and seconds",
+      "count": 2
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "non_evaluable",
+      "reason": "current/previous velocity unavailable",
+      "count": 2
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "non_evaluable",
+      "reason": "no valid history; initialization",
+      "count": 2
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "non_evaluable",
+      "reason": "repeated measurement",
+      "count": 2
+    },
+    {
+      "check": "speed_consistency",
+      "status": "anomaly",
+      "reason": "scalar ground-speed change with quantisation allowance",
+      "count": 3
+    },
+    {
+      "check": "speed_consistency",
+      "status": "non_evaluable",
+      "reason": "current/previous velocity unavailable",
+      "count": 2
+    },
+    {
+      "check": "speed_consistency",
+      "status": "non_evaluable",
+      "reason": "no valid history; initialization",
+      "count": 2
+    },
+    {
+      "check": "speed_consistency",
+      "status": "non_evaluable",
+      "reason": "repeated measurement",
+      "count": 2
+    },
+    {
+      "check": "speed_plausibility",
+      "status": "non_evaluable",
+      "reason": "velocity unavailable",
+      "count": 2
+    },
+    {
+      "check": "temporal_order",
+      "status": "non_evaluable",
+      "reason": "repeated measurement",
+      "count": 2
+    }
+  ],
+  "history_actions": {
+    "initialized": 2,
+    "updated": 63,
+    "rejected": 11
+  },
+  "interval_range_s": [
+    0.1,
+    0.4
+  ]
+}

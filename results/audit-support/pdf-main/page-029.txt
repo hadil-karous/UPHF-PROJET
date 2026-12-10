@@ -1,0 +1,31 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+par les n÷uds du mo dèle réseau. Un p on t de mobilité assure la cohérence géométrique
+en tre les p ositions représen tées dans CARLA et celles utilisées par SUMO.
+La couc he p erception transforme les données issues des capteurs CARLA en ob jets
+structurés. Deux mo des complémen taires son t disp onibles. Le premier rep ose sur les
+capteurs séman tiques de CARLA et fournit une p erception de référence con trôlée. Le
+second exploite les données brutes du LiD AR et de la caméra R GB, traitées resp ectiv emen t
+par P oin tPillars et un détecteur d'images, an de représen ter une p erception plus pro c he
+d'une c haîne em barquée réelle. Les ob jets obten us son t suivis dans le temps puis transmis
+aux services de génération des CPM par mémoire partagée.
+La couc he comm unication rep ose sur Artery/OMNeT++ et V anetza. Elle assure
+la génération, l'enco dage et la transmission des CAM et des CPM dans l'en vironnemen t
+V2X sim ulé. Elle in tègre égalemen t les comp osan ts nécessaires à l'exploitation des CPM
+Release 2 par le mo dule F2MD.
+La couc he middlew are regroup e les passerelles R OS 2 ( cam_bridge , v2x_alert_-
+bridge et decision_node ). Elle assure la circulation des données en tre les comp osan ts
+du framew ork et l'infrastructure exp érimen tale externe.
+Enn, le v éhicule Origin DS7, équip é d'un cub e C-ITS, constitue la partie ph ysique
+de la b oucle exp érimen tale. Ses CAM son t reçus par le framew ork p our mettre à jour un
+v éhicule fan tôme dans CARLA. Dans le sens in v erse, les informations issues des v éhicules
+sim ulés son t exp ortées v ers l'in terface du v éhicule réel.
+La section suiv an te décrit les principaux scénarios d'in teraction en tre ces comp osan ts.
+3.1.2 Scénarios d'in teraction
+Les diagrammes de séquence suiv an ts illustren t les principaux ux de données à tra v ers
+le framew ork, scénario par scénario.
+CAM du DS7 réel v ers CARLA
+Le v éhicule réel circule sur la piste et transmet en p ermanence sa p osition, sa vitesse
+et son orien tation. Le framew ork capte ces informations et les utilise p our déplacer un
+v éhicule fan tôme dans la scène sim ulée, de sorte que les en tités sim ulées p erçoiv en t le DS7
+comme l'un des leurs.
+21

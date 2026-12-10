@@ -1,0 +1,16 @@
+Chapter 1. Con texte et Dénition du Pro jet
+Figure 1.3: Illustration des mo des de comm unication V2X : V2V et V2I a v ec unités
+RSU.
+1.2.2 Messages co op ératifs normalisés par l'ETSI
+Dans le con texte europ éen des systèmes de transp ort in telligen ts co op ératifs (C-ITS,
+Co op er ative ITS ), l'ETSI dénit un ensem ble de messages normalisés p our les éc hanges
+en tre v éhicules et infrastructure. Deux d'en tre eux son t au c÷ur du présen t pro jet :
+ les CAM ( Co op er ative A war eness Messages , ETSI EN 302 637-2), émis p ério diquemen t
+par c haque v éhicule et transmettan t son état cinématique (p osition, vitesse, cap),
+assuran t ainsi la conscience co op érativ e en tre v éhicules v oisins.
+Figure 1.4: Cas d'usage des CAM : a v ertissemen t de danger dans un virage masqué.
+Exemple d'usage : Comme l'illustre la gure 1.4, un v éhicule souhaite dépasser un
+camion mais sa visibilité est blo quée. Un v éhicule arriv an t en sens in v erse émet des
+CAM que le v éhicule suiv eur reçoit, lui p ermettan t de détecter le risque de collision
+sans ligne de vue directe.
+5

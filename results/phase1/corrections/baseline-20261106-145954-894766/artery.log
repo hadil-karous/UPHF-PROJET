@@ -1,0 +1,163 @@
+OMNeT++ Discrete Event Simulation  (C) 1992-2019 Andras Varga, OpenSim Ltd.
+Version: 5.6.2, build: internal, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from /artery/src:  153
+Loading NED files from /artery/extern/veins/src/veins:  43
+Loading NED files from /artery/extern/inet/src:  670
+
+Preparing for running configuration General, run #0...
+Assigned runID=General-0-20261106-15:00:02-607
+Setting up network "artery.envmod.World"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.1e-05s (0m 00s)  0% completed  (0% total)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 24   present: 24   in FES: 6
+CarlaCaService initialized, shm=/dev/shm/agent_0
+CamUdpExportService initialized
+CarlaPerceptionService initialized, perceived=/dev/shm/perceived_0
+CarlaCaService initialized, shm=/dev/shm/agent_1
+CamUdpExportService initialized
+CarlaPerceptionService initialized, perceived=/dev/shm/perceived_1
+CarlaCaService initialized, shm=/dev/shm/agent_2
+CamUdpExportService initialized
+CarlaPerceptionService initialized, perceived=/dev/shm/perceived_2
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476490274
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476512824
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476535867
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.179753460526 elapsed=0.129753460526 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9603
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.179753460526
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.197766511166 elapsed=0.147766511166 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9604
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.197766511166
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.234725173726 elapsed=0.184725173726 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9602
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.234725173726
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476490354
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476512908
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476535953
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.279753460526 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9603
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.279753460526
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.297766511166 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9604
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.297766511166
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.334725173726 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9602
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.334725173726
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.359476490478
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.359476513038
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.35947653609
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.379753460526 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9603
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.379753460526
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.397766511166 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9604
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.397766511166
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.434725173726 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9602
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.434725173726
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.459476490632
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.4594765132
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.459476536276
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.479753460526 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9603
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.479753460526
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.497766511166 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9604
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.497766511166
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.534725173726 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9602
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.534725173726
+** Event #512   t=0.545005220476   Elapsed: 2.18018s (0m 02s)  77% completed  (77% total)
+     Speed:     ev/sec=235.302   simsec/sec=0.249983   ev/simsec=941.275
+     Messages:  created: 487   present: 83   in FES: 13
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476490787
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476513371
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476536511
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.579753460526 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9603
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.579753460526
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.597766511166 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9604
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.597766511166
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.634725173726 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9602
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.634725173726
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476490944
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476513553
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476536796
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.679753460526 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9603
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.679753460526
+CarlaCaService: failed to read shm
+CarlaPerceptionService::trigger called at 0.697766511166 elapsed=0.1 maxInterval=0.1
+PacketCapture: CPM 138 bytes -> UDP 9604
+CarlaPerceptionService: sent CPM with 2 CARLA objects at 0.697766511166
+** Event #734   t=0.7   Elapsed: 2.38298s (0m 02s)  100% completed  (100% total)
+     Speed:     ev/sec=1089.77   simsec/sec=0.764293   ev/simsec=1425.85
+     Messages:  created: 662   present: 86   in FES: 14
+
+<!> Simulation time limit reached -- at t=0.7s, event #734
+
+Calling finish() at end of Run #0...
+[INFO]	Radio signal arrival computation count = 69
+[INFO]	Transmission count = 23
+[INFO]	Radio frame send count = 69
+[INFO]	Reception computation count = 69
+[INFO]	Interference computation count = 234
+[INFO]	Reception decision computation count = 69
+[INFO]	Listening decision computation count = 96
+[INFO]	Reception cache hit = 85.7143 %
+[INFO]	Interference cache hit = 66.6667 %
+[INFO]	Noise cache hit = 0 %
+[INFO]	SNIR cache hit = 50 %
+[INFO]	Reception decision cache hit = 50 %
+[INFO]	Reception result cache hit = 0 %
+
+End.

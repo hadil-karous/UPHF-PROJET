@@ -60,3 +60,6 @@ credentials*
 # Node.js (dashboard web v2x_apps)
 node_modules/
 dist/
+
+# Local simulation libraries
+/results/**/*.so

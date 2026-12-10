@@ -1,0 +1,7 @@
+{
+  "state": "failed",
+  "source": "live_acquisition",
+  "created_utc": "2026-11-09T10:52:18.385778+00:00",
+  "passed": false,
+  "error": "CalledProcessError(1, ['C:\\\\Python38\\\\python.exe', 'scripts/cpm/live_run.py', '--case', 'a4-live-20261109-003', '--phase', 'phase4', '--f2md'])"
+}

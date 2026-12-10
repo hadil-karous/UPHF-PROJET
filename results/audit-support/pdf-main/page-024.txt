@@ -1,0 +1,34 @@
+Chapter 2. F ondemen ts théoriques
+T able 2.1: P érimètre normatif ETSI reten u dans le framew ork ExFMD-CP .
+Élémen t Sp écication Release Utilisation dans ExFMD-
+CP
+Arc hitecture ITS ETSI
+EN 302 665 V1.1.1So cle
+arc hitecturalDénition des couc hes
+A c c ess , T r ansp ort &
+Network , F acilities et
+Applic ations .
+CAM ETSI EN 302 637-
+2So cle C-ITS
+historique /
+Release 1Éc hange de l'état
+cinématique des v éhicules
+et in tégration du v éhicule
+réel dans le scénario de
+co-sim ulation.
+CPM ETSI
+TS 103 324 V2.1.1Release 2 Génération, enco dage et
+transmission des messages
+de p erception collectiv e à
+partir des ob jets détectés
+dans CARLA.
+Compatibilité
+détectionReprésen tation
+CPM an térieure
+de F2MDAn térieure
+à Release 2Con v ersion des informations
+CPM Release 2 v ers le format
+attendu par le mo dule de
+détection, sans mo dier son
+c÷ur algorithmique.
+16

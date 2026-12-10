@@ -1,0 +1,23 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+/carla/hero/perceived_objects et écrits dans /dev/shm/perceived_hero p our être
+consommés par le CarlaPerceptionService .
+3.2.4 Services de comm unication V2X
+Génération des CAM
+Les messages CAM son t générés par CarlaCaService , comp osan t in tégré dans l'en vironnemen t
+Artery utilisé par ExFMD-CP , qui lit les p ositions des v éhicules depuis la mémoire
+partagée et les diuse conformémen t à la norme ETSI EN 302 637-2.
+Figure 3.9: Pip eline de génération des messages CAM.
+La gure 3.9 illustre le pip eline complet, depuis la lecture de la mémoire partagée
+jusqu'à l'émission sur le canal ITS-G5.
+CarlaCaService lit /dev/shm/agent_N à c haque cycle. Il en extrait la p osition, la
+vitesse et le cap du v éhicule, puis v érie si les règles de génération ETSI son t satisfaites
+: la génération d'un nouv eau CAM dép end des v ariations de l'état cinématique et des
+con train tes temp orelles congurées dans le service. Dans la conguration reten ue, les
+seuils appliqués incluen t notammen t une v ariation de vitesse de 0,5 m/s et une v ariation
+de cap de 4 ° . Cette logique évite la congestion du canal en limitan t les émissions aux
+instan ts où l'état du v éhicule a réellemen t év olué.
+Le CAM construit est enco dé en ASN.1 UPER par V anetza, puis transmis à la couc he
+GeoNet w orking qui le route via BTP et l'émet sur le canal ITS-G5. Le CamUdpExportService
+exp orte en parallèle les messages reçus sur UDP 9201, p ermettan t à cam_bridge de les
+consommer via R OS 2.
+30

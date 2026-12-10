@@ -1,0 +1,16 @@
+***Starting server on port 8813 ***
+Loading net-file from '/repo/cosimulation/sumo-integration/carla/Co-Simulation/Sumo/examples/uphf_piste/uphf_piste.net.xml' ... done (16ms).
+Loading done.
+Simulation version 1.19.0 started with time: 0.00.
+Simulation ended at time: 0.70
+Reason: TraCI requested termination.
+Performance: 
+ Duration: 0.68s
+ TraCI-Duration: 0.63s
+ Real time factor: 1.0279
+ UPS: 61.674009
+Vehicles: 
+ Inserted: 3
+ Running: 3
+ Waiting: 0
+

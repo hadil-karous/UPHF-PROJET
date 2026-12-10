@@ -1,0 +1,155 @@
+555a4f2d9000-555a4f2da000 r--p 00000000 08:30 230417                     /omnetpp/bin/opp_run
+555a4f2da000-555a4f2db000 r-xp 00001000 08:30 230417                     /omnetpp/bin/opp_run
+555a4f2db000-555a4f2dc000 r--p 00002000 08:30 230417                     /omnetpp/bin/opp_run
+555a4f2dc000-555a4f2dd000 r--p 00002000 08:30 230417                     /omnetpp/bin/opp_run
+555a4f2dd000-555a4f2de000 rw-p 00003000 08:30 230417                     /omnetpp/bin/opp_run
+555a5ec83000-555a5ed28000 rw-p 00000000 00:00 0                          [heap]
+7f32d827e000-7f32d82ec000 r--p 00000000 00:54 1125899917493491           /evidence/a3-20261108-182931/build/libartery_F2MD.so
+7f32d82ec000-7f32d8417000 r-xp 0006e000 00:54 1125899917493491           /evidence/a3-20261108-182931/build/libartery_F2MD.so
+7f32d8417000-7f32d844b000 r--p 00199000 00:54 1125899917493491           /evidence/a3-20261108-182931/build/libartery_F2MD.so
+7f32d844b000-7f32d844c000 ---p 001cd000 00:54 1125899917493491           /evidence/a3-20261108-182931/build/libartery_F2MD.so
+7f32d844c000-7f32d8456000 rw-p 001cd000 00:54 1125899917493491           /evidence/a3-20261108-182931/build/libartery_F2MD.so
+7f32d8456000-7f32d8dab000 rw-p 00000000 00:00 0 
+7f32d8dab000-7f32d8daf000 r--p 00000000 08:30 116117                     /usr/lib/x86_64-linux-gnu/libudev.so.1.7.2
+7f32d8daf000-7f32d8dc9000 r-xp 00004000 08:30 116117                     /usr/lib/x86_64-linux-gnu/libudev.so.1.7.2
+7f32d8dc9000-7f32d8dd2000 r--p 0001e000 08:30 116117                     /usr/lib/x86_64-linux-gnu/libudev.so.1.7.2
+7f32d8dd2000-7f32d8dd3000 ---p 00027000 08:30 116117                     /usr/lib/x86_64-linux-gnu/libudev.so.1.7.2
+7f32d8dd3000-7f32d8dd4000 r--p 00027000 08:30 116117                     /usr/lib/x86_64-linux-gnu/libudev.so.1.7.2
+7f32d8dd4000-7f32d8dd5000 rw-p 00028000 08:30 116117                     /usr/lib/x86_64-linux-gnu/libudev.so.1.7.2
+7f32d8dd5000-7f32d8dd7000 rw-p 00000000 00:00 0 
+7f32d8dd7000-7f32d8dd8000 r--p 00000000 08:30 203889                     /usr/lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7.0.1
+7f32d8dd8000-7f32d8dd9000 r-xp 00001000 08:30 203889                     /usr/lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7.0.1
+7f32d8dd9000-7f32d8dda000 r--p 00002000 08:30 203889                     /usr/lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7.0.1
+7f32d8dda000-7f32d8ddb000 r--p 00002000 08:30 203889                     /usr/lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7.0.1
+7f32d8ddb000-7f32d8ddc000 rw-p 00003000 08:30 203889                     /usr/lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7.0.1
+7f32d8ddc000-7f32d8de4000 r--p 00000000 08:30 203877                     /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7.0.1
+7f32d8de4000-7f32d8e02000 r-xp 00008000 08:30 203877                     /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7.0.1
+7f32d8e02000-7f32d8e0e000 r--p 00026000 08:30 203877                     /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7.0.1
+7f32d8e0e000-7f32d8e0f000 ---p 00032000 08:30 203877                     /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7.0.1
+7f32d8e0f000-7f32d8e10000 r--p 00032000 08:30 203877                     /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7.0.1
+7f32d8e10000-7f32d8e11000 rw-p 00033000 08:30 203877                     /usr/lib/x86_64-linux-gnu/libevent_core-2.1.so.7.0.1
+7f32d8e11000-7f32d8e12000 r--p 00000000 08:30 204042                     /usr/lib/x86_64-linux-gnu/libicudata.so.70.1
+7f32d8e12000-7f32d8e13000 r-xp 00001000 08:30 204042                     /usr/lib/x86_64-linux-gnu/libicudata.so.70.1
+7f32d8e13000-7f32daa2d000 r--p 00002000 08:30 204042                     /usr/lib/x86_64-linux-gnu/libicudata.so.70.1
+7f32daa2d000-7f32daa2e000 r--p 01c1b000 08:30 204042                     /usr/lib/x86_64-linux-gnu/libicudata.so.70.1
+7f32daa2e000-7f32daa2f000 rw-p 01c1c000 08:30 204042                     /usr/lib/x86_64-linux-gnu/libicudata.so.70.1
+7f32daa2f000-7f32daa35000 r--p 00000000 08:30 204018                     /usr/lib/x86_64-linux-gnu/libhwloc.so.15.5.2
+7f32daa35000-7f32daa76000 r-xp 00006000 08:30 204018                     /usr/lib/x86_64-linux-gnu/libhwloc.so.15.5.2
+7f32daa76000-7f32daa89000 r--p 00047000 08:30 204018                     /usr/lib/x86_64-linux-gnu/libhwloc.so.15.5.2
+7f32daa89000-7f32daa8a000 r--p 00059000 08:30 204018                     /usr/lib/x86_64-linux-gnu/libhwloc.so.15.5.2
+7f32daa8a000-7f32daa8b000 rw-p 0005a000 08:30 204018                     /usr/lib/x86_64-linux-gnu/libhwloc.so.15.5.2
+7f32daa8b000-7f32daaa2000 r--p 00000000 08:30 204264                     /usr/lib/x86_64-linux-gnu/libopen-rte.so.40.30.2
+7f32daaa2000-7f32dab21000 r-xp 00017000 08:30 204264                     /usr/lib/x86_64-linux-gnu/libopen-rte.so.40.30.2
+7f32dab21000-7f32dab40000 r--p 00096000 08:30 204264                     /usr/lib/x86_64-linux-gnu/libopen-rte.so.40.30.2
+7f32dab40000-7f32dab41000 ---p 000b5000 08:30 204264                     /usr/lib/x86_64-linux-gnu/libopen-rte.so.40.30.2
+7f32dab41000-7f32dab42000 r--p 000b5000 08:30 204264                     /usr/lib/x86_64-linux-gnu/libopen-rte.so.40.30.2
+7f32dab42000-7f32dab46000 rw-p 000b6000 08:30 204264                     /usr/lib/x86_64-linux-gnu/libopen-rte.so.40.30.2
+7f32dab46000-7f32dab4a000 rw-p 00000000 00:00 0 
+7f32dab4a000-7f32dab67000 r--p 00000000 08:30 204261                     /usr/lib/x86_64-linux-gnu/libopen-pal.so.40.30.2
+7f32dab67000-7f32dabcd000 r-xp 0001d000 08:30 204261                     /usr/lib/x86_64-linux-gnu/libopen-pal.so.40.30.2
+7f32dabcd000-7f32dabed000 r--p 00083000 08:30 204261                     /usr/lib/x86_64-linux-gnu/libopen-pal.so.40.30.2
+7f32dabed000-7f32dabee000 ---p 000a3000 08:30 204261                     /usr/lib/x86_64-linux-gnu/libopen-pal.so.40.30.2
+7f32dabee000-7f32dabf1000 r--p 000a3000 08:30 204261                     /usr/lib/x86_64-linux-gnu/libopen-pal.so.40.30.2
+7f32dabf1000-7f32dabf6000 rw-p 000a6000 08:30 204261                     /usr/lib/x86_64-linux-gnu/libopen-pal.so.40.30.2
+7f32dabf6000-7f32dabfd000 rw-p 00000000 00:00 0 
+7f32dabfd000-7f32dac00000 r--p 00000000 08:30 116046                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.5
+7f32dac00000-7f32dac1b000 r-xp 00003000 08:30 116046                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.5
+7f32dac1b000-7f32dac26000 r--p 0001e000 08:30 116046                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.5
+7f32dac26000-7f32dac27000 r--p 00028000 08:30 116046                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.5
+7f32dac27000-7f32dac28000 rw-p 00029000 08:30 116046                     /usr/lib/x86_64-linux-gnu/liblzma.so.5.2.5
+7f32dac28000-7f32dac2a000 r--p 00000000 08:30 116126                     /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f32dac2a000-7f32dac3b000 r-xp 00002000 08:30 116126                     /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f32dac3b000-7f32dac41000 r--p 00013000 08:30 116126                     /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f32dac41000-7f32dac42000 ---p 00019000 08:30 116126                     /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f32dac42000-7f32dac43000 r--p 00019000 08:30 116126                     /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f32dac43000-7f32dac44000 rw-p 0001a000 08:30 116126                     /usr/lib/x86_64-linux-gnu/libz.so.1.2.11
+7f32dac44000-7f32dacaa000 r--p 00000000 08:30 204062                     /usr/lib/x86_64-linux-gnu/libicuuc.so.70.1
+7f32dacaa000-7f32dad9d000 r-xp 00066000 08:30 204062                     /usr/lib/x86_64-linux-gnu/libicuuc.so.70.1
+7f32dad9d000-7f32dae29000 r--p 00159000 08:30 204062                     /usr/lib/x86_64-linux-gnu/libicuuc.so.70.1
+7f32dae29000-7f32dae3c000 r--p 001e4000 08:30 204062                     /usr/lib/x86_64-linux-gnu/libicuuc.so.70.1
+7f32dae3c000-7f32dae3d000 rw-p 001f7000 08:30 204062                     /usr/lib/x86_64-linux-gnu/libicuuc.so.70.1
+7f32dae3d000-7f32dae3f000 rw-p 00000000 00:00 0 
+7f32dae3f000-7f32dae66000 r--p 00000000 08:30 204189                     /usr/lib/x86_64-linux-gnu/libmpi.so.40.30.2
+7f32dae66000-7f32daf29000 r-xp 00027000 08:30 204189                     /usr/lib/x86_64-linux-gnu/libmpi.so.40.30.2
+7f32daf29000-7f32daf52000 r--p 000ea000 08:30 204189                     /usr/lib/x86_64-linux-gnu/libmpi.so.40.30.2
+7f32daf52000-7f32daf54000 r--p 00112000 08:30 204189                     /usr/lib/x86_64-linux-gnu/libmpi.so.40.30.2
+7f32daf54000-7f32daf65000 rw-p 00114000 08:30 204189                     /usr/lib/x86_64-linux-gnu/libmpi.so.40.30.2
+7f32daf65000-7f32daf78000 rw-p 00000000 00:00 0 
+7f32daf78000-7f32daf83000 r--p 00000000 08:30 204192                     /usr/lib/x86_64-linux-gnu/libmpi_cxx.so.40.30.1
+7f32daf83000-7f32daf8b000 r-xp 0000b000 08:30 204192                     /usr/lib/x86_64-linux-gnu/libmpi_cxx.so.40.30.1
+7f32daf8b000-7f32daf8e000 r--p 00013000 08:30 204192                     /usr/lib/x86_64-linux-gnu/libmpi_cxx.so.40.30.1
+7f32daf8e000-7f32daf8f000 ---p 00016000 08:30 204192                     /usr/lib/x86_64-linux-gnu/libmpi_cxx.so.40.30.1
+7f32daf8f000-7f32daf91000 r--p 00016000 08:30 204192                     /usr/lib/x86_64-linux-gnu/libmpi_cxx.so.40.30.1
+7f32daf91000-7f32daf92000 rw-p 00018000 08:30 204192                     /usr/lib/x86_64-linux-gnu/libmpi_cxx.so.40.30.1
+7f32daf92000-7f32dafba000 r--p 00000000 08:30 115995                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f32dafba000-7f32db14f000 r-xp 00028000 08:30 115995                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f32db14f000-7f32db1a7000 r--p 001bd000 08:30 115995                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f32db1a7000-7f32db1a8000 ---p 00215000 08:30 115995                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f32db1a8000-7f32db1ac000 r--p 00215000 08:30 115995                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f32db1ac000-7f32db1ae000 rw-p 00219000 08:30 115995                     /usr/lib/x86_64-linux-gnu/libc.so.6
+7f32db1ae000-7f32db1bb000 rw-p 00000000 00:00 0 
+7f32db1bb000-7f32db1be000 r--p 00000000 08:30 116020                     /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f32db1be000-7f32db1d5000 r-xp 00003000 08:30 116020                     /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f32db1d5000-7f32db1d9000 r--p 0001a000 08:30 116020                     /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f32db1d9000-7f32db1da000 r--p 0001d000 08:30 116020                     /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f32db1da000-7f32db1db000 rw-p 0001e000 08:30 116020                     /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7f32db1db000-7f32db1e9000 r--p 00000000 08:30 116047                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7f32db1e9000-7f32db265000 r-xp 0000e000 08:30 116047                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7f32db265000-7f32db2c0000 r--p 0008a000 08:30 116047                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7f32db2c0000-7f32db2c1000 r--p 000e4000 08:30 116047                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7f32db2c1000-7f32db2c2000 rw-p 000e5000 08:30 116047                     /usr/lib/x86_64-linux-gnu/libm.so.6
+7f32db2c2000-7f32db35c000 r--p 00000000 08:30 116104                     /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f32db35c000-7f32db46d000 r-xp 0009a000 08:30 116104                     /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f32db46d000-7f32db4dc000 r--p 001ab000 08:30 116104                     /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f32db4dc000-7f32db4dd000 ---p 0021a000 08:30 116104                     /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f32db4dd000-7f32db4e8000 r--p 0021a000 08:30 116104                     /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f32db4e8000-7f32db4eb000 rw-p 00225000 08:30 116104                     /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30
+7f32db4eb000-7f32db4ee000 rw-p 00000000 00:00 0 
+7f32db4ee000-7f32db51d000 r--p 00000000 08:30 204560                     /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.13
+7f32db51d000-7f32db670000 r-xp 0002f000 08:30 204560                     /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.13
+7f32db670000-7f32db6c4000 r--p 00182000 08:30 204560                     /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.13
+7f32db6c4000-7f32db6c5000 ---p 001d6000 08:30 204560                     /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.13
+7f32db6c5000-7f32db6ce000 r--p 001d6000 08:30 204560                     /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.13
+7f32db6ce000-7f32db6cf000 rw-p 001df000 08:30 204560                     /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.13
+7f32db6cf000-7f32db6d2000 rw-p 00000000 00:00 0 
+7f32db6dc000-7f32db6f9000 r--p 00000000 08:30 230431                     /omnetpp/lib/liboppcommon.so
+7f32db6f9000-7f32db80e000 r-xp 0001d000 08:30 230431                     /omnetpp/lib/liboppcommon.so
+7f32db80e000-7f32db835000 r--p 00132000 08:30 230431                     /omnetpp/lib/liboppcommon.so
+7f32db835000-7f32db836000 ---p 00159000 08:30 230431                     /omnetpp/lib/liboppcommon.so
+7f32db836000-7f32db838000 r--p 00159000 08:30 230431                     /omnetpp/lib/liboppcommon.so
+7f32db838000-7f32db83c000 rw-p 0015b000 08:30 230431                     /omnetpp/lib/liboppcommon.so
+7f32db83c000-7f32db83d000 rw-p 00000000 00:00 0 
+7f32db83d000-7f32db887000 r--p 00000000 08:30 230436                     /omnetpp/lib/liboppnedxml.so
+7f32db887000-7f32db936000 r-xp 0004a000 08:30 230436                     /omnetpp/lib/liboppnedxml.so
+7f32db936000-7f32db973000 r--p 000f9000 08:30 230436                     /omnetpp/lib/liboppnedxml.so
+7f32db973000-7f32db97a000 r--p 00135000 08:30 230436                     /omnetpp/lib/liboppnedxml.so
+7f32db97a000-7f32db97c000 rw-p 0013c000 08:30 230436                     /omnetpp/lib/liboppnedxml.so
+7f32db97c000-7f32db97e000 rw-p 00000000 00:00 0 
+7f32db97e000-7f32dbae3000 r--p 00000000 08:30 230438                     /omnetpp/lib/liboppsim.so
+7f32dbae3000-7f32dbc8a000 r-xp 00165000 08:30 230438                     /omnetpp/lib/liboppsim.so
+7f32dbc8a000-7f32dbd2d000 r--p 0030c000 08:30 230438                     /omnetpp/lib/liboppsim.so
+7f32dbd2d000-7f32dbd2e000 ---p 003af000 08:30 230438                     /omnetpp/lib/liboppsim.so
+7f32dbd2e000-7f32dbd5e000 r--p 003af000 08:30 230438                     /omnetpp/lib/liboppsim.so
+7f32dbd5e000-7f32dbd66000 rw-p 003df000 08:30 230438                     /omnetpp/lib/liboppsim.so
+7f32dbd66000-7f32dbd6e000 rw-p 00000000 00:00 0 
+7f32dbd6e000-7f32dbd9d000 r--p 00000000 08:30 230432                     /omnetpp/lib/liboppenvir.so
+7f32dbd9d000-7f32dbe18000 r-xp 0002f000 08:30 230432                     /omnetpp/lib/liboppenvir.so
+7f32dbe18000-7f32dbe38000 r--p 000aa000 08:30 230432                     /omnetpp/lib/liboppenvir.so
+7f32dbe38000-7f32dbe39000 ---p 000ca000 08:30 230432                     /omnetpp/lib/liboppenvir.so
+7f32dbe39000-7f32dbe3c000 r--p 000ca000 08:30 230432                     /omnetpp/lib/liboppenvir.so
+7f32dbe3c000-7f32dbe3e000 rw-p 000cd000 08:30 230432                     /omnetpp/lib/liboppenvir.so
+7f32dbe3e000-7f32dbe3f000 rw-p 00000000 00:00 0 
+7f32dbe3f000-7f32dbe48000 r--p 00000000 08:30 230430                     /omnetpp/lib/liboppcmdenv.so
+7f32dbe48000-7f32dbe50000 r-xp 00009000 08:30 230430                     /omnetpp/lib/liboppcmdenv.so
+7f32dbe50000-7f32dbe54000 r--p 00011000 08:30 230430                     /omnetpp/lib/liboppcmdenv.so
+7f32dbe54000-7f32dbe55000 r--p 00014000 08:30 230430                     /omnetpp/lib/liboppcmdenv.so
+7f32dbe55000-7f32dbe56000 rw-p 00015000 08:30 230430                     /omnetpp/lib/liboppcmdenv.so
+7f32dbe56000-7f32dbe58000 rw-p 00000000 00:00 0 
+7f32dbe58000-7f32dbe5a000 r--p 00000000 08:30 115977                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f32dbe5a000-7f32dbe84000 r-xp 00002000 08:30 115977                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f32dbe84000-7f32dbe8f000 r--p 0002c000 08:30 115977                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f32dbe90000-7f32dbe92000 r--p 00037000 08:30 115977                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f32dbe92000-7f32dbe94000 rw-p 00039000 08:30 115977                     /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fffaf511000-7fffaf532000 rw-p 00000000 00:00 0                          [stack]
+7fffaf5c5000-7fffaf5c9000 r--p 00000000 00:00 0                          [vvar]
+7fffaf5c9000-7fffaf5cb000 r-xp 00000000 00:00 0                          [vdso]

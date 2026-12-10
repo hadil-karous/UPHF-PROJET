@@ -1,0 +1,35 @@
+Liste des Abréviations
+ASN.1 Abstract Syn tax Notation One
+BTP Basic T ransp ort Proto col
+CAM Co op erativ e A w areness Message
+C-ITS Co op erativ e In telligen t T ransp ort Systems
+CPM Collectiv e P erception Message
+C-V2X Cellular V ehicle-to-Ev erything
+DCC Decen tralized Congestion Con trol
+DDS Data Distribution Service
+DENM Decen tralized En vironmen tal Notication Message
+ETSI Europ ean T elecomm unications Standards Institute
+F2MD F ramew ork for Misb eha vior Detection
+FPR F alse P ositiv e Rate
+GNSS Global Na vigation Satellite System
+ITS In telligen t T ransp ort Systems
+ITS-G5 ITS op erating in the 5 GHz frequency band
+JSON Ja v aScript Ob ject Notation
+LDM Lo cal Dynamic Map
+LiD AR Ligh t Detection And Ranging
+OBU On-Board Unit
+OSM Op enStreetMap
+PKI Public Key Infrastructure
+QoS Qualit y of Service
+R OS 2 Rob ot Op erating System 2
+RSU Road-Side Unit
+SHM Shared Memory
+SUMO Sim ulation of Urban Mobilit y
+TPR T rue P ositiv e Rate
+T raCI T rac Con trol In terface
+UE4 Unreal Engine 4
+UML Unied Mo deling Language
+UPER Unaligned P ac k ed Enco ding Rules
+V2X V ehicle-to-Ev erything
+W GS84 W orld Geo detic System 1984
+vii

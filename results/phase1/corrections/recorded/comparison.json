@@ -1,0 +1,3921 @@
+{
+  "packets": 38,
+  "r2_valid": 38,
+  "legacy_failures": 38,
+  "results": [
+    {
+      "index": 0,
+      "payload_sha256": "ca3c61d0a481d20408d6c289f23767bca5f161800fc59b1b13ff13d65e67c1be",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.0,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.2,
+              "y_m": -0.48,
+              "z_m": -1.57
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.0,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.31,
+              "y_m": -0.83,
+              "z_m": -1.47
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184295,
+            "longitude": 3.5104363
+          },
+          "reference_time_ms": 448538400234,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.203563690185547,
+            "y": -0.4855756163597107,
+            "z": -1.5710573196411133,
+            "vx": 0.0,
+            "vy": 0.0,
+            "distance": 5.226170563330338,
+            "velocity": 0.0,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 1
+          },
+          {
+            "x": 13.31439208984375,
+            "y": -0.8376717567443848,
+            "z": -1.4732718467712402,
+            "vx": 0.0,
+            "vy": 0.0,
+            "distance": 13.340717023239083,
+            "velocity": 0.0,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 1
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00012193369026981686,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 1,
+      "payload_sha256": "eb8a6345161f45ce99de3d3aae5a5dc5aa9742127fe255f89f6de90fd478b13d",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.6,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.18,
+              "y_m": -0.15,
+              "z_m": -1.55
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.06,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.05,
+              "y_m": -0.32,
+              "z_m": -1.44
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184293,
+            "longitude": 3.5104362
+          },
+          "reference_time_ms": 448538400334,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.186542514243843,
+            "y": -0.15969139432111124,
+            "z": -1.559567381214197,
+            "vx": 0.0317700268169283,
+            "vy": -0.607602609438019,
+            "distance": 5.189000346259293,
+            "velocity": 0.6084326302885458,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 3
+          },
+          {
+            "x": 13.055778908170273,
+            "y": -0.3278011672717098,
+            "z": -1.447262791157627,
+            "vx": 0.4823775961263075,
+            "vy": -0.9506473264982715,
+            "distance": 13.059893433879484,
+            "velocity": 1.0660293075816003,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 3
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00023098160695980287,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 2,
+      "payload_sha256": "24bab6dfbdea1d57ae2fb7d9a1a0b07e39eae6dcf7d66662fbf9b0bb9dc170aa",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.65,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.18,
+              "y_m": -0.22,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.14,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.1,
+              "y_m": -0.42,
+              "z_m": -1.45
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184291,
+            "longitude": 3.510436
+          },
+          "reference_time_ms": 448538400434,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.189953836818832,
+            "y": -0.2240154644576991,
+            "z": -1.5618528734642327,
+            "vx": 0.034158736953682364,
+            "vy": -0.6513100520624162,
+            "distance": 5.194786208943224,
+            "velocity": 0.6522051849133201,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 5
+          },
+          {
+            "x": 13.10728789304435,
+            "y": -0.42845566823148823,
+            "z": -1.4524544165643682,
+            "vx": 0.5180224099470395,
+            "vy": -1.019067249856498,
+            "distance": 13.114288778686655,
+            "velocity": 1.1431733363481782,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 5
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00023981453249388864,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 3,
+      "payload_sha256": "ab3de12a210aa06ea8b1be99e4774021a28a7f2ea23db2200733769481506c67",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.46,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.19,
+              "y_m": -0.23,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.82,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.11,
+              "y_m": -0.43,
+              "z_m": -1.45
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184287,
+            "longitude": 3.5104359
+          },
+          "reference_time_ms": 448538400534,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.189953836818832,
+            "y": -0.2240154644576991,
+            "z": -1.5618528734642327,
+            "vx": 0.034158736953682364,
+            "vy": -0.6513100520624162,
+            "distance": 5.194786208943224,
+            "velocity": 0.6522051849133201,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 5
+          },
+          {
+            "x": 13.10728789304435,
+            "y": -0.42845566823148823,
+            "z": -1.4524544165643682,
+            "vx": 0.5180224099470395,
+            "vy": -1.019067249856498,
+            "distance": 13.114288778686655,
+            "velocity": 1.1431733363481782,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 5
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 4.555728144647069e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 4,
+      "payload_sha256": "7b87611c94e376c20c2961428769e4e0f6beb87b128397dadf833b9da1055c70",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.33,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.19,
+              "y_m": -0.22,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.58,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.11,
+              "y_m": -0.42,
+              "z_m": -1.45
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184282,
+            "longitude": 3.5104357
+          },
+          "reference_time_ms": 448538400634,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.190944568594995,
+            "y": -0.22215868544648423,
+            "z": -1.5621502740506492,
+            "vx": 0.01906717834253695,
+            "vy": -0.33311526902811156,
+            "distance": 5.195696295564742,
+            "velocity": 0.3336605157186227,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 9
+          },
+          {
+            "x": 13.112930495164779,
+            "y": -0.42570465596210166,
+            "z": -1.4531830607681762,
+            "vx": 0.275403402470828,
+            "vy": -0.5214481753119481,
+            "distance": 13.119838818565198,
+            "velocity": 0.5897077527289843,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 9
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 4.668303424425135e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 5,
+      "payload_sha256": "e113f073bb73cd9278223479de75b4a30dd5dfd44ff95442fc57b40b2f389c60",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.25,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.19,
+              "y_m": -0.21,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.45,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.11,
+              "y_m": -0.41,
+              "z_m": -1.45
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184278,
+            "longitude": 3.5104355
+          },
+          "reference_time_ms": 448538400734,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.1929174232930135,
+            "y": -0.21291333393189715,
+            "z": -1.562644831229274,
+            "vx": 0.01754225650117388,
+            "vy": -0.25230053879148634,
+            "distance": 5.197280390060377,
+            "velocity": 0.25290965311278113,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 11
+          },
+          {
+            "x": 13.119327166657506,
+            "y": -0.4114768502193342,
+            "z": -1.4541298677431453,
+            "vx": 0.22576319933498953,
+            "vy": -0.39525966637331894,
+            "distance": 13.125778396120516,
+            "velocity": 0.4551914169176717,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 11
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00010617599769660435,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 6,
+      "payload_sha256": "e3162481fea8d0bc67c13e641a17c20614826340ad86b5fe27007252b95af2b0",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.2,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.19,
+              "y_m": -0.2,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.37,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.13,
+              "y_m": -0.4,
+              "z_m": -1.45
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184274,
+            "longitude": 3.5104353
+          },
+          "reference_time_ms": 448538400834,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.197631149979674,
+            "y": -0.2060445940517027,
+            "z": -1.5640983037988276,
+            "vx": 0.019597003048717067,
+            "vy": -0.20295166990343633,
+            "distance": 5.201713558624404,
+            "velocity": 0.20389561752299828,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 13
+          },
+          {
+            "x": 13.135705169396191,
+            "y": -0.4009512027263935,
+            "z": -1.4562727722713007,
+            "vx": 0.2047516055255122,
+            "vy": -0.31820624723017693,
+            "distance": 13.141823015254374,
+            "velocity": 0.3783892648339636,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 13
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00012822531172808162,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 7,
+      "payload_sha256": "33f5e9b1c1214c7034d7986930189004847d940c5371d0d00087bef22f401a00",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.17,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.2,
+              "y_m": -0.2,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.34,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.17,
+              "y_m": -0.39,
+              "z_m": -1.46
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184269,
+            "longitude": 3.510435
+          },
+          "reference_time_ms": 448538400934,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.205939920350999,
+            "y": -0.20130510707410287,
+            "z": -1.5667979599622195,
+            "vx": 0.024671178877617314,
+            "vy": -0.17141511359597683,
+            "distance": 5.209830534713992,
+            "velocity": 0.17318143155758076,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 15
+          },
+          {
+            "x": 13.170757787925785,
+            "y": -0.3942035527826145,
+            "z": -1.4604454495819457,
+            "vx": 0.20932496781256268,
+            "vy": -0.2694437238608486,
+            "distance": 13.176655764997207,
+            "velocity": 0.3411991536884751,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 15
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 5.523005678777308e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 8,
+      "payload_sha256": "833ae6be36bf6b0e3294bc2a518df73f662fb8e71275586c30bdd78b47e53a75",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.15,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.21,
+              "y_m": -0.19,
+              "z_m": -1.57
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.33,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.22,
+              "y_m": -0.39,
+              "z_m": -1.46
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184265,
+            "longitude": 3.5104348
+          },
+          "reference_time_ms": 448538401034,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.218319134314124,
+            "y": -0.19818179892687726,
+            "z": -1.5708929938252958,
+            "vx": 0.03228506393708611,
+            "vy": -0.1504220380125228,
+            "distance": 5.222081061509368,
+            "velocity": 0.15384770025340838,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 17
+          },
+          {
+            "x": 13.22733735675917,
+            "y": -0.39028088355594104,
+            "z": -1.4669362387554248,
+            "vx": 0.23339224406586187,
+            "vy": -0.23735324008395786,
+            "distance": 13.233093845264829,
+            "velocity": 0.3328791074375978,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 17
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00019006552919962076,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 9,
+      "payload_sha256": "2cb1b075ace3634696ef8280e8de984971562912c7c4d6ab558dcb9f4d548de6",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.14,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.23,
+              "y_m": -0.19,
+              "z_m": -1.57
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.34,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.3,
+              "y_m": -0.38,
+              "z_m": -1.47
+            }
+          ],
+          "reference": {
+            "latitude": 50.318426,
+            "longitude": 3.5104346
+          },
+          "reference_time_ms": 448538401134,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.235193503475747,
+            "y": -0.1962179438166362,
+            "z": -1.5765201114884049,
+            "vx": 0.042191346990401696,
+            "vy": -0.13597351840916153,
+            "distance": 5.238869391415508,
+            "velocity": 0.142368913283171,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 19
+          },
+          {
+            "x": 13.300785452759609,
+            "y": -0.3883727852957443,
+            "z": -1.4752960135528315,
+            "vx": 0.2675558766262222,
+            "vy": -0.2155645621715186,
+            "distance": 13.306454339180666,
+            "velocity": 0.3435902029764888,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 19
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00013635577330564508,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 10,
+      "payload_sha256": "154a5494cfe3b62244fab6034182205c935a6ea569def991e6e527458d327cb0",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.13,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.25,
+              "y_m": -0.19,
+              "z_m": -1.58
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.36,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.38,
+              "y_m": -0.38,
+              "z_m": -1.48
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184255,
+            "longitude": 3.5104344
+          },
+          "reference_time_ms": 448538401234,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.257232655789044,
+            "y": -0.19514717021547562,
+            "z": -1.5838966796077953,
+            "vx": 0.05451768124770948,
+            "vy": -0.12583521372976456,
+            "distance": 5.260853316253726,
+            "velocity": 0.13713744413194515,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 21
+          },
+          {
+            "x": 13.388397470644811,
+            "y": -0.38792018305252557,
+            "z": -1.4852464728193397,
+            "vx": 0.30734611410729795,
+            "vy": -0.2004583407275129,
+            "distance": 13.394016160225727,
+            "velocity": 0.36694029517631865,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 21
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00021205148380583583,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 11,
+      "payload_sha256": "5c1253f9add632f287ce636b38776c2e11c9a119453cfa5ecaae7467ef0a2762",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.13,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.28,
+              "y_m": -0.19,
+              "z_m": -1.59
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.39,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.48,
+              "y_m": -0.38,
+              "z_m": -1.49
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184249,
+            "longitude": 3.5104341
+          },
+          "reference_time_ms": 448538401334,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.284382561192489,
+            "y": -0.1947503352398373,
+            "z": -1.5930022910866786,
+            "vx": 0.06880103510295295,
+            "vy": -0.11862988099458349,
+            "distance": 5.287970002383837,
+            "velocity": 0.1371372709952579,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 23
+          },
+          {
+            "x": 13.48802380433782,
+            "y": -0.38851933666646177,
+            "z": -1.4965825180127446,
+            "vx": 0.3499953747169873,
+            "vy": -0.18984788218277743,
+            "distance": 13.49361824794771,
+            "velocity": 0.3981695376250801,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 23
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.0001787330607848721,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 12,
+      "payload_sha256": "1d52659f0e588d535dad44de7cc17afa98e56de0bb431c4a59875806157477e1",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.14,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.32,
+              "y_m": -0.19,
+              "z_m": -1.57
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.43,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.59,
+              "y_m": -0.38,
+              "z_m": -1.5
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184244,
+            "longitude": 3.5104338
+          },
+          "reference_time_ms": 448538401434,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.327963064963046,
+            "y": -0.19459663344386868,
+            "z": -1.5798505731234511,
+            "vx": 0.09404941543662763,
+            "vy": -0.11291184531831797,
+            "distance": 5.331515569831725,
+            "velocity": 0.1469502547026004,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 25
+          },
+          {
+            "x": 13.596063307125466,
+            "y": -0.3899102672127419,
+            "z": -1.5088766807625043,
+            "vx": 0.3922511142691931,
+            "vy": -0.18237369140168946,
+            "distance": 13.60165311525924,
+            "velocity": 0.4325749645563209,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 25
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.0002195165321486491,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 13,
+      "payload_sha256": "1bc5f136595ab4fd92de494f337db6a23b9092f2a8666018d8d78e8d8ce27616",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.1,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.28,
+              "y_m": -0.18,
+              "z_m": -1.57
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.46,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.71,
+              "y_m": -0.39,
+              "z_m": -1.52
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184237,
+            "longitude": 3.5104335
+          },
+          "reference_time_ms": 448538401534,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.288906464036809,
+            "y": -0.18204240277340447,
+            "z": -1.5794845797632673,
+            "vx": 0.04688683974646862,
+            "vy": -0.0979023501951363,
+            "distance": 5.29203845618471,
+            "velocity": 0.10855066059284085,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 27
+          },
+          {
+            "x": 13.71191417046251,
+            "y": -0.3919069483646627,
+            "z": -1.5220522283493485,
+            "vx": 0.43383028812728874,
+            "vy": -0.17714689373710657,
+            "distance": 13.717513669550582,
+            "velocity": 0.46860403418804675,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 27
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 9.079701135280794e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 14,
+      "payload_sha256": "51743a7485965629acb3d5f24cfc690e30c6cba50124b7316966b8a8c2535074",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.1,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.29,
+              "y_m": -0.18,
+              "z_m": -1.57
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.5,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.83,
+              "y_m": -0.39,
+              "z_m": -1.53
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184231,
+            "longitude": 3.5104332
+          },
+          "reference_time_ms": 448538401634,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.290587672586251,
+            "y": -0.18859005345655339,
+            "z": -1.572958698762677,
+            "vx": 0.04133126012804776,
+            "vy": -0.1005627694337917,
+            "distance": 5.293947877490329,
+            "velocity": 0.10872508293841997,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 29
+          },
+          {
+            "x": 13.834081280216783,
+            "y": -0.3944140748463765,
+            "z": -1.535940291203785,
+            "vx": 0.4738029283445384,
+            "vy": -0.17359523012553413,
+            "distance": 13.839702573757911,
+            "velocity": 0.504603328199683,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 29
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00011027528241238898,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 15,
+      "payload_sha256": "b683d729935364908cb8c2e51666188d64a55afcbb5ff1343cc3e3bafecaba12",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.11,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.32,
+              "y_m": -0.18,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.36,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.76,
+              "y_m": -0.04,
+              "z_m": -1.52
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184223,
+            "longitude": 3.5104329
+          },
+          "reference_time_ms": 448538401734,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.3244313027340056,
+            "y": -0.1887673066936149,
+            "z": -1.5632351962287045,
+            "vx": 0.061785710291776604,
+            "vy": -0.09812926844669115,
+            "distance": 5.3277764399053105,
+            "velocity": 0.1159604558551842,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 31
+          },
+          {
+            "x": 13.760101144289207,
+            "y": -0.04368325900680218,
+            "z": -1.5295772616178438,
+            "vx": 0.3437592050520628,
+            "vy": 0.12346012410688384,
+            "distance": 13.760170483252983,
+            "velocity": 0.36525716050820045,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 30
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00011007873765873614,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 16,
+      "payload_sha256": "12d2c5b5cd5a511f29f24901b9e3f9ff7b4ba977040ed93b4b530f0157b8cf2a",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.12,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.36,
+              "y_m": -0.18,
+              "z_m": -1.56
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.43,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.74,
+              "y_m": 0.24,
+              "z_m": -1.52
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184215,
+            "longitude": 3.5104325
+          },
+          "reference_time_ms": 448538401834,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.366652162588781,
+            "y": -0.1896290229963665,
+            "z": -1.5687922454387668,
+            "vx": 0.08556042557484653,
+            "vy": -0.09679627059444101,
+            "distance": 5.370001359458058,
+            "velocity": 0.12919018703268875,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 33
+          },
+          {
+            "x": 13.747812257192813,
+            "y": 0.24854858003984115,
+            "z": -1.529689414308663,
+            "vx": 0.2829224996777014,
+            "vy": 0.3243003806793716,
+            "distance": 13.750058845534472,
+            "velocity": 0.43036714295199663,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 31
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.0002710789341163447,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 17,
+      "payload_sha256": "ac985839c55aecebfae42e3285950bc8018380ae4291c47a1548879001e02d6f",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.14,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.41,
+              "y_m": -0.19,
+              "z_m": -1.58
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.48,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.79,
+              "y_m": 0.41,
+              "z_m": -1.53
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184207,
+            "longitude": 3.5104321
+          },
+          "reference_time_ms": 448538401934,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.41326209264773,
+            "y": -0.1908803634636852,
+            "z": -1.5809234090477777,
+            "vx": 0.10900755626402271,
+            "vy": -0.09613852179061522,
+            "distance": 5.416626422124098,
+            "velocity": 0.1453453222320508,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 35
+          },
+          {
+            "x": 13.797755169146612,
+            "y": 0.4149042173177165,
+            "z": -1.536340022859552,
+            "vx": 0.27805721040663217,
+            "vy": 0.3986508520802048,
+            "distance": 13.803991930498224,
+            "velocity": 0.4860435310992128,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 32
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 9.561028426252831e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 18,
+      "payload_sha256": "a8a2fbcb0f5282a053327e37084e197ce6aaaa058e41a0b7e7055dd2ae9f558e",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.16,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.46,
+              "y_m": -0.19,
+              "z_m": -1.59
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.5,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.89,
+              "y_m": 0.49,
+              "z_m": -1.54
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184198,
+            "longitude": 3.5104317
+          },
+          "reference_time_ms": 448538402034,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.464081799371587,
+            "y": -0.19241250596404558,
+            "z": -1.5964870518573577,
+            "vx": 0.13205453911232495,
+            "vy": -0.09596112400860798,
+            "distance": 5.4674685625685315,
+            "velocity": 0.1632389004531824,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 37
+          },
+          {
+            "x": 13.898553535070581,
+            "y": 0.49739892937225527,
+            "z": -1.5482298948624724,
+            "vx": 0.3106956323409666,
+            "vy": 0.4006476739847996,
+            "distance": 13.907451098679571,
+            "velocity": 0.5070013161966972,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 33
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.0001503883891957199,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 19,
+      "payload_sha256": "7d2a4334fad5dc06494c368504875a75885ed8db3d276725095b43209813d0b5",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.18,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.51,
+              "y_m": -0.19,
+              "z_m": -1.61
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.47,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.94,
+              "y_m": 0.52,
+              "z_m": -1.55
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184188,
+            "longitude": 3.5104312
+          },
+          "reference_time_ms": 448538402134,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.519399800809113,
+            "y": -0.19420827814961134,
+            "z": -1.6142738770564162,
+            "vx": 0.1550248917445234,
+            "vy": -0.09617903801453495,
+            "distance": 5.522815497232686,
+            "velocity": 0.18243663122794873,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 39
+          },
+          {
+            "x": 13.941987522367624,
+            "y": 0.5287898010045541,
+            "z": -1.5548406786000677,
+            "vx": 0.29727351163740506,
+            "vy": 0.3656746006714289,
+            "distance": 13.952011852327999,
+            "velocity": 0.4712636781011702,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 34
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00018727670709697228,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 20,
+      "payload_sha256": "97357a13ecae1af149669efa2ad46c48ae3da0c160df454b81be686d6f9669b6",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.2,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.58,
+              "y_m": -0.19,
+              "z_m": -1.61
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.41,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 13.96,
+              "y_m": 0.53,
+              "z_m": -1.55
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184177,
+            "longitude": 3.5104307
+          },
+          "reference_time_ms": 448538402234,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.582099852940547,
+            "y": -0.19018323905477894,
+            "z": -1.6142013220938793,
+            "vx": 0.18036728566989013,
+            "vy": -0.09169988990875758,
+            "distance": 5.585338703482202,
+            "velocity": 0.20233938704365498,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 41
+          },
+          {
+            "x": 13.962006490431529,
+            "y": 0.5344903361722776,
+            "z": -1.559297264752066,
+            "vx": 0.2690463744828008,
+            "vy": 0.31740671224657113,
+            "distance": 13.972233363292846,
+            "velocity": 0.41609250486101895,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 35
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 2.863208171499765e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 21,
+      "payload_sha256": "aae56a14c769fbe8dcb58ca6c42d9f3db3645f123788f2bdc0cf72b5c5075f87",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.22,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.64,
+              "y_m": -0.19,
+              "z_m": -1.61
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.37,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.0,
+              "y_m": 0.52,
+              "z_m": -1.56
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184166,
+            "longitude": 3.5104302
+          },
+          "reference_time_ms": 448538402334,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.646788771054071,
+            "y": -0.19446377530177053,
+            "z": -1.6182725222767869,
+            "vx": 0.20317902391334516,
+            "vy": -0.0943107528828154,
+            "distance": 5.6501362448003825,
+            "velocity": 0.22400052202551485,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 43
+          },
+          {
+            "x": 14.00080426210612,
+            "y": 0.529700320544293,
+            "z": -1.5656663078902817,
+            "vx": 0.2583081305968578,
+            "vy": 0.2685698666876844,
+            "distance": 14.01082090440791,
+            "velocity": 0.3726296601521193,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 36
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00016075575856666825,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 22,
+      "payload_sha256": "eb0a3dfabae7caae8028988ce0e4be67346dc597bff726af44b4921fcf06427b",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.25,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.72,
+              "y_m": -0.2,
+              "z_m": -1.6
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.35,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.07,
+              "y_m": 0.52,
+              "z_m": -1.57
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184154,
+            "longitude": 3.5104296
+          },
+          "reference_time_ms": 448538402434,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.72178133849249,
+            "y": -0.20328464381958514,
+            "z": -1.6027518759275694,
+            "vx": 0.2306231527571245,
+            "vy": -0.10042106181253271,
+            "distance": 5.725391369324351,
+            "velocity": 0.2515381248303972,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 45
+          },
+          {
+            "x": 14.072268690544075,
+            "y": 0.5219513815235864,
+            "z": -1.5752159493456728,
+            "vx": 0.2724754001610471,
+            "vy": 0.22459822677731428,
+            "distance": 14.081945154826496,
+            "velocity": 0.353110757644732,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 37
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 2.2916898481732992e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 23,
+      "payload_sha256": "54a390267e0ba0d71f10f623d3f0c8ffe86f7956af635c03434874b82fcbafe4",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.27,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.79,
+              "y_m": -0.2,
+              "z_m": -1.59
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.32,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.12,
+              "y_m": 0.51,
+              "z_m": -1.58
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184141,
+            "longitude": 3.510429
+          },
+          "reference_time_ms": 448538402534,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.794540975303108,
+            "y": -0.20393714995683349,
+            "z": -1.5998443346895315,
+            "vx": 0.2517773668615921,
+            "vy": -0.09959526258142692,
+            "distance": 5.798128618407771,
+            "velocity": 0.27076014993425473,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 47
+          },
+          {
+            "x": 14.124454398012645,
+            "y": 0.5118601916677681,
+            "z": -1.5824851526325014,
+            "vx": 0.2708226903860364,
+            "vy": 0.18522956203519705,
+            "distance": 14.133726079748147,
+            "velocity": 0.328108092371526,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 38
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 5.9423581181928595e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 24,
+      "payload_sha256": "6412f9673569588b2663f332df3ca7a38ac664ba1fce3da09e4dca4f5bfbeb88",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.28,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.86,
+              "y_m": -0.2,
+              "z_m": -1.61
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.31,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.18,
+              "y_m": 0.5,
+              "z_m": -1.59
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184128,
+            "longitude": 3.5104283
+          },
+          "reference_time_ms": 448538402634,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.8625895258015,
+            "y": -0.20550930631979647,
+            "z": -1.6111791085863751,
+            "vx": 0.2658959654112079,
+            "vy": -0.09978993644606876,
+            "distance": 5.866190418237504,
+            "velocity": 0.2840047461537724,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 49
+          },
+          {
+            "x": 14.187047409765823,
+            "y": 0.502642144643702,
+            "z": -1.5905994774299175,
+            "vx": 0.2768565723632016,
+            "vy": 0.15210953202762595,
+            "distance": 14.195948835231661,
+            "velocity": 0.31589060035772515,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 39
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 9.370501272764337e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 25,
+      "payload_sha256": "e0384ff8f3cb267928d4d893920c1ea1e375fbc7b4043f11bb216cf6232d74f9",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.29,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.92,
+              "y_m": -0.2,
+              "z_m": -1.62
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.32,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.27,
+              "y_m": 0.49,
+              "z_m": -1.6
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184113,
+            "longitude": 3.5104277
+          },
+          "reference_time_ms": 448538402734,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.929588837116136,
+            "y": -0.20757823026217434,
+            "z": -1.628516150231837,
+            "vx": 0.27701461961050017,
+            "vy": -0.10051470801189666,
+            "distance": 5.933221089672209,
+            "velocity": 0.2946867930611532,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 51
+          },
+          {
+            "x": 14.274441539032876,
+            "y": 0.495773186011878,
+            "z": -1.6010868289339721,
+            "vx": 0.2997877692341107,
+            "vy": 0.12540593943040768,
+            "distance": 14.283048424731874,
+            "velocity": 0.3249605456463715,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 40
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.0002024323168546415,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 26,
+      "payload_sha256": "1d377e0552ba38e938dc52e87c99312197f30be704dcb8e344730ac9a9079b08",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.3,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 5.99,
+              "y_m": -0.2,
+              "z_m": -1.64
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.34,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.37,
+              "y_m": 0.49,
+              "z_m": -1.61
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184098,
+            "longitude": 3.5104269
+          },
+          "reference_time_ms": 448538402834,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 5.997668567990643,
+            "y": -0.20986861260961598,
+            "z": -1.64857532495581,
+            "vx": 0.28725221250396554,
+            "vy": -0.10147621062548151,
+            "distance": 6.001339274363816,
+            "velocity": 0.3046493967027187,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 53
+          },
+          {
+            "x": 14.377489903950947,
+            "y": 0.4908051231366061,
+            "z": -1.6131733076370367,
+            "vx": 0.3306509742689786,
+            "vy": 0.10388357317413072,
+            "distance": 14.385864784819455,
+            "velocity": 0.34658601177838916,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 41
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00021294333432529943,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 27,
+      "payload_sha256": "23a2abaa64228abd71d3bec5988df1cb69f3199854688832fa2cd53a829b6c3a",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.33,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.08,
+              "y_m": -0.21,
+              "z_m": -1.67
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.37,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.49,
+              "y_m": 0.48,
+              "z_m": -1.62
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184082,
+            "longitude": 3.5104262
+          },
+          "reference_time_ms": 448538402934,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.087232762977041,
+            "y": -0.21476419992327708,
+            "z": -1.6772736723087,
+            "vx": 0.3136078575921259,
+            "vy": -0.10461540132451314,
+            "distance": 6.091020142162542,
+            "velocity": 0.3305968398787442,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 55
+          },
+          {
+            "x": 14.495812789931312,
+            "y": 0.4876458050932679,
+            "z": -1.6268725137675122,
+            "vx": 0.36803873031656775,
+            "vy": 0.08673721494516817,
+            "distance": 14.504012785155744,
+            "velocity": 0.3781214771333091,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 42
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.0001672573235008096,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 28,
+      "payload_sha256": "25b5078608e95e793578b36722e961a6f41cb81a00cc5f97fbcbf1485a155b1e",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.33,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.15,
+              "y_m": -0.21,
+              "z_m": -1.66
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.41,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 14.62,
+              "y_m": 0.48,
+              "z_m": -1.64
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184066,
+            "longitude": 3.5104254
+          },
+          "reference_time_ms": 448538403034,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.152052567066332,
+            "y": -0.2137421373291612,
+            "z": -1.665223365569278,
+            "vx": 0.31566376513823025,
+            "vy": -0.10194909979579644,
+            "distance": 6.155764492670061,
+            "velocity": 0.3317186029911754,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 57
+          },
+          {
+            "x": 14.624023022602685,
+            "y": 0.48589018654078403,
+            "z": -1.6415916023805575,
+            "vx": 0.40715665953169783,
+            "vy": 0.07305153356475408,
+            "distance": 14.632092763476797,
+            "velocity": 0.41365815833508385,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 43
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 6.909563169904735e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 29,
+      "payload_sha256": "bd2e20174e7ddc25b3aa2c276266a8224a6b3b9369ed8140318cc3aaae771658",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.34,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.23,
+              "y_m": -0.22,
+              "z_m": -1.65
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.87,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 15.28,
+              "y_m": 0.82,
+              "z_m": -1.71
+            }
+          ],
+          "reference": {
+            "latitude": 50.3184048,
+            "longitude": 3.5104246
+          },
+          "reference_time_ms": 448538403134,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.231610698446821,
+            "y": -0.2213531211054351,
+            "z": -1.650597746252832,
+            "vx": 0.32931948996824173,
+            "vy": -0.10693900466833162,
+            "distance": 6.235540802626505,
+            "velocity": 0.3462474219288807,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 59
+          },
+          {
+            "x": 15.282947710380704,
+            "y": 0.8299927396426445,
+            "z": -1.7187287653436067,
+            "vx": 0.820908621009771,
+            "vy": 0.3091201602346211,
+            "distance": 15.30546891362987,
+            "velocity": 0.8771808465257559,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 44
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00011296912826675687,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 30,
+      "payload_sha256": "b776461c08b01632a1b103aae45bbde8a4a6d01b5f42b96160376574bb7aa54e",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.38,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.34,
+              "y_m": -0.22,
+              "z_m": -1.63
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.07,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 15.66,
+              "y_m": 1.08,
+              "z_m": -1.66
+            }
+          ],
+          "reference": {
+            "latitude": 50.318403,
+            "longitude": 3.5104237
+          },
+          "reference_time_ms": 448538403234,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.346982892170977,
+            "y": -0.2271616996228684,
+            "z": -1.6312432295431016,
+            "vx": 0.36676353899730285,
+            "vy": -0.109878269773309,
+            "distance": 6.351046706747369,
+            "velocity": 0.38286907384405205,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 61
+          },
+          {
+            "x": 15.66914701067583,
+            "y": 1.0887681602361305,
+            "z": -1.6602693155820767,
+            "vx": 0.9799830118338917,
+            "vy": 0.45023476433493065,
+            "distance": 15.706927902964198,
+            "velocity": 1.0784609619725491,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 45
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.0002605991627898999,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 31,
+      "payload_sha256": "4280eb8b806d6c51f52fbf13f6cd9b16f5ef280292a55419e58372d5d000c46b",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.39,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.43,
+              "y_m": -0.23,
+              "z_m": -1.63
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.03,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 15.78,
+              "y_m": 1.2,
+              "z_m": -1.62
+            }
+          ],
+          "reference": {
+            "latitude": 50.318401,
+            "longitude": 3.5104228
+          },
+          "reference_time_ms": 448538403334,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.439102438367373,
+            "y": -0.23134520311132548,
+            "z": -1.6377082490918746,
+            "vx": 0.3803499417495639,
+            "vy": -0.11129126974477399,
+            "distance": 6.443257003627223,
+            "velocity": 0.39629764686445046,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 63
+          },
+          {
+            "x": 15.782976119425408,
+            "y": 1.203384784084717,
+            "z": -1.6207816350218578,
+            "vx": 0.9211086577205387,
+            "vy": 0.4678393341681665,
+            "distance": 15.828786122912879,
+            "velocity": 1.0331092884698336,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 46
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00010497800577699143,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 32,
+      "payload_sha256": "725c4c39bbd3c8bc2debf5db56bfd6cec495199cc4e2c76966afb67010df4b68",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.46,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.61,
+              "y_m": -0.22,
+              "z_m": -1.62
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.97,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 15.89,
+              "y_m": 1.27,
+              "z_m": -1.55
+            }
+          ],
+          "reference": {
+            "latitude": 50.318399,
+            "longitude": 3.5104218
+          },
+          "reference_time_ms": 448538403434,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.613155802804537,
+            "y": -0.2297627543883461,
+            "z": -1.6228193233857742,
+            "vx": 0.4571188572893463,
+            "vy": -0.10825278387606566,
+            "distance": 6.617145955430592,
+            "velocity": 0.46976197686321525,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 65
+          },
+          {
+            "x": 15.891638868546481,
+            "y": 1.2739698644527222,
+            "z": -1.5577742197072482,
+            "vx": 0.8669683236953596,
+            "vy": 0.4513714606413366,
+            "distance": 15.94262165215718,
+            "velocity": 0.9774304424216771,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 47
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.00012371617847392618,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 33,
+      "payload_sha256": "7d3c1120d6a0ae02f9ad7dce01ece7f5764322a3ff27af9f40c2c4b9b9160805",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.49,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.73,
+              "y_m": -0.23,
+              "z_m": -1.63
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.16,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 16.19,
+              "y_m": 1.65,
+              "z_m": -1.6
+            }
+          ],
+          "reference": {
+            "latitude": 50.3183968,
+            "longitude": 3.5104208
+          },
+          "reference_time_ms": 448538403534,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.7358988954707115,
+            "y": -0.23223931547185642,
+            "z": -1.6341755527353081,
+            "vx": 0.4821004564188072,
+            "vy": -0.109141740569076,
+            "distance": 6.739901262604252,
+            "velocity": 0.49430028283794225,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 67
+          },
+          {
+            "x": 16.199829019378438,
+            "y": 1.6522536889392327,
+            "z": -1.6043631410997043,
+            "vx": 0.9635554214733564,
+            "vy": 0.6577418644439754,
+            "distance": 16.283869396114333,
+            "velocity": 1.1666462233654786,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 48
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 0.000141500237333372,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 34,
+      "payload_sha256": "097848328611ad39ffe881309294c9f797d5a134d5e7c7615bb19f54429cac55",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.49,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.83,
+              "y_m": -0.23,
+              "z_m": -1.65
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.12,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 16.28,
+              "y_m": 1.82,
+              "z_m": -1.62
+            }
+          ],
+          "reference": {
+            "latitude": 50.3183946,
+            "longitude": 3.5104197
+          },
+          "reference_time_ms": 448538403634,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.830322230916411,
+            "y": -0.23463315790430522,
+            "z": -1.6532241844887319,
+            "vx": 0.48082746643396207,
+            "vy": -0.11005242647579008,
+            "distance": 6.8343510662636495,
+            "velocity": 0.49326117731939145,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 69
+          },
+          {
+            "x": 16.287198345907115,
+            "y": 1.8207347768531146,
+            "z": -1.621902482644423,
+            "vx": 0.8880731609633644,
+            "vy": 0.6842058674379359,
+            "distance": 16.388651716555632,
+            "velocity": 1.1210760938758617,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 49
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 7.392606575204657e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 35,
+      "payload_sha256": "f83e8eea85a1d4e5460c0be485c226c48e45c92edd68aad80900eeeefea1e00f",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.48,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.91,
+              "y_m": -0.23,
+              "z_m": -1.67
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.0,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 16.24,
+              "y_m": 1.96,
+              "z_m": -1.62
+            }
+          ],
+          "reference": {
+            "latitude": 50.3183924,
+            "longitude": 3.5104187
+          },
+          "reference_time_ms": 448538403734,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.9102750655072,
+            "y": -0.23732072010152927,
+            "z": -1.6741948618664022,
+            "vx": 0.46851909279706966,
+            "vy": -0.11125696025717649,
+            "distance": 6.914349036978105,
+            "velocity": 0.4815477666037463,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 71
+          },
+          {
+            "x": 16.24174525879336,
+            "y": 1.962766435973328,
+            "z": -1.622765148067221,
+            "vx": 0.7282338749551996,
+            "vy": 0.687925111012773,
+            "distance": 16.35991262610287,
+            "velocity": 1.001781181193878,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 50
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 6.436770008852046e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 36,
+      "payload_sha256": "3a6e2bd2376808e68ad07fc26a845cdde541242ec9476a0975dbf1d28f39a860",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.46,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.98,
+              "y_m": -0.24,
+              "z_m": -1.69
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.15,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 16.22,
+              "y_m": 2.5,
+              "z_m": -1.66
+            }
+          ],
+          "reference": {
+            "latitude": 50.3183901,
+            "longitude": 3.5104176
+          },
+          "reference_time_ms": 448538403834,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.985579343161274,
+            "y": -0.2403003271271893,
+            "z": -1.6961282824388573,
+            "vx": 0.45470764130027325,
+            "vy": -0.11271349452384768,
+            "distance": 6.989711224851778,
+            "velocity": 0.46846917817999023,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 73
+          },
+          {
+            "x": 16.22097761277009,
+            "y": 2.504596265944743,
+            "z": -1.6671955232174096,
+            "vx": 0.6089890930282807,
+            "vy": 0.977588006695425,
+            "distance": 16.413199479972597,
+            "velocity": 1.1517577984377367,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 51
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 5.3300653857622385e-05,
+      "exact_measurement_pairing": false
+    },
+    {
+      "index": 37,
+      "payload_sha256": "14bcc989ca410761da0d2a0b59389944dcd19107f2065adcb47eef0e5b66ef3e",
+      "decoders": {
+        "r2": {
+          "consumed_bytes": 94,
+          "containers": [
+            1,
+            5
+          ],
+          "decode_code": 0,
+          "decoded": true,
+          "format": "r2",
+          "input_bytes": 94,
+          "objects": [
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 1,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 0.46,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 6.98,
+              "y_m": -0.24,
+              "z_m": -1.69
+            },
+            {
+              "acceleration_present": true,
+              "class_choice": 1,
+              "id": 2,
+              "length_present": false,
+              "measurement_delta_ms": 0,
+              "sensor_ids_present": false,
+              "vehicle_class": 5,
+              "vx_m_s": 1.15,
+              "vy_m_s": 0.0,
+              "width_present": false,
+              "x_m": 16.22,
+              "y_m": 2.5,
+              "z_m": -1.66
+            }
+          ],
+          "reference": {
+            "latitude": 50.3183901,
+            "longitude": 3.5104176
+          },
+          "reference_time_ms": 448538403934,
+          "station_id": 88,
+          "valid": true,
+          "validation_error": "",
+          "process_exit_code": 0,
+          "stderr": ""
+        },
+        "legacy": {
+          "consumed_bytes": 0,
+          "decode_code": 2,
+          "decoded": false,
+          "format": "legacy",
+          "input_bytes": 94,
+          "process_exit_code": 1,
+          "stderr": ""
+        }
+      },
+      "nearest_perception_by_position_only": {
+        "objects": [
+          {
+            "x": 6.985579343161274,
+            "y": -0.2403003271271893,
+            "z": -1.6961282824388573,
+            "vx": 0.45470764130027325,
+            "vy": -0.11271349452384768,
+            "distance": 6.989711224851778,
+            "velocity": 0.46846917817999023,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 0,
+            "hits": 73
+          },
+          {
+            "x": 16.22097761277009,
+            "y": 2.504596265944743,
+            "z": -1.6671955232174096,
+            "vx": 0.6089890930282807,
+            "vy": 0.977588006695425,
+            "distance": 16.413199479972597,
+            "velocity": 1.1517577984377367,
+            "class": "Car",
+            "class_id": 1,
+            "score": 1.0,
+            "track_id": 1,
+            "hits": 51
+          }
+        ],
+        "count": 2
+      },
+      "position_squared_error_m2": 5.3300653857622385e-05,
+      "exact_measurement_pairing": false
+    }
+  ]
+}

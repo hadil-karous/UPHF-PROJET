@@ -1,0 +1,286 @@
+=== PAGE PDF 1 ===
+E n c a d r a n t s  p r o f e s s i o n n e l s  :  M r .  M a r w a n e  A y a i d a
+                                                   M r .  E l  H i l a l i  Y e s s i n
+E n c a d r a n t e  a c a d é m i q u e :  M m e .  S a m e h  N a j e hCycle d’ingénieurs en Télécommunications 
+Option SysTIC
+ Présentation du Projet de Fin d’Etudes
+Développement d'un framework de Simulation
+pour les Systèmes de Transport Intelligents (STI) 
+R é a l i s é  p a r :  B a a t i  S a r r a  
+A n n é e  u n i v e r s i t a i r e  2 0 2 5 - 2 0 2 6
+
+=== PAGE PDF 2 ===
+s o m m a i r e
+01
+02
+03
+04
+05
+06
+07Organisme d’accueil
+Contexte
+Problématique
+Solution
+état de l’art
+Contexte technique
+Vue d’ensemble
+2
+08
+09
+10
+11
+12
+13
+14Outils standards
+Reconstruction de la piste
+Résultat Gyrovia
+Validation du géoréférencemen
+Génération et réception de CPM
+15
+16
+17
+18
+ Boucle simulation réel Conteneurisation du
+framework
+Perspectives futurs
+ConclusionModèle d'attaque 
+Boucle CAM DS7 fantôme
+CARLA
+
+=== PAGE PDF 3 ===
+3  a x e s
+S y s t è m e s  d e  T r a n s p o r t s  I n t e l l i g e n t s
+( S T I )
+C o m m u n i c a t i o n s  N u m é r i q u e s  a v a n c é e s
+I A  E m b a r q u é e  &  C y b e r s é c u r i t é
+G r o u p e  C O M N U MI n s t i t u t  d ' É l e c t r o n i q u e ,  d e  M i c r o é l e c t r o n i q u e  e t  d e
+N a n o t e c h n o l o g i eP r o j e t s  p h a r e s  &  P a r t e n a r i a t s
+S C A L E  
+I n D i D
+I N T E R C O ROrganisme d’accueil
+3
+
+=== PAGE PDF 4 ===
+C o n t e x t e
+Véhicule équipé Véhicule connecté
+4
+
+=== PAGE PDF 5 ===
+50% 
+des accidents mortels~150m 
+portée des capteurs
+Accident Tesla de
+mai 2016 en Floride  1 500
+ vies par an
+5
+
+=== PAGE PDF 6 ===
+P r o b l é m a t i q u e
+C o m m e n t  c o n c e v o i r  e t  v a l i d e r  u n e  c o - s i m u l a t i o n  h a u t e  f i d é l i t é  i n t é g r a n t
+m o b i l i t é ,  p e r c e p t i o n  c o l l e c t i v e  e t  c o m m u n i c a t i o n s  V 2 X ,  a v e c  u n e
+i n t e r a c t i o n  a v e c  u n e  i n f r a s t r u c t u r e  r é e l l e  ?S é c u r i t é C o û t C o u v e r t u r e R e p r o d u c t i b i l i t é
+6
+
+=== PAGE PDF 7 ===
+Solution
+Simulation
+Monde r éelle
+ExFMD-CP
+Reproduire — Expérimenter — Validermessages ETSI
+7
+
+=== PAGE PDF 8 ===
+F r ame w or k  Mobili t é  Communic ation V2X  P er ception 3d T emps r éél
+V eins
+Ar t er y /OMNet ++  
+VENT OS
+V aN3T win p ar tiel
+OpenCD A /V aN3T win-
+C ARLAlimi t é
+ExFMD-CPétat de l’art
+8
+
+=== PAGE PDF 9 ===
+0 1 0 4CPM CAMContexte technique
+Je partage ce que je vois Je signale ma présence9
+
+=== PAGE PDF 10 ===
+L e  v i r t u e l  v o i t  l e  r é e l ,  l e  r é e l  v o i t  l e  v i r t u e l .Vue d’ensemble
+DS7 + cube C-ITS
+10
+
+=== PAGE PDF 11 ===
+Outils standards
+Scéne 3D et
+capteurs
+communications
+V2X normées ETSIMiddleware
+temps réel 
+ExFMD
+-CP
+11
+
+=== PAGE PDF 12 ===
+Reconstruction de la piste Gyrovia 
+12
+
+=== PAGE PDF 13 ===
+Résultat Gyrovia
+938
+waypoints220
+routes de navigationRepère GPS
+WGS8413
+
+=== PAGE PDF 14 ===
+Validation du géoréférencement
+D e u x  r e p è r e s  d i f f é r e n t s  d o i v e n t  c o ï n c i d e r  :  
+ L e  m o n d e  r é e l  ( W G S 8 4 ,  G P S )  
+ L a  s i m u l a t i o n  C A R L A  ( r e p è r e  c a r t é s i e n  l o c a l )   
+C e t t e  c o r r e s p o n d a n c e  c o n d i t i o n n e  t o u t e  l a  b o u c l e  s i m - t o - r e a l14
+
+=== PAGE PDF 15 ===
+Génération et réception de CPM
+CPM
+CPM
+C h a î n e  d e  g é n é r a t i o n  u n i f i é e  ·  E T S I  R e l e a s e  2  ·  r e ç u  p a r  l e  D S 7  r é e l
+P i s t e  G y r o v i a  ( r é e l )1 5
+
+=== PAGE PDF 16 ===
+Traitement 
+ Capteurs 
+Lidar + caméra
+FusionDetector 
+ROS2
+Objets perçusDétection d’objet
+ Communication
+Message CPM
+16
+
+=== PAGE PDF 17 ===
+Modèle sortie 3D Vitesse Mémoire GPU Pré-entrainé
+PointNet++ <5 Hz Faible
+VoxelNet ~4 Hz élevée Limité
+CenterPoint ~10 Hz moyenne
+PointPillars 62 Hz Faible Oui (KITTI)Modèles de détection
+17
+
+=== PAGE PDF 18 ===
+Score max < 0,35P o i n t P i l l a r s
+0 détection au
+seuil 0,5
+domain gap 1 8
+
+=== PAGE PDF 19 ===
+1 9
+
+=== PAGE PDF 20 ===
+ Boucle simulation réel :
+ CAM vers le DS7 
+P i s t e  G y r o v i a  ( r é e l )
+C A M
+C A R L A  ( s i m u l é )2 0
+
+=== PAGE PDF 21 ===
+CAM à 10 Hz
+Architecture3 véhiculesUDP
+9201   ITS-G5
+85 octets ASN.1
+ ITS-G5 5,9 GHz
+21
+
+=== PAGE PDF 22 ===
+2 2
+
+=== PAGE PDF 23 ===
+Boucle CAM DS7 fantôme CARLA
+ C A M  I T S - G 5  
+C A R L A  ( s i m u l é )
+P i s t e  G y r o v i a
+( r é e l )
+j u m e a u  n u m é r i q u e
+d u  D S 72 3
+
+=== PAGE PDF 24 ===
+A r c h i t e c t u r e
+CAM à 10 Hz
+ repère WGS84
+ latence < 50 msCAM ITS-
+G5
+CAM
+(WGS84)
+24
+
+=== PAGE PDF 25 ===
+R é s u l t a t s
+2 5
+
+=== PAGE PDF 26 ===
+Modèle d'attaque 
+26
+
+=== PAGE PDF 27 ===
+A d d O b j
+D r o p O b jA r c h i t e c t u r e
+2 7
+
+=== PAGE PDF 28 ===
+ N = 2 420
+messages
+I n t e r p r é t a t i o n :
+ ✓  A d d O b j  m i e u x  d é t e c t é
+ ⚠  D r o p O b j  p l u s  d i f f i c i l e  
+→  F 2 M D  f o n c t i o n n e  m a i s  d e s  m a r g e s  d ' a m é l i o r a t i o n  e x i s t e n t  Résultats
+ Latence < 15 ms 
+AddObj DropObj020,040,060,080,0
+Détecté
+22Manqué
+8
+Détecté
+19Manqué
+11
+AddObjDropObj
+28
+
+=== PAGE PDF 29 ===
+Déploiement instantané pour utilisation future
+Conteneurisation du framework
+29
+
+=== PAGE PDF 30 ===
+3 0
+
+=== PAGE PDF 31 ===
+Objectif initial Réalisé
+Co-simulation V2X haute fidélité
+Perception collective conforme ETSI
+Interaction avec un véhicule réel
+Détection d'attaques CPM
+ReproductibilitéRésultats
+31
+
+=== PAGE PDF 32 ===
+COUR T TERME  
+étendre les attaques
+exploiter les contraintes r2
+MO YEN TERME
+ L ONG TERME
+améliorer le modèle de
+détéction
+Passage à l'échelleAutres services coopératifs
+contribution open sourcePerspectives futurs
+32
+
+=== PAGE PDF 33 ===
+Conclusion
+ExFMD-CP est le premier framework open source qui
+permet de tester la perception collective V2X en reliant
+simulation haute fidélité et véhicule réel équipé, dans le
+respect strict des standards ETSI
+33
+
+=== PAGE PDF 34 ===
+Merci pour votre
+attention
+Merci pour votre
+attention
+3 4

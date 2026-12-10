@@ -1,0 +1,1310 @@
+Diagnostic Gyrovia derivative, not the original highway scenario
+OMNeT++ Discrete Event Simulation  (C) 1992-2019 Andras Varga, OpenSim Ltd.
+Version: 5.6.2, build: internal, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from /artery/src:  153
+Loading NED files from /artery/extern/veins/src/veins:  43
+Loading NED files from /artery/extern/inet/src:  670
+
+Preparing for running configuration General, run #0...
+Assigned runID=General-0-20261106-15:30:14-172
+Setting up network "artery.envmod.World"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.3e-05s (0m 00s)  0% completed  (0% total)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 24   present: 24   in FES: 6
+CarlaCaService initialized, shm=/dev/shm/agent_0
+CamUdpExportService initialized
+CarlaCaService initialized, shm=/dev/shm/agent_1
+CamUdpExportService initialized
+CarlaCaService initialized, shm=/dev/shm/agent_2
+CamUdpExportService initialized
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476490274
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476512824
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476535867
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51044 speed=0.148899 heading=343.181 at 0.210276337038
+PacketCapture: CPM 118 bytes -> UDP 9602
+CPM_A1_TX frame=1153 objects=2
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.210484360382
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.210484383726
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=0.15 heading=343.184 at 0.214589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.214797434854
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.214797458197
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.148466 heading=343.184 at 0.234725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.23493319707
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.234933197071
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476490354
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476512908
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476535953
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51044 speed=0.291683 heading=343.181 at 0.310276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1155 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=0.3 heading=343.184 at 0.314589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.314797434857
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.314797458201
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.330484023344
+** Event #256   t=0.330484046692   Elapsed: 23.0558s (0m 23s)  8% completed  (8% total)
+     Speed:     ev/sec=11.1469   simsec/sec=0.0143341   ev/simsec=777.647
+     Messages:  created: 286   present: 87   in FES: 15
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.330484046692
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.291862 heading=343.184 at 0.334725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.33493319707
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.334933197074
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.359476490478
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.359476513038
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.35947653609
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51044 speed=0.42908 heading=343.181 at 0.410276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1157 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=0.45 heading=343.184 at 0.414589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.414797434865
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.414797458211
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.433431 heading=343.184 at 0.434725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.434933197072
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.434933197082
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.450484023346
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.450484046719
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.459476490632
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.4594765132
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.459476536276
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51044 speed=0.498926 heading=343.181 at 0.510276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1159 objects=2
+CPM_A1_RX station=88
+** Event #512   t=0.51054804675   Elapsed: 26.586s (0m 26s)  12% completed  (12% total)
+     Speed:     ev/sec=72.5173   simsec/sec=0.0510069   ev/simsec=1421.72
+     Messages:  created: 487   present: 87   in FES: 15
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=0.6 heading=343.184 at 0.514589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.514797434909
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.514797458259
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.498306 heading=343.184 at 0.534725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.534933197076
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.534933197126
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476490787
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476513371
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476536511
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.570484023356
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.570484046792
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51044 speed=0.49696 heading=343.181 at 0.610276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1161 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=0.75 heading=343.184 at 0.614589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.614797434993
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.614797458356
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.630484023364
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.630484046847
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.527784 heading=343.184 at 0.634725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.63493319709
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.63493319721
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476490944
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476513553
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476536796
+** Event #768   t=0.690276   Elapsed: 29.1404s (0m 29s)  17% completed  (17% total)
+     Speed:     ev/sec=100.218   simsec/sec=0.0703589   ev/simsec=1424.37
+     Messages:  created: 688   present: 84   in FES: 14
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51044 speed=0.504437 heading=343.181 at 0.710276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1163 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=0.9 heading=343.184 at 0.714589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.714797435111
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.714797458501
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.568729 heading=343.184 at 0.734725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.734933197116
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.734933197328
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.750484023408
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.750484047081
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.759476491104
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.759476513753
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.759476537131
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51044 speed=0.515232 heading=343.181 at 0.810276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1165 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=1.05 heading=343.184 at 0.814589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.814797435261
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.814797458691
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.624385 heading=343.184 at 0.834725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.834933197156
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.834933197478
+PacketCapture: CAM 70 bytes -> UDP 9301
+** Event #1024   t=0.859284461639   Elapsed: 33.3591s (0m 33s)  21% completed  (21% total)
+     Speed:     ev/sec=60.6822   simsec/sec=0.0400617   ev/simsec=1514.72
+     Messages:  created: 889   present: 85   in FES: 14
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.859476491269
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.859476513971
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.859476537516
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.870484023455
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.870484047293
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.530051 heading=343.182 at 0.910276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1167 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=1.2 heading=343.184 at 0.914589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.914797435439
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.914797458926
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.930484023486
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.930484047417
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.681781 heading=343.184 at 0.934725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.934933197212
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.934933197656
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.95947649144
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.959476514214
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.95947653795
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.553085 heading=343.182 at 1.010276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1169 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=1.35 heading=343.184 at 1.014589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.014797435642
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.014797459202
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.757343 heading=343.184 at 1.034725173726
+** Event #1280   t=1.034725197286   Elapsed: 36.0825s (0m 36s)  25% completed  (25% total)
+     Speed:     ev/sec=94.0003   simsec/sec=0.0644199   ev/simsec=1459.18
+     Messages:  created: 1099   present: 94   in FES: 18
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.034933197286
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.034933197859
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.050484023606
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.050484047844
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.059476491622
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.059476514487
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.059476538433
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.589046 heading=343.182 at 1.110276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1171 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=1.5 heading=343.184 at 1.114589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.114797435862
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.114797459517
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.863621 heading=343.184 at 1.134725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.134933197381
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.134933198079
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.159476491813
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.159476514788
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.159476538967
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.17048402371
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.170484048179
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.614381 heading=343.182 at 1.210276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1173 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=1.65 heading=343.255 at 1.214589411509
+** Event #1536   t=1.214589489118   Elapsed: 40.2816s (0m 40s)  30% completed  (30% total)
+     Speed:     ev/sec=60.9651   simsec/sec=0.0428338   ev/simsec=1423.3
+     Messages:  created: 1301   present: 96   in FES: 18
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.214797436093
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.214797459861
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.230484023768
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.230484048352
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51041 speed=0.945758 heading=343.184 at 1.234725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.234933197494
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.23493319831
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.259476492019
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.259476515121
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.259476539542
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.665736 heading=343.182 at 1.310276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1175 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=1.76239 heading=343.568 at 1.314589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.314797436333
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.314797460228
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.04558 heading=343.184 at 1.334725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.334933197622
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.33493319855
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.350484023965
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.350484048913
+PacketCapture: CAM 70 bytes -> UDP 9301
+** Event #1792   t=1.35947649224   Elapsed: 42.8497s (0m 42s)  33% completed  (33% total)
+     Speed:     ev/sec=99.6856   simsec/sec=0.0564186   ev/simsec=1766.89
+     Messages:  created: 1506   present: 96   in FES: 17
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.35947649224
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.359476515482
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.359476540161
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.716575 heading=343.182 at 1.410276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1177 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=1.89395 heading=343.906 at 1.414589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.414797436577
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.414797460616
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.12972 heading=343.184 at 1.434725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.434933197766
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.434933198794
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.45947649248
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.45947651588
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.459476540816
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.470484024116
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.470484049309
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.769145 heading=343.182 at 1.510276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1179 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.00071 heading=344.264 at 1.514589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.514797436827
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.514797461023
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.530484024197
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.530484049514
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.2287 heading=343.184 at 1.534725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.534933197923
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.534933199044
+** Event #2048   t=1.534933199044   Elapsed: 45.7415s (0m 45s)  38% completed  (38% total)
+     Speed:     ev/sec=88.5264   simsec/sec=0.060674   ev/simsec=1459.05
+     Messages:  created: 1709   present: 92   in FES: 15
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.559476492739
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.559476516309
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.559476541508
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.831029 heading=343.183 at 1.610276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1181 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.10751 heading=344.642 at 1.614589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.614797437081
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.614797461447
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.32487 heading=343.184 at 1.634725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.634933198093
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.634933199298
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.650484024455
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.650484050156
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.659476493017
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.659476516771
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.659476542238
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.903153 heading=343.183 at 1.710276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1183 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.23133 heading=345.041 at 1.714589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.714797437343
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.714797461887
+** Event #2304   t=1.71479749249   Elapsed: 49.8462s (0m 49s)  42% completed  (42% total)
+     Speed:     ev/sec=62.3675   simsec/sec=0.0438191   ev/simsec=1423.3
+     Messages:  created: 1911   present: 90   in FES: 15
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.43107 heading=343.184 at 1.734725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.734933198273
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.73493319956
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.759476493322
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.759476517265
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.759476543011
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.770484024637
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.770484050603
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=0.97968 heading=343.183 at 1.810276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1185 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.34979 heading=345.464 at 1.814589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.814797437611
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.814797462342
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.830484024735
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.830484050833
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.52099 heading=343.184 at 1.834725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.834933198461
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.834933199828
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.859476493645
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.859476517794
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.859476543821
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+** Event #2560   t=1.9   Elapsed: 53.2936s (0m 53s)  47% completed  (47% total)
+     Speed:     ev/sec=74.2584   simsec/sec=0.0537221   ev/simsec=1382.27
+     Messages:  created: 2112   present: 86   in FES: 14
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.03728 heading=343.183 at 1.910276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1187 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.46688 heading=345.907 at 1.914589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.914797437885
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.914797462816
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.6309 heading=343.184 at 1.934725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.934933198662
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.934933200102
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.950484025043
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.950484051551
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.959476493992
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.959476518359
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 1.959476544674
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.11101 heading=343.184 at 2.010276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1189 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.59374 heading=346.374 at 2.014589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.014797438164
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.014797463307
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.74804 heading=343.184 at 2.034725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.034933198876
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.034933200381
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.05947649437
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.059476518961
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.059476545568
+** Event #2816   t=2.070276   Elapsed: 56.2999s (0m 56s)  51% completed  (51% total)
+     Speed:     ev/sec=85.1536   simsec/sec=0.0566391   ev/simsec=1503.44
+     Messages:  created: 2313   present: 84   in FES: 14
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.070484025259
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.070484052044
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.20791 heading=343.184 at 2.110276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1191 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.70433 heading=346.863 at 2.114589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.114797438445
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.114797463807
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.130484025372
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.130484052298
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.85686 heading=343.184 at 2.134725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.134933199098
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.134933200662
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.159476494773
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.1594765196
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.1594765465
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.29663 heading=343.184 at 2.210276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1193 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.81851 heading=347.373 at 2.214589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.214797438721
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.214797464308
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.5104 speed=1.96938 heading=343.184 at 2.234725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.234933199324
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.234933200938
+** Event #3072   t=2.250276   Elapsed: 60.6834s (1m 00s)  56% completed  (56% total)
+     Speed:     ev/sec=58.4018   simsec/sec=0.0410638   ev/simsec=1422.22
+     Messages:  created: 2514   present: 85   in FES: 14
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.250484025712
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.250484053054
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.259476495207
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.259476520272
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.259476547465
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.37619 heading=343.184 at 2.310276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1195 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=2.9272 heading=347.901 at 2.314589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.314797438942
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.314797464754
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.5104 speed=2.0573 heading=343.184 at 2.334725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.334933199557
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.334933201159
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.359476495664
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.359476520977
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.359476548362
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.370484025949
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.370484053434
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.45717 heading=343.184 at 2.410276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1197 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.02024 heading=349.996 at 2.414589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.414797439102
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.414797465136
+** Event #3328   t=2.430276026071   Elapsed: 63.3401s (1m 03s)  60% completed  (60% total)
+     Speed:     ev/sec=96.3581   simsec/sec=0.0677518   ev/simsec=1422.22
+     Messages:  created: 2724   present: 94   in FES: 18
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.430484026071
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.430484053627
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.5104 speed=2.16109 heading=343.184 at 2.434725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.434933199797
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.434933201319
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.459476496153
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.459476521718
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.459476549296
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.5644 heading=343.184 at 2.510276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1199 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.13931 heading=352.245 at 2.514589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.51479743927
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.514797465521
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.5104 speed=2.2789 heading=343.184 at 2.534725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.534933200037
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.534933201487
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.550484026433
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.550484054207
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.559476496673
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.559476522492
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.559476550264
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.65411 heading=343.184 at 2.610276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1201 objects=2
+** Event #3584   t=2.610276337038   Elapsed: 66.9602s (1m 06s)  65% completed  (65% total)
+     Speed:     ev/sec=70.7172   simsec/sec=0.0497231   ev/simsec=1422.22
+     Messages:  created: 2926   present: 96   in FES: 18
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.25747 heading=354.595 at 2.614589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.614797439449
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.614797465916
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.5104 speed=2.38291 heading=343.184 at 2.634725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.634933200284
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.634933201666
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.659476497222
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.659476523303
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.659476551275
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.670484026682
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.67048405461
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.74187 heading=343.184 at 2.710276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1203 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.39238 heading=357.059 at 2.714589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.714797439647
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.714797466325
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.730484026806
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.730484054816
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=2.48856 heading=343.184 at 2.734725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.734933200532
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.734933201864
+PacketCapture: CAM 70 bytes -> UDP 9301
+** Event #3840   t=2.7594764978   Elapsed: 70.2305s (1m 10s)  68% completed  (68% total)
+     Speed:     ev/sec=78.2785   simsec/sec=0.0456218   ev/simsec=1715.82
+     Messages:  created: 3131   present: 93   in FES: 17
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.7594764978
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.759476524145
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.759476552326
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.81653 heading=343.184 at 2.810276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1205 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.50846 heading=359.626 at 2.814589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.814797439857
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.814797466747
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=2.57898 heading=343.184 at 2.834725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.83493320079
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.834933202074
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.850484027199
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.850484055449
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.859476498409
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.859476525032
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.859476553409
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51043 speed=1.91746 heading=343.184 at 2.910276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1207 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.59762 heading=2.14268 at 2.914589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.914797439959
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.914797467057
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=2.72898 heading=343.184 at 2.934725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.934933201063
+** Event #4096   t=2.934933202176   Elapsed: 72.9482s (1m 12s)  73% completed  (73% total)
+     Speed:     ev/sec=94.1988   simsec/sec=0.0645618   ev/simsec=1459.05
+     Messages:  created: 3334   present: 90   in FES: 16
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.934933202176
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.95947649905
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.959476525962
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.959476554202
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.970484027475
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 2.970484055532
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.01904 heading=343.184 at 3.010276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1209 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.69987 heading=5.95362 at 3.014589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.014797439774
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.014797467028
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.030484027613
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.030484055519
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=2.84879 heading=343.184 at 3.034725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.034933201339
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.034933201991
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.059476499724
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.059476526927
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.059476554921
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.11801 heading=343.184 at 3.110276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1211 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.8236 heading=10.6475 at 3.114589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.114797439629
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.11479746701
+** Event #4352   t=3.114797505162   Elapsed: 76.3503s (1m 16s)  77% completed  (77% total)
+     Speed:     ev/sec=75.2468   simsec/sec=0.0528681   ev/simsec=1423.3
+     Messages:  created: 3536   present: 87   in FES: 15
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=2.95809 heading=343.184 at 3.134725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.134933201619
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.134933201846
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.150484028032
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.150484055493
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.159476500435
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.159476527929
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.159476555671
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.23587 heading=343.184 at 3.210276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1213 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.91982 heading=15.5987 at 3.214589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.214797439527
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.214797466994
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=3.06676 heading=343.184 at 3.234725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.234933201744
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.234933201893
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.259476501188
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.259476528964
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.259476556448
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.2704840283
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.270484055474
+** Event #4608   t=3.280484055474   Elapsed: 79.7709s (1m 19s)  82% completed  (82% total)
+     Speed:     ev/sec=74.841   simsec/sec=0.0484381   ev/simsec=1545.09
+     Messages:  created: 3737   present: 83   in FES: 13
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.36516 heading=343.184 at 3.310276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1215 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51037 speed=3.98043 heading=20.7038 at 3.314589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.314797439466
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.314797466972
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.330484028429
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.330484055463
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=3.16187 heading=343.184 at 3.334725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.334933201683
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.334933202155
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.359476501977
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.359476530024
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.359476557242
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.46069 heading=343.184 at 3.410276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1217 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3182 lon=3.51037 speed=3.99343 heading=25.8232 at 3.414589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.414797439448
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.41479746695
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=3.2285 heading=343.184 at 3.434725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.434933201665
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.434933202409
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.450484028809
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.450484055191
+PacketCapture: CAM 70 bytes -> UDP 9301
+** Event #4864   t=3.459284461639   Elapsed: 83.3646s (1m 23s)  86% completed  (86% total)
+     Speed:     ev/sec=71.2362   simsec/sec=0.0497541   ev/simsec=1431.76
+     Messages:  created: 3939   present: 88   in FES: 15
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.459476502787
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.4594765311
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.459476557802
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.51365 heading=343.184 at 3.510276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1219 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3182 lon=3.51038 speed=3.97776 heading=31.776 at 3.514589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.514797439051
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.514797466436
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51039 speed=3.2693 heading=343.184 at 3.534725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.534933201268
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.534933202654
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.559476503622
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.559476532188
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.559476558106
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.570484029049
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.57048405467
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.58656 heading=343.184 at 3.610276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1221 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3182 lon=3.51038 speed=3.98567 heading=37.8017 at 3.614589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.614797438728
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.614797465923
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.630484029164
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.630484054414
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=3.31312 heading=343.184 at 3.634725173726
+** Event #5120   t=3.634725173726   Elapsed: 86.1583s (1m 26s)  90% completed  (90% total)
+     Speed:     ev/sec=91.64   simsec/sec=0.0628023   ev/simsec=1459.18
+     Messages:  created: 4148   present: 96   in FES: 18
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.634933200945
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.63493320289
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.659476504479
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.65947653329
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.659476558427
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.6465 heading=343.184 at 3.710276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1223 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3182 lon=3.51038 speed=3.97174 heading=42.8985 at 3.714589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.714797438503
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.714797465438
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=3.34182 heading=343.184 at 3.734725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.73493320072
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.734933203122
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.750484029508
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.750484053693
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.759476505351
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.759476534403
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.759476558764
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.71295 heading=343.184 at 3.810276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1225 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3182 lon=3.51039 speed=3.97578 heading=48.0247 at 3.814589411509
+** Event #5376   t=3.814589464976   Elapsed: 94.6377s (1m 34s)  95% completed  (95% total)
+     Speed:     ev/sec=30.1904   simsec/sec=0.0212116   ev/simsec=1423.3
+     Messages:  created: 4350   present: 98   in FES: 18
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.814797438377
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.814797464976
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=3.38226 heading=343.184 at 3.834725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.834933200594
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.834933203345
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.859476506245
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.859476535529
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.85947655912
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.870484029728
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.870484053245
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9101
+PacketCapture: CAM 85 bytes -> UDP 9302
+CarlaCaService: sent CAM hero lat=50.3184 lon=3.51042 speed=2.71295 heading=343.184 at 3.910276337038
+PacketCapture: CPM 130 bytes -> UDP 9602
+CPM_A1_TX frame=1225 objects=2
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9103
+PacketCapture: CAM 85 bytes -> UDP 9304
+CarlaCaService: sent CAM hero lat=50.3182 lon=3.51039 speed=3.97578 heading=48.0247 at 3.914589411509
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.914797438355
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.914797464537
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.930484029834
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.930484053028
+CarlaCaService: sent ASN.1 CAM 41 bytes on port 9102
+PacketCapture: CAM 85 bytes -> UDP 9303
+CarlaCaService: sent CAM hero lat=50.3183 lon=3.51038 speed=3.38226 heading=343.184 at 3.934725173726
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.934933200572
+CamUdpExportService: exported 41 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.93493320356
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.959476507157
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.959476536667
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 3.959476559492
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+** Event #5649   t=4   Elapsed: 94.7761s (1m 34s)  100% completed  (100% total)
+     Speed:     ev/sec=1964.69   simsec/sec=1.33925   ev/simsec=1467.01
+     Messages:  created: 4562   present: 86   in FES: 14
+
+<!> Simulation time limit reached -- at t=4s, event #5649
+
+Calling finish() at end of Run #0...
+[INFO]	Radio signal arrival computation count = 537
+[INFO]	Transmission count = 179
+[INFO]	Radio frame send count = 537
+[INFO]	Reception computation count = 537
+[INFO]	Interference computation count = 1794
+[INFO]	Reception decision computation count = 537
+[INFO]	Listening decision computation count = 720
+[INFO]	Reception cache hit = 85.7143 %
+[INFO]	Interference cache hit = 66.6667 %
+[INFO]	Noise cache hit = 0 %
+[INFO]	SNIR cache hit = 50 %
+[INFO]	Reception decision cache hit = 50 %
+[INFO]	Reception result cache hit = 0 %
+
+End.

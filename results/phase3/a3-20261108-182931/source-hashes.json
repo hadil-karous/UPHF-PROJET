@@ -1,0 +1,19 @@
+{
+  "scripts/cpm/a3_build.py": "f020a021b057106ff27b966385687ca9327f92341071a126f56f8dfcb53ffdb6",
+  "scripts/cpm/a3_finalize.py": "eb45a5ba177c474fbaa11fa6b7631b093395d6c5a70034dcbafdb7831d16c5ff",
+  "scripts/cpm/a3_native.py": "3e6d3d8556357688791ca347791b0125001d30cb1ad8335daf2601c3a781ee82",
+  "scripts/cpm/a3_preserve.py": "17ca936126474f9812167329211c66e9e984eef84f87e449f25dbb38f7c6a9c3",
+  "scripts/cpm/a3_recorded.py": "71928fa9bdc988ac1f08c9bbf961746b99ac9f615897c74d1c67fd234af7fd9d",
+  "scripts/cpm/a3_verify_native.py": "b091b57f3ede3422b4fbf307ee8d173ec352d5220458faf27e9517a7ef1895e7",
+  "scripts/cpm/run-a3-validation.ps1": "08a5414eedc87ad6e12b697e6482ad269bb3e412bde16246a5ab8f7199c94a87",
+  "tests/cpm/test_a3.cpp": "4963257c6dfaa7e16f6d5f7e9b3831fce6f99614adbf5210ec1d063c397f6a23",
+  "artery-services/F2MD/F2MD_CPService.h": "3b987d7a2a7d87af60e69ea69d0d5bda33cbc1a377de343e5d02ff2f21d52f97",
+  "artery-services/F2MD/F2MD_CPService.cc": "f9d9ebba14c575590c9d543b049bd33190e5ce96b92f4b554bbe9bac2baebeec",
+  "artery-services/F2MD/F2MD_CPFacility.cc": "3512fddad328a9762b598c041e8b0acf776b8d174d1e3abd76f3ea71c14e263c",
+  "artery-services/F2MD/mdFiles/mdChecks/CpmChecks.cc": "933ae4a45b02e00a8f7b70d0d0a14e4254ef215b74081686d2c4eaf2168b95a4",
+  "artery-services/F2MD/A3ReplayService.cc": "3dcf84b31be18cc76a6a65d7053e91c6c10fd0c9e70dc44615d4b444268d4f7c",
+  "artery-services/F2MD/A3ReplayService.ned": "ca5fedec701d2734fd26a2da63144896b847142217b653bf55b27ac2b9f33624",
+  "artery-services/cpm/R2ToLegacy.h": "8e9a01333a1cf304d1de9e4bfafac2183199f65d613d14a92278ac157f6382ce",
+  "artery-services/cpm/R2Temporal.h": "d97b4243e02bce4a75c4056296778a2a0a196fe62cfb0115d8070befc5b48722",
+  "artery-services/cpm/TemporalPlausibility.h": "134e1d2d3ad8f52aead5c40f3b5579c51fe36a1ee43401cae9efcc67c1b5c3da"
+}

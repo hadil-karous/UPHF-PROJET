@@ -1,0 +1,218 @@
+{
+  "carla_measurement_time_s": 486.1748317666206,
+  "count": 2,
+  "frame": "ENU",
+  "frame_id": 1225,
+  "measurement_time_s": 3.7,
+  "objects": [
+    {
+      "class": "Car",
+      "class_id": 1,
+      "hits": 73,
+      "track_id": 0,
+      "vx": -0.8790213278376302,
+      "vy": -2.475195740213744,
+      "x": -1.5220484235059386,
+      "y": -4.218588805706352,
+      "z": 0.8146385277066432,
+      "estimation_quality": {
+        "schema_version": 1,
+        "phase": "measurement_updated",
+        "qualification": "uncalibrated_estimate",
+        "physically_calibrated": false,
+        "reasons": [
+          "physical_uncertainty_not_calibrated"
+        ],
+        "track_age_s": 3.6000000536441803,
+        "last_measurement_age_s": 0.0,
+        "hits": 73,
+        "misses": 0,
+        "consecutive_updates": 73,
+        "velocity_available": true,
+        "current_update": {
+          "measurement_interval_s": 0.05000000074505806,
+          "innovation_world_m": [
+            -0.6201511844217986,
+            0.0390908852801779,
+            -0.06358208866123083
+          ],
+          "innovation_covariance_diagonal_model_m2": [
+            0.8171309078443489,
+            0.8171309078443489,
+            0.8171309078443489
+          ],
+          "normalized_innovation_squared_model": 0.4774733975973793,
+          "position_correction_world_m": [
+            -0.24068249802869524,
+            0.015171287511380527,
+            -0.02467639555205381
+          ],
+          "velocity_correction_world_m_s": [
+            -0.21729382101799966,
+            0.01369699525354573,
+            -0.022278430390140262
+          ]
+        },
+        "last_update": {
+          "measurement_interval_s": 0.05000000074505806,
+          "innovation_world_m": [
+            -0.6201511844217986,
+            0.0390908852801779,
+            -0.06358208866123083
+          ],
+          "innovation_covariance_diagonal_model_m2": [
+            0.8171309078443489,
+            0.8171309078443489,
+            0.8171309078443489
+          ],
+          "normalized_innovation_squared_model": 0.4774733975973793,
+          "position_correction_world_m": [
+            -0.24068249802869524,
+            0.015171287511380527,
+            -0.02467639555205381
+          ],
+          "velocity_correction_world_m_s": [
+            -0.21729382101799966,
+            0.01369699525354573,
+            -0.022278430390140262
+          ]
+        },
+        "legacy_score_is_probability": false,
+        "model": {
+          "frame": "CARLA_world",
+          "covariance_scope": "uncalibrated_tracker_state_only",
+          "numerically_valid": true,
+          "minimum_covariance_eigenvalue": 0.1790239656687631,
+          "state_covariance_diagonal": [
+            0.19405147008877893,
+            0.19405147008877893,
+            0.19405147008877893,
+            2.2214801237469044,
+            2.2214801237469044,
+            2.2214801237469044
+          ],
+          "process_noise_diagonal_per_step": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612
+          ],
+          "measurement_noise_diagonal": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "initial_covariance_diagonal": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "xy_velocity_model_sigma_m_s": 2.1078330691717047
+        }
+      }
+    },
+    {
+      "class": "Car",
+      "class_id": 1,
+      "hits": 51,
+      "track_id": 1,
+      "vx": 0.4293352728462563,
+      "vy": -3.24639023137847,
+      "x": -1.6467502917790213,
+      "y": -13.762365726739358,
+      "z": 0.8425825920815884,
+      "estimation_quality": {
+        "schema_version": 1,
+        "phase": "prediction_only",
+        "qualification": "insufficient_observation",
+        "physically_calibrated": false,
+        "reasons": [
+          "physical_uncertainty_not_calibrated",
+          "no_measurement_update_for_this_state"
+        ],
+        "track_age_s": 3.6000000536441803,
+        "last_measurement_age_s": 0.05000000074505806,
+        "hits": 51,
+        "misses": 1,
+        "consecutive_updates": 0,
+        "velocity_available": true,
+        "current_update": null,
+        "last_update": {
+          "measurement_interval_s": 0.10000000149011612,
+          "innovation_world_m": [
+            0.7444740652695376,
+            -0.16277370331393826,
+            -0.06763932947413642
+          ],
+          "innovation_covariance_diagonal_model_m2": [
+            1.022798646330287,
+            1.022798646330287,
+            1.022798646330287
+          ],
+          "normalized_innovation_squared_model": 0.57226512113723,
+          "position_correction_world_m": [
+            0.38053436514349315,
+            -0.08320100154220711,
+            -0.03457352042324435
+          ],
+          "velocity_correction_world_m_s": [
+            0.32979126405307735,
+            -0.07210640084697761,
+            -0.029963246548960445
+          ]
+        },
+        "legacy_score_is_probability": false,
+        "model": {
+          "frame": "CARLA_world",
+          "covariance_scope": "uncalibrated_tracker_state_only",
+          "numerically_valid": true,
+          "minimum_covariance_eigenvalue": 0.3283578477657122,
+          "state_covariance_diagonal": [
+            0.3833828313154888,
+            0.3833828313154888,
+            0.3833828313154888,
+            2.364375027336737,
+            2.364375027336737,
+            2.364375027336737
+          ],
+          "process_noise_diagonal_per_step": [
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612,
+            0.10000000149011612
+          ],
+          "measurement_noise_diagonal": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "initial_covariance_diagonal": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ],
+          "xy_velocity_model_sigma_m_s": 2.17456893536937
+        }
+      }
+    }
+  ],
+  "position_source": "semantic_lidar_centroid",
+  "reference": {
+    "heading_deg": 196.8593034138321,
+    "latitude": 50.318369243757544,
+    "longitude": 3.5104077323212692
+  },
+  "schema_version": 2,
+  "time_base": "sumo_simulation_seconds",
+  "velocity_frame": "ground_ENU"
+}

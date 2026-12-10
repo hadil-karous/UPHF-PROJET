@@ -1,0 +1,9 @@
+{
+  "kind": "Static DOM check plus isolated JS execution with stub DOM; not a real browser test",
+  "missingDomIds": [
+    "f2md"
+  ],
+  "selectedRun": "integrated/run-20261105-151425",
+  "messageAfterRefresh": "Erreur de lecture : Cannot set properties of null (setting 'textContent')",
+  "canvasContextCalls": 0
+}

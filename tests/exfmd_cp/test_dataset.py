@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 from scripts.exfmd_cp.capture import SidecarWatcher
-from scripts.exfmd_cp.importers import import_run
+from scripts.exfmd_cp.importers import finalize_run, import_run
 from scripts.exfmd_cp.pipeline import build, dump_lines, split_runs
 from scripts.exfmd_cp.quality import validate
 from scripts.exfmd_cp.storage import Recorder, json_lines, read_json, write_json
@@ -261,6 +261,70 @@ class DatasetTests(unittest.TestCase):
         self.capture([a, b])
         build(self.root)
         self.assertIn("inconsistent timestamps", " ".join(validate(self.root)["errors"]))
+
+    def test_frame_clock_conflicts_across_observers_and_reference_fail(self):
+        a, b = fixture(), fixture(1.5)
+        b["frame_id"] = a["frame_id"]
+        with Recorder(self.root, "live") as rec:
+            rec.append("perception", a, observer_id="A")
+            rec.append("perception", b, observer_id="B")
+            rec.append("reference", {"frame_id": a["frame_id"], "sumo_time_s": 1.5})
+            rec.append("reference", {"frame_id": a["frame_id"], "sumo_time_s": 1.6})
+        build(self.root)
+        report = validate(self.root)
+        self.assertFalse(report["passed"])
+        self.assertFalse(report["temporal_ready"])
+        errors = " ".join(report["errors"])
+        self.assertIn("Producer frame has inconsistent timestamps", errors)
+        self.assertIn("Perception/reference timestamp mismatch", errors)
+        self.assertIn("Conflicting reference timestamps", errors)
+
+    def test_final_poll_rejects_an_unchanged_partial_record(self):
+        source = Path(self.temp.name) / "sidecars"
+        source.mkdir()
+        (source / "frames.jsonl").write_bytes(b'{"frame_id":20}\n{"frame_id":')
+        with self.assertRaisesRegex(ValueError, "Unterminated final JSONL record"):
+            with Recorder(self.root, "partial") as rec:
+                watcher = SidecarWatcher(rec, [("reference", source)])
+                watcher.poll()
+                watcher.poll(final=True)
+        metadata = read_json(self.root / "metadata/partial.json")
+        self.assertFalse(metadata["capture_complete"])
+        self.assertEqual(metadata["capture_counts"]["reference"], 1)
+
+    def test_finalize_keeps_reference_in_the_live_run_and_preserves_raw_perception(self):
+        source = Path(self.temp.name) / "simulation"
+        source.mkdir()
+        frame = {"frame_id": 20, "carla_time_s": 3.0, "sumo_time_s": 1.0}
+        (source / "frame-times.jsonl").write_text(json.dumps(frame) + "\n")
+        (source / "positions.csv").write_text("carla_frame,sumo_time,sumo_id,x\n20,1.0,hero,3.0\n")
+        dump_lines(source / "ros-messages.jsonl", [
+            {"topic": "/carla/hero/perceived_objects", "message": {"data": json.dumps(fixture())}}
+        ])
+        write_json(source / "fusion/frame-20.json", {
+            "contract": fixture(), "tracked_world": [{"track_id": 0, "score": 1.0, "x": 999.0}]
+        })
+        topic = "/carla/hero/perceived_objects"
+        with Recorder(self.root, "live", {"topics": [[topic, "hero"]]}) as rec:
+            rec.append("perception", fixture(), observer_id="hero", source=topic)
+            with self.assertRaisesRegex(ValueError, "cleanly closed"):
+                finalize_run(source, self.root, "live")
+        path = self.root / "raw/live/perception.jsonl"
+        original = path.read_bytes()
+        self.assertEqual(finalize_run(source, self.root, "live")["reference"], 2)
+        self.assertEqual(path.read_bytes(), original)
+        with self.assertRaisesRegex(ValueError, "already finalized"):
+            finalize_run(source, self.root, "live")
+        rows, graphs, report = self.built()
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["score"], 1.0)
+        self.assertEqual(rows[0]["x"], 3.0)
+        self.assertEqual(report["capture_counts_by_run"]["live"]["reference"], 2)
+        self.assertEqual(report["reference_time_matched_observations"], 1)
+        self.assertEqual(len(graphs[0]["reference_refs"][0]), 2)
+        archive = self.root / "raw/live/finalized/original/positions.csv"
+        archive.write_bytes(archive.read_bytes() + b"\n")
+        self.assertIn("checksum mismatch", " ".join(validate(self.root)["errors"]))
 
     def test_reference_only_run_does_not_fill_test_partition(self):
         self.capture([fixture(speed=2)], run="a")

@@ -1,0 +1,39 @@
+Chapter 1. Con texte et Dénition du Pro jet
+particulièremen t adaptés à l'étude des p erformances réseau, de la propagation radio, de
+la congestion du canal et des services de sécurité routière fondés sur les messages V2X.
+V eins asso cie SUMO et OMNeT++ au mo y en de l'in terface T raCI et fournit un
+so cle op en-source largemen t utilisé p our la co-sim ulation mobilitéréseau v éhiculaire [ ? ].
+Artery s'inscrit dans cet écosystème et cible plus sp éciquemen t la sim ulation ITS-G5
+europ éenne en s'appuy an t notammen t sur V anetza p our les mécanismes GeoNet w orking
+et BTP [ ? , ? ]. VENTOS rep ose égalemen t sur SUMO et OMNeT++, mais s'orien te
+v ers la pile IEEE W A VE et prop ose des p ossibilités d'in tégration de t yp e har dwar e-in-
+the-lo op [ ? ].
+Le tableau 1.1 syn thétise leurs principales caractéristiques p our les dimensions mobilité,
+réseau et in terop érabilité C-ITS.
+T able 1.1: Comparaison des framew orks orien tés mobilité et comm unication V2X.
+F ramew ork Mobilité Sim ulation V2X Pile ETSI ITS-G5 HIL
+V eins Oui Oui P artiel Non
+Artery Oui Oui Oui Non
+VENTOS Oui Oui Non Oui
+V aN3T win Oui Oui Oui Non
+Le tableau 1.1 mon tre que les framew orks orien tés réseau fournissen t un b on niv eau de
+réalisme p our la mobilité et la comm unication V2X. Cep endan t, ils rep osen t généralemen t
+sur des mo dèles de p erception simpliés et ne repro duisen t pas directemen t l'acquisition
+d'informations par des capteurs LiD AR, caméra ou radar.
+1.3.2 F ramew orks in tégran t la p erception 3D
+Les b esoins de conduite autonome et de p erception co op érativ e on t conduit à asso cier les
+sim ulateurs réseau à des en vironnemen ts 3D tels que CARLA. Con trairemen t aux mo dèles
+géométriques simpliés, ces en vironnemen ts p ermetten t de représen ter la scène routière,
+les obstacles, les o ccultations, les capteurs virtuels et les ob jets détectés par les v éhicules
+ou les RSU.
+CARLA fournit un en vironnemen t de conduite autonome en trois dimensions ainsi
+que des capteurs virtuels congurables. Il p eut être in terconnecté à des framew orks de
+comm unication ou de conduite co op érativ e tels que V aN3T win et Op enCD A. Op enCD A
+facilite notammen t l'exp érimen tation de fonctions co op érativ es de p erception, de fusion
+et de con trôle dans CARLA [ ? ]. T outefois, la présence d'une liaison V2X dans un tel
+framew ork ne garan tit pas à elle seule une implémen tation complète de la pile ETSI
+ITS-G5 ni du format exact de CPM étudié.
+Le tableau 1.2 compare les solutions selon leurs capacités de p erception, leur supp ort
+des CPM, la présence de mécanismes de détection et leur capacité à exploiter des données
+réelles.
+8

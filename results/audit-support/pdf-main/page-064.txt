@@ -1,0 +1,40 @@
+Chapter 4. V alidation exp érimen tale et résultats
+T able 4.5: P aramètres des scénarios d'attaque CPM.
+A ttaque Manipulation P aramètres
+exp érimen taux
+A ddOb j Ajout d'un ob jet ctif
+dans le message CPMNom bre d'ob jets a joutés,
+distance relativ e, durée de
+l'attaque et nom bre de
+rép étitions.
+DropOb j Suppression d'un ob jet
+réellemen t détectéClasse de l'ob jet
+supprimé, zone de
+p erception, durée de
+l'attaque et nom bre de
+rép étitions.
+T able 4.6: Résultats de détection des attaques CPM (v aleurs préliminaires).
+A ttaque CPM malv eillan ts Alertes correctes TPR FPR Latence mo y enne
+A ddOb j 30 7 23,3 % 8,5 % 12 ms
+DropOb j 30 3 10,0 % 5,2 % 15 ms
+4.6.2 Discussion des faux p ositifs et limites
+Les résultats mon tren t un écart signicatif en tre les deux t yp es d'attaques. L'injection
+d'ob jets fan tômes (A ddOb j) est détectée a v ec un TPR de 23,3 %, ce qui reste faible mais
+cohéren t a v ec le fait que F2MD a été conçu p our les CAM et adapté aux CPM via le
+con v ertisseur r2 → r1. Le FPR de 8,5 % indique que le détecteur signale à tort en viron un
+message légitime sur douze.
+La suppression d'ob jets (DropOb j) est nettemen t plus dicile à détecter, a v ec un TPR
+de 10,0 %. Ce résultat conrme l'analyse théorique du c hapitre précéden t : l'absence d'un
+ob jet dans un CPM ne se distingue pas aisémen t d'une limitation légitime du c hamp de
+p erception de l'émetteur.
+T rois limites doiv en t être signalées. Premièremen t, le mo de séman tique utilisé comme
+pip eline principal fournit une p erception sans bruit, ce qui réduit les faux p ositifs mais ne
+représen te pas les incertitudes d'un système em barqué réel. Deuxièmemen t, l'adaptateur
+r2→ r1 écarte les c hamps propres à la Release 2 ( PerceptionRegionContainer , SensorInformationContainer ),
+qui p ourraien t améliorer la détection en fournissan t des informations sur la zone couv erte
+par l'émetteur. T roisièmemen t, les scénarios testés se limiten t à un attaquan t isolé ; les
+coalitions de stations compromises resten t hors du p érimètre de cette év aluation.
+Ces résultats préliminaires constituen t une baseline p our le framew ork. L'amélioration
+du TPR passe par l'exploitation des c hamps r2 dans le détecteur et par l'enric hissemen t
+des v érications de plausibilité a v ec les informations de la zone de p erception.
+56

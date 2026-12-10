@@ -1,0 +1,42 @@
+OMNeT++ Discrete Event Simulation  (C) 1992-2019 Andras Varga, OpenSim Ltd.
+Version: 5.6.2, build: internal, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from /evidence/qualification-20261108-192445/native-20261108-183512-873613/ned:  1
+Loading NED files from /artery/src:  153
+Loading NED files from /artery/extern/veins/src/veins:  43
+Loading NED files from /artery/extern/inet/src:  670
+
+Preparing for running configuration General, run #0...
+Assigned runID=General-0-20261108-18:35:57-58
+Setting up network "artery.envmod.World"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.4e-05s (0m 00s)  0% completed  (0% total)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 24   present: 24   in FES: 6
+** Event #1   t=0   Elapsed: 32.7643s (0m 32s)  0% completed  (0% total)
+     Speed:     ev/sec=0.030521   simsec/sec=0   ev/simsec=0
+     Messages:  created: 24   present: 24   in FES: 6
+
+<!> SIGINT or SIGTERM received, exiting -- at t=0s, event #1
+
+Calling finish() at end of Run #0...
+[INFO]	Radio signal arrival computation count = 0
+[INFO]	Transmission count = 0
+[INFO]	Radio frame send count = 0
+[INFO]	Reception computation count = 0
+[INFO]	Interference computation count = 1
+[INFO]	Reception decision computation count = 0
+[INFO]	Listening decision computation count = 1
+[INFO]	Reception cache hit = -nan %
+[INFO]	Interference cache hit = -nan %
+[INFO]	Noise cache hit = -nan %
+[INFO]	SNIR cache hit = -nan %
+[INFO]	Reception decision cache hit = -nan %
+[INFO]	Reception result cache hit = -nan %
+
+End.

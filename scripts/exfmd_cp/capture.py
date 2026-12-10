@@ -1,7 +1,6 @@
 """Optional ROS subscriber and native-log sidecar capture, independent of control."""
 import hashlib
 import json
-import threading
 import time
 from pathlib import Path
 
@@ -43,12 +42,14 @@ class SidecarWatcher:
                 archive.parent.mkdir(parents=True, exist_ok=True)
                 if not archive.exists():
                     archive.write_bytes(content)
+                partial = False
                 try:
                     if path.suffix == ".jsonl":
                         lines = content.decode("utf-8-sig").splitlines(keepends=True)
                         if lines and not lines[-1].endswith(("\n", "\r")):
                             if final:
                                 raise ValueError(f"Unterminated final JSONL record: {path}")
+                            partial = True
                             lines = lines[:-1]
                         parsed = [json.loads(line) for line in lines if line.strip()]
                         previous = self.line_counts.get(key, [])
@@ -65,12 +66,14 @@ class SidecarWatcher:
                     self.recorder.append(channel, value, source=archive.relative_to(self.recorder.path).as_posix())
                 if path.suffix == ".jsonl":
                     self.line_counts[key] = parsed
-                self.seen[key] = signature
+                if not partial:
+                    self.seen[key] = signature
 
 
 def record_ros(root, run_id, topics, cpm_topics=(), sidecars=(), metadata=None):
     # Lazy imports keep Windows offline operation independent of ROS installations.
     import rclpy
+    from rclpy.executors import ExternalShutdownException
     from rclpy.node import Node
     from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy
     from std_msgs.msg import String, ByteMultiArray
@@ -119,11 +122,12 @@ def record_ros(root, run_id, topics, cpm_topics=(), sidecars=(), metadata=None):
             watcher.poll()
 
     node = PassiveNode()
+    print("Passive ROS subscriptions ready", flush=True)
     complete = False
     try:
         rclpy.spin(node)
         complete = True
-    except KeyboardInterrupt:
+    except (KeyboardInterrupt, ExternalShutdownException):
         complete = True
     finally:
         try:
@@ -132,6 +136,8 @@ def record_ros(root, run_id, topics, cpm_topics=(), sidecars=(), metadata=None):
             complete = False
             raise
         finally:
-            node.destroy_node()
-            rclpy.shutdown()
-            recorder.close(complete=complete)
+            try:
+                node.destroy_node()
+                rclpy.try_shutdown()
+            finally:
+                recorder.close(complete=complete)

@@ -1,0 +1,35 @@
+Chapter 1. Con texte et Dénition du Pro jet
+Elle a fait l'ob jet d'un relev é LiD AR et d'une n umérisation complète (GeoJSON, c hier
+.xodr ) en vue de sa reconstruction dèle dans CARLA.
+Le v éhicule instrumen té utilisé est un Origin DS7 , équip é de capteurs em barqués
+p ermettan t l'enregistremen t de tra jectoires réelles. Les données de tra jectoire collectées
+(13 c hiers binaires .trj , soit 75 187 p oin ts) on t été rejouées dans la sim ulation via
+un mo dule de repla y dédié, p ermettan t de v alider le comp ortemen t du framew ork sur des
+prols de conduite réels plutôt que sur des tra jectoires puremen t syn thétiques. Au-delà du
+rejeu de tra jectoires, le v éhicule Origin DS7 a été in tégré dans une b oucle exp érimen tale
+de comm unication V2X. Équip é d'un cub e C-ITS et d'une in terface ITS-G5, il émet des
+CAM con tenan t son état cinématique réel, notammen t sa p osition, sa vitesse et son cap.
+Ces messages son t reçus par le framew ork et utilisés p our sync hroniser un v éhicule fan tôme
+dans CARLA.
+Dans le sens in v erse, les CAM générés par les v éhicules sim ulés son t exp ortés v ers
+l'équip emen t ITS-G5 em barqué dans le DS7. Le v éhicule réel reçoit ainsi les informations
+co op érativ es issues de l'en vironnemen t sim ulé. Cette comm unication bidirectionnelle
+p ermet de v alider l'in terfaçage en tre ExFMD-CP et une station ITS ph ysique, tout en
+conserv an t la sim ulation p our les scénarios de p erception collectiv e, les attaques CPM et
+les mécanismes de détection.
+1.7 Syn thèse
+Ce c hapitre a p osé le cadre du pro jet en présen tan t l'organisme d'accueil, le con texte des
+comm unications V2X et l'état de l'art des framew orks de co-sim ulation p our les systèmes
+de transp ort in telligen ts co op ératifs. Il a mis en évidence une couv erture fragmen tée des
+b esoins : certaines solutions privilégien t la mobilité et la comm unication V2X, tandis que
+d'autres in tègren t une p erception 3D par capteurs virtuels.
+Le pro jet ExFMD-CP rép ond à ce b esoin d'in tégration en asso cian t mobilité routière,
+comm unication ITS-G5, p erception virtuelle, génération de CPM Release 2 et in terfaçage
+a v ec une station ITS-G5 ph ysique. Les mécanismes d'injection et de détection de comp ortemen ts
+malv eillan ts constituen t ensuite des cas d'usage p ermettan t d'év aluer les capacités de
+l'en vironnemen t.
+Le c hapitre suiv an t dév elopp e les fondemen ts théoriques liés au format CPM ETSI Release 2,
+aux mécanismes d'attaque sur la p erception collectiv e, et aux appro c hes de détection
+de comp ortemen ts malv eillan ts, a v an t de présen ter l'arc hitecture détaillée du framew ork
+ExFMD-CP .
+14

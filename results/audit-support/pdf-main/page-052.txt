@@ -1,0 +1,12 @@
+Chapter 4. V alidation exp érimen tale et résultats
+4.4 V alidation des services V2X et de l'in terfaçage réel
+4.4.1 Éc hanges CAM en tre v éhicules sim ulés
+logos/cam_reception.png
+Figure 4.7: Réception des messages CAM en tre les v éhicules sim ulés dans
+Artery/OMNeT++.
+Les trois v éhicules sim ulés sur la piste Gyro via émetten t des messages CAM conformes
+à ETSI EN 302 637-2 via CarlaCaService . La gure 4.7 conrme que les messages
+son t correctemen t émis et reçus en tre les n÷uds du réseau ITS-G5 sim ulé. Les règles de
+génération ETSI son t resp ectées : les CAM ne son t émis qu'en cas de v ariation signicativ e
+de vitesse (seuil 0,5 m/s) ou de cap (seuil 4 ° ).
+44

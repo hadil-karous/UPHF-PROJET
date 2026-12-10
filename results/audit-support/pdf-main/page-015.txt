@@ -1,0 +1,38 @@
+Chapter 1. Con texte et Dénition du Pro jet
+sur une co-sim ulation m ulti-sim ulateurs sync hronisée, don t les comp osan ts son t présen tés
+à la section 1.5.
+1.3 État de l'art : framew orks de sim ulation p our les
+STI
+La sim ulation des Systèmes de T ransp ort In telligen ts Co op ératifs ( Co op er ative Intel ligent
+T r ansp ort Systems , C-ITS) mobilise plusieurs dimensions complémen taires. La première
+est la mobilité , qui décrit les déplacemen ts, in teractions et tra jectoires des v éhicules sur
+le réseau routier. La deuxième est la comm unication V2X , qui mo délise la transmission
+des messages en tre v éhicules, infrastructures et autres usagers. La troisième est la p erception ,
+qui représen te l'acquisition et le traitemen t de données issues de capteurs tels que les
+caméras, LiD AR, radars ou capteurs GNSS.
+Ces trois dimensions son t généralemen t prises en c harge par des outils sp écialisés : un
+sim ulateur de trac p our la mobilité, un sim ulateur réseau à év énemen ts discrets p our la
+comm unication, et un sim ulateur 3D p our la scène routière ainsi que les capteurs virtuels.
+La co-sim ulation consiste à in terconnecter ces outils an d'exploiter leurs capacités
+resp ectiv es, tout en main tenan t une cohérence temp orelle, géométrique et séman tique
+en tre les données éc hangées.
+L'analyse des solutions existan tes est réalisée selon les critères suiv an ts :
+ la prise en c harge de la mobilité routière et des tra jectoires des v éhicules ;
+ la disp onibilité d'une sim ulation réseau V2X et d'un mo dèle de propagation radio ;
+ le niv eau de compatibilité a v ec l'écosystème ETSI C-ITS, notammen t p our GeoNet w orking,
+BTP et les services de la couc he F acilities ;
+ la prise en c harge explicite des messages CAM, DENM et CPM, en distinguan t les
+fonctions disp onibles nativ emen t de celles a joutées par extension ;
+ la présence d'une p erception 3D par capteurs virtuels ou par mo dèles simpliés ;
+ l'in tégration év en tuelle d'un mécanisme de détection de comp ortemen ts malv eillan ts
+;
+ la p ossibilité d'utiliser des données réelles, des tra jectoires enregistrées ou une
+appro c he de t yp e har dwar e-in-the-lo op .
+Cette grille d'analyse p ermet de comparer les framew orks sur la base de leurs fonctionnalités
+eectiv emen t disp onibles. Elle évite notammen t d'assimiler la présence d'une comm unication
+V2X générique à une conformité complète a v ec les sp écications ETSI, ou la présence d'un
+sim ulateur 3D à une c haîne complète de p erception et de génération de CPM.
+1.3.1 F ramew orks couplan t mobilité et comm unication
+Les framew orks historiques de sim ulation des réseaux v éhiculaires son t principalemen t
+orien tés v ers le couplage en tre mobilité routière et comm unication sans l. Ils son t
+7

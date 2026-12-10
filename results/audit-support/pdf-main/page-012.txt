@@ -1,0 +1,42 @@
+Chapter 1. Con texte et Dénition du Pro jet
+n umériques, a v ec un fo cus sur la couc he ph ysique et les récepteurs. Ses activités s'étenden t
+égalemen t à la sécurité des systèmes de transp ort in telligen ts co op ératifs (C-ITS), domaine
+dans lequel s'inscrit directemen t le présen t pro jet.
+A doptan t une appro c he  de b out en b out  , le group e dév elopp e des systèmes
+de télécomm unications inno v an ts, optimisan t le compromis p erformance/complexité et
+les transmissions m ultimédia (images et vidéo). Les domaines d'application incluen t
+notammen t la sécurité des transp orts, les comm unications radiofréquences, les réseaux
+m ulti-cellulaires et les comm unications radio-optiques sur bre.
+La rec herc he actuelle du group e se concen tre sur l'in telligence articielle em barquée
+et la cyb ersécurité, a v ec des applications dans :
+ l'optimisation de transmissions vidéo et systèmes de comm unication ;
+ la détection et l'attén uation d'attaques dans les systèmes de transp ort in telligen ts
+co op ératifs (C-ITS) et l'industrie du futur ;
+ le prolage et la détection d'acteurs malv eillan ts sur les réseaux so ciaux en utilisan t
+des mo dèles de t yp e LLM ( L ar ge L anguage Mo dels ).
+Le group e particip e égalemen t à des pro jets in ternationaux et transfron taliers, comme
+le pro jet In terreg CrossS3 SecuW eb, qui vise à renforcer la sécurité des données dans
+les en treprises et organisations, en exploran t l'utilisation de tec hnologies telles que la
+blo c k c hain, l'In ternet quan tique, la 5G, l'IA et l'IoT.
+C'est dans ce con texte de rec herc he sur la sécurité des C-ITS que s'inscrit le présen t
+pro jet de n d'études, don t l'ob jet est le dév elopp emen t du framew ork ExFMD-CP p our
+la détection d'attaques sur les messages de p erception collectiv e.
+1.2 Con texte tec hnique
+A v an t de présen ter les asp ects scien tiques du stage, il est essen tiel de situer les tra v aux
+dans leur con texte général et de rapp eler les standards et proto coles sur lesquels rep ose
+la comm unication V2X.
+1.2.1 Comm unications v éhiculaires V2X
+Les comm unications de t yp e V ehicle-to-Everything (V2X) désignen t l'ensem ble des éc hanges
+de données en tre un v éhicule et son en vironnemen t immédiat : autres v éhicules (V2V),
+infrastructure routière (V2I), piétons (V2P) et réseau cellulaire (V2N). La comm unication
+V2I s'appuie notammen t sur les unités de b ord de route ( R o ad-Side Units , RSU),
+des équip emen ts xes installés le long des routes ou aux in tersections, qui éc hangen t
+des messages a v ec les v éhicules à pro ximité et relaien t les informations de trac. Ces
+comm unications s'inscriv en t dans le cadre plus large des Systèmes de T ransp ort In telligen ts
+(ITS), don t l'ob jectif est d'améliorer la sécurité, l'ecacité et la uidité du trac routier.
+Du p oin t de vue tec hnologique, deux familles co existen t aujourd'h ui : le DSR C
+( De dic ate d Short-R ange Communic ations ), basé sur le standard IEEE 802.11p (ITS-G5
+en Europ e), et le C-V2X ( Cel lular V2X ), standardisé par le 3GPP via L TE-V2X et
+5G NR V2X. Ces deux appro c hes dièren t notammen t en termes de latence, de p ortée et
+de cas d'usage supp ortés.
+4

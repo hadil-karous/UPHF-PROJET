@@ -1,0 +1,43 @@
+Chapter 1. Con texte et Dénition du Pro jet
+ Concev oir des scénarios paramétrables d'injection d'attaques sur les CPM, notammen t
+l'a jout d'ob jets fan tômes ( A ddObj ), la suppression d'ob jets réels ( Dr opObj ) et la
+falsication de paramètres cinématiques.
+ Év aluer les mécanismes de détection de comp ortemen ts malv eillan ts à l'aide de
+métriques telles que le taux de vraie détection ( T rue Positive R ate , TPR), le taux
+de fausse alarme ( F alse Positive R ate , FPR) et la latence de détection.
+1.5 Outils et en vironnemen ts utilisés
+La mise en ÷uvre du framew ork ExFMD-CP rep ose sur un ensem ble d'outils op en-
+source, c hacun couvran t une dimension de la co-sim ulation (mobilité, comm unication,
+p erception), reliés en tre eux au sein d'une c haîne uniée. Cette section présen te les outils
+reten us et justie leur c hoix.
+ SUMO ( Simulation of Urb an MObility ) : sim ulateur de trac microscopique op en-
+source, reten u p our la mo délisation de la mobilité des v éhicules. Il génère des ux de
+trac réalistes et fournit, p our c haque v éhicule, sa p osition et son état cinématique.
+Son in terface de con trôle T raCI p ermet de piloter la sim ulation depuis un pro cessus
+externe, ce qui rend p ossible sa sync hronisation a v ec CARLA et Artery . SUMO joue
+égalemen t un rôle cen tral dans la co-sim ulation : c'est lui qui fournit la mobilité
+des n÷uds radio à Artery  et donc les distances que le mo dèle de propagation
+V2X utilise p our calculer l'attén uation du signal.
+ Artery / OMNeT++ / V anetza : OMNeT++ est un en vironnemen t de sim ulation
+à év énemen ts discrets. Artery est un framew ork de sim ulation V2X orien té ITS-
+G5, construit dans l'écosystème OMNeT++ et s'appuy an t notammen t sur V anetza
+p our les mécanismes de comm unication ITS tels que GeoNet w orking et BTP [ ? , ? , ? ].
+Artery constitue le so cle réseau du framew ork ExFMD-CP . Les services CAM/CPM,
+le supp ort du p érimètre ETSI TS 103 324 Release 2 et les adaptateurs nécessaires
+à l'exploitation de F2MD son t in tégrés ou étendus dans le cadre de ce pro jet. C'est
+dans cette couc he que son t enco dés et déco dés les messages V2X et qu'est év aluée la
+détection de comp ortemen ts malv eillan ts via le mo dule F2MD. Artery a été reten u
+p our sa conformité aux standards europ éens et sa capacité à s'in terfacer a v ec SUMO
+via T raCI.
+ CARLA : sim ulateur de conduite autonome haute délité, bâti sur le moteur
+Unreal Engine 4 [ ? , ? ]. Il fournit un en vironnemen t 3D et une suite de capteurs
+virtuels congurables, notammen t des LiD AR, caméras séman tiques et capteurs
+GNSS, attac hables aux v éhicules et aux RSU. Son arc hitecture serv eur/clien t et son
+API Python p ermetten t de p ersonnaliser les v éhicules connectés et de congurer
+le pip eline de p erception virtuelle. Les ob jets extraits des capteurs son t transmis
+à Artery via un mécanisme de mémoire partagée dév elopp é dans le cadre de ce
+pro jet. CARLA a été reten u p our sa ric hesse de représen tation 3D et ses capacités
+de sim ulation de capteurs.
+ R OS2 ( R ob ot Op er ating System 2 ) : in tergiciel de comm unication in ter-pro cessus,
+utilisé p our relier les comp osan ts du framew ork. Les données de p erception, les
+12

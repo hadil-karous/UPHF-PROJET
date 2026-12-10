@@ -3,9 +3,72 @@ import collections
 import csv
 from pathlib import Path
 
-from .pipeline import annotations, normalize, reference_index, scoped, split_runs
+from .pipeline import annotations, identifier, normalize, number, reference_index, scoped, split_runs
 from .schema import CATEGORICAL, DEFINITIONS, EDGE_FEATURES, NODE_FEATURES, NUMERIC, TABLE_COLUMNS
-from .storage import digest, json_lines, read_json, write_json
+from .storage import CHANNELS, FINALIZED, channel_events, digest, json_lines, read_json, write_json
+
+
+def check_manifest(directory, manifest, excluded, label, errors):
+    actual = {p.relative_to(directory).as_posix(): p for p in directory.rglob("*")
+              if p.is_file() and p.relative_to(directory).parts[0] != excluded}
+    if set(manifest) != set(actual):
+        errors.append(f"Raw manifest file set mismatch: {label}")
+    for rel, path in actual.items():
+        if rel in manifest and digest(path) != manifest[rel]:
+            errors.append(f"Raw content checksum mismatch: {label}/{rel}")
+
+
+def check_synchronization(frames, references, errors):
+    tolerance = {"carla_simulation_seconds": 1e-6, "sumo_simulation_seconds": 1e-9}
+    reference_times = {}
+    for event in references:
+        payload = event["payload"]
+        frame_id = identifier(payload.get("frame_id", payload.get("carla_frame")))
+        if frame_id is None:
+            continue
+        for field, clock in (("carla_time_s", "carla_simulation_seconds"),
+                             ("sumo_time_s", "sumo_simulation_seconds"),
+                             ("sumo_time", "sumo_simulation_seconds")):
+            if field not in payload:
+                continue
+            value = payload[field]
+            try:
+                stamp = number(float(value) if isinstance(value, str) else value)
+            except ValueError:
+                stamp = None
+            key = (event["run_id"], frame_id, clock)
+            if stamp is None or stamp < 0:
+                errors.append(f"Invalid reference timestamp for {key}: {event['record_id']}")
+            elif key in reference_times and abs(reference_times[key] - stamp) > tolerance[clock]:
+                errors.append(f"Conflicting reference timestamps for {key}: {event['record_id']}")
+            else:
+                reference_times.setdefault(key, stamp)
+
+    frame_times, time_frames, matched = {}, {}, set()
+    for frame in frames:
+        run, fid, clock, stamp = (frame[k] for k in ("run_id", "frame_id", "time_base", "timestamp"))
+        if clock is None or fid is None:
+            continue
+        key = (run, fid, clock)
+        time_key = (run, stamp, clock)
+        if frame_times.setdefault(key, stamp) != stamp:
+            errors.append(f"Producer frame has inconsistent timestamps: {frame['record_id']}")
+        if time_frames.setdefault(time_key, fid) != fid:
+            errors.append(f"Producer timestamp has inconsistent frame identifiers: {frame['record_id']}")
+        if key in reference_times:
+            if abs(reference_times[key] - stamp) > tolerance[clock]:
+                errors.append(f"Perception/reference timestamp mismatch: {frame['record_id']}")
+            else:
+                matched.add(frame["record_id"])
+    return matched
+
+
+def declared_origin(frame):
+    origin = frame["reference_origin"]
+    if not isinstance(origin, dict):
+        return False
+    lat, lon = number(origin.get("latitude")), number(origin.get("longitude"))
+    return lat is not None and lon is not None and abs(lat) <= 90 and abs(lon) <= 180
 
 
 def validate(root):
@@ -15,7 +78,6 @@ def validate(root):
     errors, warnings = [], []
     channel_counts = {}
     invalid_native = []
-    frame_times = {}
     source_rows, source_frames, source_issues = normalize(root)
     if rows != source_rows:
         errors.append("Tabular JSONL differs from normalization of preserved raw observations")
@@ -29,20 +91,28 @@ def validate(root):
         if not manifest_path.exists():
             errors.append(f"Missing capture manifest: {run_dir.name}")
             continue
-        manifest = read_json(manifest_path)
-        actual_paths = {p.relative_to(run_dir).as_posix() for p in run_dir.rglob("*") if p.is_file()}
-        if set(manifest) != actual_paths:
-            errors.append(f"Raw manifest file set mismatch: {run_dir.name}")
-        for rel, expected in manifest.items():
-            p = run_dir / rel
-            if not p.is_file() or digest(p) != expected:
-                errors.append(f"Raw content checksum mismatch: {run_dir.name}/{rel}")
+        check_manifest(run_dir, read_json(manifest_path), FINALIZED, run_dir.name, errors)
         metadata = read_json(root / "metadata" / f"{run_dir.name}.json")
+        finalized = run_dir / FINALIZED
+        finalized_counts = {}
+        if finalized.exists():
+            archive_manifest = finalized / "manifest.json"
+            if archive_manifest.is_file():
+                bundle = read_json(archive_manifest)
+                if bundle["run_id"] != run_dir.name:
+                    errors.append(f"Finalized archive run ID mismatch: {run_dir.name}")
+                check_manifest(finalized, bundle["files"], archive_manifest.name,
+                               f"{run_dir.name}/{FINALIZED}", errors)
+                finalized_counts = bundle["capture_counts"]
+                if finalized_counts.get("perception"):
+                    errors.append(f"Finalized archive contains a second perception stream: {run_dir.name}")
+            else:
+                errors.append(f"Missing finalized archive manifest: {run_dir.name}")
         channel_counts[run_dir.name] = {}
-        for channel in ("perception", "cpm", "f2md", "reference"):
-            events = list(json_lines(run_dir / f"{channel}.jsonl"))
+        for channel in CHANNELS:
+            events = list(channel_events(run_dir, channel))
             channel_counts[run_dir.name][channel] = len(events)
-            if metadata.get("capture_counts", {}).get(channel) != len(events):
+            if metadata.get("capture_counts", {}).get(channel, -1) + finalized_counts.get(channel, 0) != len(events):
                 errors.append(f"Capture channel count mismatch: {run_dir.name}/{channel}")
             record_ids = [event["record_id"] for event in events]
             if len(set(record_ids)) != len(record_ids) or any(event["run_id"] != run_dir.name or event["channel"] != channel for event in events):
@@ -57,11 +127,6 @@ def validate(root):
                 errors.append(f"Incompatible declared unit: {run_dir.name}.{key}={unit}")
         for event in json_lines(run_dir / "perception.jsonl"):
             payload = event["payload"].get("contract", event["payload"])
-            if payload.get("frame_id") is not None and payload.get("time_base") is not None:
-                key = (run_dir.name, event.get("observer_id"), str(payload["frame_id"]), payload["time_base"])
-                if key in frame_times and frame_times[key] != payload.get("measurement_time_s"):
-                    errors.append(f"Producer frame has inconsistent timestamps: {event['record_id']}")
-                frame_times[key] = payload.get("measurement_time_s")
             for key, unit in payload.get("feature_units", {}).items():
                 if key in DEFINITIONS and unit != DEFINITIONS[key][0]:
                     errors.append(f"Incompatible payload unit: {event['record_id']}.{key}={unit}")
@@ -112,6 +177,7 @@ def validate(root):
              for e in json_lines(root / "reference" / "observation_links.jsonl")}
     reference_records = list(json_lines(root / "reference" / "records.jsonl"))
     canonical_references, reference_lookup = reference_index(root)
+    synchronized_frames = check_synchronization(source_frames, canonical_references, errors)
     if reference_records != canonical_references:
         errors.append("Independent reference output differs from preserved raw references")
     reference_ids = {e["record_id"] for e in reference_records}
@@ -198,8 +264,12 @@ def validate(root):
     timestamped = sum(r["timestamp"] is not None for r in rows)
     if timestamped < len(rows):
         warnings.append("Legacy observations lack simulation timestamps; acquisition graphs are not synchronized simulation timesteps")
-    if any(r["coordinate_frame"] is None for r in rows):
-        warnings.append("Some coordinate frames are undeclared; no global spatial alignment is claimed")
+    coordinate_ready = (bool(rows) and all(r["coordinate_frame"] == "ENU" and r["velocity_frame"] == "ground_ENU"
+                                          for r in rows) and all(declared_origin(frame) for frame in source_frames))
+    if rows and not coordinate_ready:
+        warnings.append("Coordinate frame, ground velocity frame or per-frame origin is unavailable or unsupported")
+    if timestamped and len(synchronized_frames) < len(source_frames):
+        warnings.append("Some perception frames lack a validated reference timestamp in the same simulation clock")
     if not any(a["label"] is not None for a in expected_annotations.values()):
         warnings.append("No independent verified labels available")
     if not (root / "metadata" / "partitions.json").exists():
@@ -216,8 +286,12 @@ def validate(root):
               "observations": len(rows), "graphs": len(graphs), "edges": len(edge_ids),
               "capture_counts_by_run": channel_counts, "invalid_native_records": invalid_native,
               "recorded_perception_frames": len(source_frames), "empty_frames": sum(not f["observation_ids"] for f in source_frames),
-              "timestamped_observations": timestamped, "temporal_ready": bool(rows) and timestamped == len(rows),
-              "coordinate_ready": bool(rows) and all(r["coordinate_frame"] is not None for r in rows),
+              "timestamped_observations": timestamped,
+              "temporal_ready": bool(rows) and not errors and all(
+                  frame["timestamp"] is not None and frame["frame_id"] is not None for frame in source_frames),
+              "coordinate_ready": coordinate_ready,
+              "reference_time_matched_frames": len(synchronized_frames),
+              "reference_time_matched_observations": sum(r["record_id"] in synchronized_frames for r in rows),
               "reference_records": len(reference_ids), "independently_linked_observations": sum(bool(v) for v in links.values()),
               "annotation_status_counts": dict(annotations_count), "missing_values": missing,
               "feature_availability": availability, "duplicate_measurements_retained": duplicates,

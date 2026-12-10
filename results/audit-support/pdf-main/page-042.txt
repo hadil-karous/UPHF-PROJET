@@ -1,0 +1,15 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+figures/docker_compose.png
+Figure 3.11: Orc hestration des con teneurs Do c k er du framew ork ExFMD-CP .
+Con teneurs Do c k er
+T rois images on t été publiées sur Do c k er Hub sous le namespace sarra13ba :
+ carla-uphf : image CARLA 0.9.16 incluan t la carte UPHF Gyro via pac k agée et
+prête à l'emploi ;
+ exfmd-artery : image Artery/OMNeT++ a v ec le mo dule F2MD in tégré et les
+services de p erception dév elopp és ( CarlaCaService , CarlaPerceptionService , RsuPerceptionService ) ;
+ exfmd-ros : image regroupan t les bridges R OS 2 ( cam_bridge , v2x_alert_bridge ,
+decision_node ).
+Orc hestration a v ec Do c k er Comp ose
+L'orc hestration des trois con teneurs est assurée par Do c k er Comp ose , qui dénit les
+dép endances de démarrage, les v olumes partagés ( /dev/shm p our la mémoire partagée
+34

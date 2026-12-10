@@ -1,0 +1,42 @@
+Chapter 4. V alidation exp érimen tale et résultats
+T able 4.1: Axes de v alidation et métriques asso ciées.
+Axe de v alidation Élémen t év alué Indicateur principal
+En vironnemen t Piste Gyro via et
+géoréférencemen tCorresp ondance
+CARLAOSM,
+w a yp oin ts, p oin ts
+de spa wn
+Co-sim ulation Cohérence CARLASUMO P osition des v éhicules
+et con tin uité des
+réceptions
+Comm unication V2X CAM et CPM Déco dage ASN.1,
+réception,
+in terop érabilité DS7
+Canal radio P ortée de comm unication T aux de réception en
+fonction de la distance
+P erception P oin tPillars et mo de
+séman tiqueScores, détections,
+stabilité des ob jets
+Sécurité A ddOb j et DropOb j TPR, FPR, latence de
+détection
+4.1.1 Métriques de v alidation
+Les résultats son t év alués à l'aide de métriques adaptées à c haque comp osan t. P our la
+reconstruction de l'en vironnemen t, la v alidation rep ose sur la corresp ondance qualitativ e
+en tre la piste réelle, le réseau routier imp orté et la carte CARLA, ainsi que sur la cohérence
+du géoréférencemen t.
+P our la comm unication V2X, les messages CAM et CPM son t v ériés par capture,
+déco dage ASN.1 et réception par les comp osan ts concernés. La p ortée radio est caractérisée
+à partir du nom bre de messages reçus dans c haque in terv alle de distance. Lorsque le
+nom bre de messages eectiv emen t émis est disp onible, le taux de livraison des paquets
+est déni par :
+PDR =Nreus
+Nmis. (4.1)
+P our les attaques, le taux de vraie détection et le taux de fausse alarme son t dénis
+resp ectiv emen t par :
+TPR =Nattaques dtectes
+Nattaques injectes, (4.2)
+FPR =Nmessages honntes signals
+Nmessages honntes. (4.3)
+La latence de détection, lorsqu'elle est mesurée, corresp ond à l'in terv alle en tre l'injection
+d'une attaque et la génération de l'alerte corresp ondan te par le mécanisme de détection.
+37

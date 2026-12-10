@@ -1,0 +1,13 @@
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.2 Réception des CAM par le DS7
+Figure 4.9: Dash b oard du DS7 ac han t les v éhicules sim ulés reçus via les messages
+CAM.
+La gure 4.9 mon tre le dash b oard em barqué sur le DS7 ac han t les v éhicules sim ulés
+don t les CAM on t été reçus via le cub e C-ITS. Cette v alidation conrme l'in terop érabilité
+en tre le framew ork et un équip emen t V2X ph ysique : les messages générés par Artery
+dans la sim ulation son t reçus et in terprétés correctemen t par le cub e C-ITS du DS7 en
+conditions réelles sur la piste Gyro via.
+4.4.3 In tégration de la tra jectoire réelle du DS7
+Figure 4.10: T ra jectoire réelle du DS7 extraite des c hiers .trj (13 c hiers, 75 187
+p oin ts, 2,22 km).
+46

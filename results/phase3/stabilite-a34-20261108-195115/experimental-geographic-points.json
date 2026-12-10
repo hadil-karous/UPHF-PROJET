@@ -1,0 +1,4150 @@
+{
+  "baseline": [
+    {
+      "frame_id": 1153,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318386000116824,
+        "longitude": 3.510408521185972,
+        "altitude": 0.9289426803588867
+      },
+      "endpoint_geo": {
+        "latitude": 50.318386000116824,
+        "longitude": 3.510408521185972,
+        "altitude": 0.9289426803588867
+      }
+    },
+    {
+      "frame_id": 1153,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318317143706395,
+        "longitude": 3.5103707470911383,
+        "altitude": 1.0267281532287598
+      },
+      "endpoint_geo": {
+        "latitude": 50.318317143706395,
+        "longitude": 3.5103707470911383,
+        "altitude": 1.0267281532287598
+      }
+    },
+    {
+      "frame_id": 1154,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838429321398,
+        "longitude": 3.510418964985282,
+        "altitude": 0.9559313058853149
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183842089218,
+        "longitude": 3.5104194807278164,
+        "altitude": 0.9572640657424927
+      }
+    },
+    {
+      "frame_id": 1154,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318319194587396,
+        "longitude": 3.5103893224086113,
+        "altitude": 1.0878214836120605
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831929586466,
+        "longitude": 3.51039023970853,
+        "altitude": 1.0908384323120117
+      }
+    },
+    {
+      "frame_id": 1155,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838513772104,
+        "longitude": 3.5104132213669526,
+        "altitude": 0.9411928653717041
+      },
+      "endpoint_geo": {
+        "latitude": 50.318385794430846,
+        "longitude": 3.510408699961363,
+        "altitude": 0.9295996427536011
+      }
+    },
+    {
+      "frame_id": 1155,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831798699079,
+        "longitude": 3.5103791388517767,
+        "altitude": 1.0544581413269043
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831702951425,
+        "longitude": 3.510371125049832,
+        "altitude": 1.0282145738601685
+      }
+    },
+    {
+      "frame_id": 1156,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838462889973,
+        "longitude": 3.510415916622397,
+        "altitude": 0.9482306241989136
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838434268179,
+        "longitude": 3.51041648073912,
+        "altitude": 0.9498980641365051
+      }
+    },
+    {
+      "frame_id": 1156,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3183184575617,
+        "longitude": 3.5103839555033916,
+        "altitude": 1.0703824758529663
+      },
+      "endpoint_geo": {
+        "latitude": 50.318318402617294,
+        "longitude": 3.5103850242003203,
+        "altitude": 1.074144959449768
+      }
+    },
+    {
+      "frame_id": 1157,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318385030093374,
+        "longitude": 3.510412589034945,
+        "altitude": 0.9397838711738586
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838566564186,
+        "longitude": 3.5104057085496474,
+        "altitude": 0.9225277900695801
+      }
+    },
+    {
+      "frame_id": 1157,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831768225991,
+        "longitude": 3.5103780848796635,
+        "altitude": 1.0512534379959106
+      },
+      "endpoint_geo": {
+        "latitude": 50.318315913443485,
+        "longitude": 3.510366011451427,
+        "altitude": 1.0121619701385498
+      }
+    },
+    {
+      "frame_id": 1158,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838444118354,
+        "longitude": 3.5104153006489,
+        "altitude": 0.9469214677810669
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838361033613,
+        "longitude": 3.5104156392039862,
+        "altitude": 0.9485664367675781
+      }
+    },
+    {
+      "frame_id": 1158,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318318087918456,
+        "longitude": 3.5103829558715063,
+        "altitude": 1.06742262840271
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831748643761,
+        "longitude": 3.510383816510149,
+        "altitude": 1.0711491107940674
+      }
+    },
+    {
+      "frame_id": 1159,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838473387345,
+        "longitude": 3.510412162577957,
+        "altitude": 0.9389955401420593
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838468140059,
+        "longitude": 3.510405153621646,
+        "altitude": 0.9219908118247986
+      }
+    },
+    {
+      "frame_id": 1159,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318317282671764,
+        "longitude": 3.5103774478177243,
+        "altitude": 1.0495502948760986
+      },
+      "endpoint_geo": {
+        "latitude": 50.318314875941006,
+        "longitude": 3.5103653808267543,
+        "altitude": 1.0112208127975464
+      }
+    },
+    {
+      "frame_id": 1160,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838407105441,
+        "longitude": 3.51041495799755,
+        "altitude": 0.9464135766029358
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838255314549,
+        "longitude": 3.5104149319560505,
+        "altitude": 0.9477618932723999
+      }
+    },
+    {
+      "frame_id": 1160,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831763911046,
+        "longitude": 3.5103824820448755,
+        "altitude": 1.0661604404449463
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831629068207,
+        "longitude": 3.510382928828148,
+        "altitude": 1.068954586982727
+      }
+    },
+    {
+      "frame_id": 1161,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318384312701,
+        "longitude": 3.5104119049134295,
+        "altitude": 0.9386265873908997
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838345742544,
+        "longitude": 3.5104055105121725,
+        "altitude": 0.9235846996307373
+      }
+    },
+    {
+      "frame_id": 1161,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831680275318,
+        "longitude": 3.510377127696652,
+        "altitude": 1.0485823154449463
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831384971838,
+        "longitude": 3.5103663545894412,
+        "altitude": 1.0144034624099731
+      }
+    },
+    {
+      "frame_id": 1162,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838362832946,
+        "longitude": 3.5104146847295743,
+        "altitude": 0.9457719922065735
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838151965425,
+        "longitude": 3.510414345368043,
+        "altitude": 0.9461580514907837
+      }
+    },
+    {
+      "frame_id": 1162,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831710084437,
+        "longitude": 3.5103821274687936,
+        "altitude": 1.0646039247512817
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831501859837,
+        "longitude": 3.5103821738659837,
+        "altitude": 1.0650622844696045
+      }
+    },
+    {
+      "frame_id": 1163,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318383841517935,
+        "longitude": 3.510411705810518,
+        "altitude": 0.9379071593284607
+      },
+      "endpoint_geo": {
+        "latitude": 50.318382315842136,
+        "longitude": 3.51040594678554,
+        "altitude": 0.9238671660423279
+      }
+    },
+    {
+      "frame_id": 1163,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831624778338,
+        "longitude": 3.5103768993439552,
+        "altitude": 1.047110915184021
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831279512767,
+        "longitude": 3.5103673752630655,
+        "altitude": 1.0155192613601685
+      }
+    },
+    {
+      "frame_id": 1164,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838315090499,
+        "longitude": 3.510414433910456,
+        "altitude": 0.9445756077766418
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838056933693,
+        "longitude": 3.5104138587896756,
+        "altitude": 0.9432036280632019
+      }
+    },
+    {
+      "frame_id": 1164,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831648052501,
+        "longitude": 3.5103817941067827,
+        "altitude": 1.0621778964996338
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831372462583,
+        "longitude": 3.5103815015047095,
+        "altitude": 1.059198021888733
+      }
+    },
+    {
+      "frame_id": 1165,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838333906355,
+        "longitude": 3.5104115083149594,
+        "altitude": 0.9363742470741272
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838127172387,
+        "longitude": 3.5104062375407508,
+        "altitude": 0.9218195676803589
+      }
+    },
+    {
+      "frame_id": 1165,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318315619442146,
+        "longitude": 3.5103766620655503,
+        "altitude": 1.0447251796722412
+      },
+      "endpoint_geo": {
+        "latitude": 50.318311691128194,
+        "longitude": 3.510368074351919,
+        "altitude": 1.013696551322937
+      }
+    },
+    {
+      "frame_id": 1166,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318382639475196,
+        "longitude": 3.5104141833329696,
+        "altitude": 0.9423797130584717
+      },
+      "endpoint_geo": {
+        "latitude": 50.318379656658806,
+        "longitude": 3.5104134246254413,
+        "altitude": 0.9381636381149292
+      }
+    },
+    {
+      "frame_id": 1166,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831577209302,
+        "longitude": 3.5103814446717063,
+        "altitude": 1.0586485862731934
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183123797621,
+        "longitude": 3.5103808598067854,
+        "altitude": 1.0513813495635986
+      }
+    },
+    {
+      "frame_id": 1167,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183828023767,
+        "longitude": 3.5104112907664917,
+        "altitude": 0.9336863160133362
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838027545639,
+        "longitude": 3.5104063614263126,
+        "altitude": 0.9170770049095154
+      }
+    },
+    {
+      "frame_id": 1167,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831484383513,
+        "longitude": 3.510376342743588,
+        "altitude": 1.0405033826828003
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183103431111,
+        "longitude": 3.510368346659111,
+        "altitude": 1.0072566270828247
+      }
+    },
+    {
+      "frame_id": 1168,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838209018767,
+        "longitude": 3.510413922000888,
+        "altitude": 0.9390280842781067
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837874532624,
+        "longitude": 3.5104130104504065,
+        "altitude": 0.9310363531112671
+      }
+    },
+    {
+      "frame_id": 1168,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831489945157,
+        "longitude": 3.5103810280649927,
+        "altitude": 1.0531591176986694
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831079058102,
+        "longitude": 3.5103801317233603,
+        "altitude": 1.039903163909912
+      }
+    },
+    {
+      "frame_id": 1169,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838222556096,
+        "longitude": 3.5104110452526656,
+        "altitude": 0.9296662211418152
+      },
+      "endpoint_geo": {
+        "latitude": 50.318379286107316,
+        "longitude": 3.5104063408105644,
+        "altitude": 0.9096678495407104
+      }
+    },
+    {
+      "frame_id": 1169,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831388944889,
+        "longitude": 3.5103759205534297,
+        "altitude": 1.0340933799743652
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830870271354,
+        "longitude": 3.5103682417734303,
+        "altitude": 0.9961831569671631
+      }
+    },
+    {
+      "frame_id": 1170,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318381493134986,
+        "longitude": 3.510413641364203,
+        "altitude": 0.934227705001831
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837779822714,
+        "longitude": 3.510412590396442,
+        "altitude": 0.9214056730270386
+      }
+    },
+    {
+      "frame_id": 1170,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831386913128,
+        "longitude": 3.510380538904299,
+        "altitude": 1.0457890033721924
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830899081588,
+        "longitude": 3.5103793149457685,
+        "altitude": 1.025416374206543
+      }
+    },
+    {
+      "frame_id": 1171,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838159742972,
+        "longitude": 3.510410766713279,
+        "altitude": 0.9241661429405212
+      },
+      "endpoint_geo": {
+        "latitude": 50.318378263020726,
+        "longitude": 3.5104061959746726,
+        "altitude": 0.8995946645736694
+      }
+    },
+    {
+      "frame_id": 1171,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318312783485936,
+        "longitude": 3.5103754100850804,
+        "altitude": 1.0258857011795044
+      },
+      "endpoint_geo": {
+        "latitude": 50.318306855365584,
+        "longitude": 3.5103678657040596,
+        "altitude": 0.9819597005844116
+      }
+    },
+    {
+      "frame_id": 1172,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318380835500044,
+        "longitude": 3.5104133338661616,
+        "altitude": 0.9278832674026489
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837678126831,
+        "longitude": 3.5104121441187037,
+        "altitude": 0.9092929363250732
+      }
+    },
+    {
+      "frame_id": 1172,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831269479344,
+        "longitude": 3.5103799822095536,
+        "altitude": 1.0368086099624634
+      },
+      "endpoint_geo": {
+        "latitude": 50.318307017859425,
+        "longitude": 3.5103784233526265,
+        "altitude": 1.0087485313415527
+      }
+    },
+    {
+      "frame_id": 1173,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318380904302494,
+        "longitude": 3.5104104492760815,
+        "altitude": 0.9169682264328003
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837716938658,
+        "longitude": 3.5104059370290392,
+        "altitude": 0.886634349822998
+      }
+    },
+    {
+      "frame_id": 1173,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831153825346,
+        "longitude": 3.5103748200898695,
+        "altitude": 1.016128659248352
+      },
+      "endpoint_geo": {
+        "latitude": 50.318304834989064,
+        "longitude": 3.51036728193843,
+        "altitude": 0.9653976559638977
+      }
+    },
+    {
+      "frame_id": 1174,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318380111971344,
+        "longitude": 3.510412995832412,
+        "altitude": 0.9198618531227112
+      },
+      "endpoint_geo": {
+        "latitude": 50.318375682628975,
+        "longitude": 3.5104116624430515,
+        "altitude": 0.8945852518081665
+      }
+    },
+    {
+      "frame_id": 1174,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831138758818,
+        "longitude": 3.5103793624168182,
+        "altitude": 1.0263893604278564
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830489588884,
+        "longitude": 3.5103774651650723,
+        "altitude": 0.9903329610824585
+      }
+    },
+    {
+      "frame_id": 1175,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838014430875,
+        "longitude": 3.5104100933034816,
+        "altitude": 0.9080830812454224
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837599941986,
+        "longitude": 3.5104055815938238,
+        "altitude": 0.8710217475891113
+      }
+    },
+    {
+      "frame_id": 1175,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831016813261,
+        "longitude": 3.510374160225126,
+        "altitude": 1.005008339881897
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830267350028,
+        "longitude": 3.510366538890733,
+        "altitude": 0.9470094442367554
+      }
+    },
+    {
+      "frame_id": 1176,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837928854996,
+        "longitude": 3.510412539873641,
+        "altitude": 0.9208083748817444
+      },
+      "endpoint_geo": {
+        "latitude": 50.318374431735855,
+        "longitude": 3.5104109616147072,
+        "altitude": 0.8997510075569153
+      }
+    },
+    {
+      "frame_id": 1176,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318309970938486,
+        "longitude": 3.5103786895860782,
+        "altitude": 1.014936089515686
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830267119304,
+        "longitude": 3.5103764588454176,
+        "altitude": 0.9710192680358887
+      }
+    },
+    {
+      "frame_id": 1177,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318379213062784,
+        "longitude": 3.510409654079127,
+        "altitude": 0.9203138947486877
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837453655434,
+        "longitude": 3.5104050517023726,
+        "altitude": 0.8998580574989319
+      }
+    },
+    {
+      "frame_id": 1177,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830869097563,
+        "longitude": 3.5103734410608918,
+        "altitude": 0.9929258823394775
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830040543813,
+        "longitude": 3.510365675747321,
+        "altitude": 0.927661120891571
+      }
+    },
+    {
+      "frame_id": 1178,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837835977872,
+        "longitude": 3.51041210642084,
+        "altitude": 0.92440265417099
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837302709783,
+        "longitude": 3.510410345491401,
+        "altitude": 0.9093614220619202
+      }
+    },
+    {
+      "frame_id": 1178,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830844547857,
+        "longitude": 3.510377964871661,
+        "altitude": 1.0025581121444702
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830033871546,
+        "longitude": 3.510375402769586,
+        "altitude": 0.9509532451629639
+      }
+    },
+    {
+      "frame_id": 1179,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318378777777035,
+        "longitude": 3.5104096336238957,
+        "altitude": 0.9167137742042542
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837415924982,
+        "longitude": 3.5104053850928967,
+        "altitude": 0.8944364786148071
+      }
+    },
+    {
+      "frame_id": 1179,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830710368856,
+        "longitude": 3.510372662838783,
+        "altitude": 0.9799522757530212
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829802009809,
+        "longitude": 3.510364703662163,
+        "altitude": 0.9074580669403076
+      }
+    },
+    {
+      "frame_id": 1180,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183780899858,
+        "longitude": 3.5104119434842156,
+        "altitude": 0.9167262315750122
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837300146794,
+        "longitude": 3.510410289708285,
+        "altitude": 0.895607590675354
+      }
+    },
+    {
+      "frame_id": 1180,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830682006167,
+        "longitude": 3.5103771915553135,
+        "altitude": 0.989479124546051
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182979119117,
+        "longitude": 3.5103743006152777,
+        "altitude": 0.930514395236969
+      }
+    },
+    {
+      "frame_id": 1181,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183781765505,
+        "longitude": 3.5104092531655264,
+        "altitude": 0.9250648617744446
+      },
+      "endpoint_geo": {
+        "latitude": 50.318373434435514,
+        "longitude": 3.510404950364965,
+        "altitude": 0.9134899377822876
+      }
+    },
+    {
+      "frame_id": 1181,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318305414841845,
+        "longitude": 3.51037183014251,
+        "altitude": 0.9662476778030396
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829553164716,
+        "longitude": 3.5103636395204996,
+        "altitude": 0.8866777420043945
+      }
+    },
+    {
+      "frame_id": 1182,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837721839005,
+        "longitude": 3.510411548734636,
+        "altitude": 0.9407590627670288
+      },
+      "endpoint_geo": {
+        "latitude": 50.318371752066135,
+        "longitude": 3.5104097676417467,
+        "altitude": 0.9455283880233765
+      }
+    },
+    {
+      "frame_id": 1182,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830509167961,
+        "longitude": 3.5103763690129126,
+        "altitude": 0.9756790995597839
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829538024011,
+        "longitude": 3.5103731484565035,
+        "altitude": 0.9095777869224548
+      }
+    },
+    {
+      "frame_id": 1183,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318377214146714,
+        "longitude": 3.510408794160096,
+        "altitude": 0.9352409243583679
+      },
+      "endpoint_geo": {
+        "latitude": 50.318372015300575,
+        "longitude": 3.5104043633045285,
+        "altitude": 0.9342876076698303
+      }
+    },
+    {
+      "frame_id": 1183,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318304606104654,
+        "longitude": 3.5103762079864036,
+        "altitude": 0.9723740816116333
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829489466512,
+        "longitude": 3.51037298743006,
+        "altitude": 0.9062727093696594
+      }
+    },
+    {
+      "frame_id": 1184,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318376178860966,
+        "longitude": 3.5104110662838046,
+        "altitude": 0.9420227408409119
+      },
+      "endpoint_geo": {
+        "latitude": 50.318370216407615,
+        "longitude": 3.51040909134975,
+        "altitude": 0.947795569896698
+      }
+    },
+    {
+      "frame_id": 1184,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318303757145564,
+        "longitude": 3.510379465216249,
+        "altitude": 0.974602460861206
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829369196372,
+        "longitude": 3.510379572133239,
+        "altitude": 0.913887619972229
+      }
+    },
+    {
+      "frame_id": 1185,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837611046793,
+        "longitude": 3.510408260523384,
+        "altitude": 0.9305338263511658
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837037237022,
+        "longitude": 3.5104036419440368,
+        "altitude": 0.9248048067092896
+      }
+    },
+    {
+      "frame_id": 1185,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3183032538899,
+        "longitude": 3.51037947055908,
+        "altitude": 0.9715666770935059
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829318870805,
+        "longitude": 3.510379577476067,
+        "altitude": 0.9108518362045288
+      }
+    },
+    {
+      "frame_id": 1186,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318375018137395,
+        "longitude": 3.510410522701165,
+        "altitude": 0.9336037635803223
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836849944162,
+        "longitude": 3.510408320360187,
+        "altitude": 0.9311275482177734
+      }
+    },
+    {
+      "frame_id": 1186,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3183021309416,
+        "longitude": 3.510380934953199,
+        "altitude": 0.9678376913070679
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829147947455,
+        "longitude": 3.510382422286274,
+        "altitude": 0.9064670205116272
+      }
+    },
+    {
+      "frame_id": 1187,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837490062721,
+        "longitude": 3.510407671996238,
+        "altitude": 0.9193487167358398
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836858254265,
+        "longitude": 3.510402831838766,
+        "altitude": 0.9032712578773499
+      }
+    },
+    {
+      "frame_id": 1187,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830159836653,
+        "longitude": 3.5103810093202044,
+        "altitude": 0.964769184589386
+      },
+      "endpoint_geo": {
+        "latitude": 50.318290946899495,
+        "longitude": 3.510382496653245,
+        "altitude": 0.9033984541893005
+      }
+    },
+    {
+      "frame_id": 1188,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183737574226,
+        "longitude": 3.5104099309224623,
+        "altitude": 0.9205526113510132
+      },
+      "endpoint_geo": {
+        "latitude": 50.318366648022646,
+        "longitude": 3.510407482923645,
+        "altitude": 0.9063955545425415
+      }
+    },
+    {
+      "frame_id": 1188,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830024030488,
+        "longitude": 3.5103812727548505,
+        "altitude": 0.9565354585647583
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828882431269,
+        "longitude": 3.510382935196089,
+        "altitude": 0.8903810977935791
+      }
+    },
+    {
+      "frame_id": 1189,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318373593117826,
+        "longitude": 3.5104070336254467,
+        "altitude": 0.9046958684921265
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836666553413,
+        "longitude": 3.5104019463841807,
+        "altitude": 0.8761305212974548
+      }
+    },
+    {
+      "frame_id": 1189,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829966950569,
+        "longitude": 3.5103813558799515,
+        "altitude": 0.9532277584075928
+      },
+      "endpoint_geo": {
+        "latitude": 50.318288253513515,
+        "longitude": 3.5103830183211495,
+        "altitude": 0.8870733976364136
+      }
+    },
+    {
+      "frame_id": 1190,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318372397826465,
+        "longitude": 3.510409292021489,
+        "altitude": 0.9048392176628113
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183646669502,
+        "longitude": 3.5104065825098014,
+        "altitude": 0.8777610063552856
+      }
+    },
+    {
+      "frame_id": 1190,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829882132438,
+        "longitude": 3.510381196350527,
+        "altitude": 0.9497231841087341
+      },
+      "endpoint_geo": {
+        "latitude": 50.318287152358685,
+        "longitude": 3.510382637492091,
+        "altitude": 0.8833892941474915
+      }
+    },
+    {
+      "frame_id": 1191,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318372180273556,
+        "longitude": 3.5104063417568017,
+        "altitude": 0.8877320289611816
+      },
+      "endpoint_geo": {
+        "latitude": 50.318364608570455,
+        "longitude": 3.5104009810066588,
+        "altitude": 0.8458158373832703
+      }
+    },
+    {
+      "frame_id": 1191,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829823787525,
+        "longitude": 3.510381268408965,
+        "altitude": 0.9464064836502075
+      },
+      "endpoint_geo": {
+        "latitude": 50.318286568909556,
+        "longitude": 3.510382709550493,
+        "altitude": 0.8800725936889648
+      }
+    },
+    {
+      "frame_id": 1192,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318370931477006,
+        "longitude": 3.51040860161923,
+        "altitude": 0.8873084187507629
+      },
+      "endpoint_geo": {
+        "latitude": 50.318362543548595,
+        "longitude": 3.5104056119444587,
+        "altitude": 0.846960723400116
+      }
+    },
+    {
+      "frame_id": 1192,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829756807016,
+        "longitude": 3.5103808605131768,
+        "altitude": 0.9447944164276123
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828582122469,
+        "longitude": 3.5103818688330364,
+        "altitude": 0.879997730255127
+      }
+    },
+    {
+      "frame_id": 1193,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837061689825,
+        "longitude": 3.510405659008804,
+        "altitude": 0.8873493075370789
+      },
+      "endpoint_geo": {
+        "latitude": 50.318362326911526,
+        "longitude": 3.5104000593794837,
+        "altitude": 0.8489249348640442
+      }
+    },
+    {
+      "frame_id": 1193,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318296980721456,
+        "longitude": 3.5103809109281756,
+        "altitude": 0.941554605960846
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828523388457,
+        "longitude": 3.5103819192547205,
+        "altitude": 0.8767579197883606
+      }
+    },
+    {
+      "frame_id": 1194,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836933014751,
+        "longitude": 3.51040779820797,
+        "altitude": 0.8919253945350647
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836022789499,
+        "longitude": 3.510404451386584,
+        "altitude": 0.8595514297485352
+      }
+    },
+    {
+      "frame_id": 1194,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318296137647856,
+        "longitude": 3.5103802860411686,
+        "altitude": 0.9382691383361816
+      },
+      "endpoint_geo": {
+        "latitude": 50.318284162125835,
+        "longitude": 3.5103806904859765,
+        "altitude": 0.8734316825866699
+      }
+    },
+    {
+      "frame_id": 1195,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836897563909,
+        "longitude": 3.5104048247095894,
+        "altitude": 0.8830967545509338
+      },
+      "endpoint_geo": {
+        "latitude": 50.318359966781614,
+        "longitude": 3.5103988728027846,
+        "altitude": 0.844029426574707
+      }
+    },
+    {
+      "frame_id": 1195,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829553887474,
+        "longitude": 3.5103803062627428,
+        "altitude": 0.9350273013114929
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828356334415,
+        "longitude": 3.5103807107075404,
+        "altitude": 0.8701898455619812
+      }
+    },
+    {
+      "frame_id": 1196,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836761127456,
+        "longitude": 3.5104069565734823,
+        "altitude": 0.8944159150123596
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835775636239,
+        "longitude": 3.51040325373307,
+        "altitude": 0.8676356673240662
+      }
+    },
+    {
+      "frame_id": 1196,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829440067827,
+        "longitude": 3.5103795041281316,
+        "altitude": 0.9290159344673157
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828194587161,
+        "longitude": 3.5103791778980082,
+        "altitude": 0.8617177605628967
+      }
+    },
+    {
+      "frame_id": 1197,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836718487728,
+        "longitude": 3.510403856318322,
+        "altitude": 0.8972986936569214
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835739122955,
+        "longitude": 3.510397461654424,
+        "altitude": 0.8744168877601624
+      }
+    },
+    {
+      "frame_id": 1197,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829377793365,
+        "longitude": 3.5103794878142724,
+        "altitude": 0.9256510138511658
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828132313557,
+        "longitude": 3.510379161590869,
+        "altitude": 0.8583528995513916
+      }
+    },
+    {
+      "frame_id": 1198,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836574547011,
+        "longitude": 3.510406109395779,
+        "altitude": 0.909912645816803
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835507685115,
+        "longitude": 3.510402085031815,
+        "altitude": 0.8997060060501099
+      }
+    },
+    {
+      "frame_id": 1198,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829274377361,
+        "longitude": 3.510378705920368,
+        "altitude": 0.9216988682746887
+      },
+      "endpoint_geo": {
+        "latitude": 50.318279925254636,
+        "longitude": 3.5103777028989964,
+        "altitude": 0.8538815379142761
+      }
+    },
+    {
+      "frame_id": 1199,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318365317530144,
+        "longitude": 3.5104029638035357,
+        "altitude": 0.8998902440071106
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835474590138,
+        "longitude": 3.510396232438985,
+        "altitude": 0.8809382915496826
+      }
+    },
+    {
+      "frame_id": 1199,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829210284253,
+        "longitude": 3.5103786557689505,
+        "altitude": 0.9183079600334167
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827928433209,
+        "longitude": 3.510377652747607,
+        "altitude": 0.8504906892776489
+      }
+    },
+    {
+      "frame_id": 1200,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836385745112,
+        "longitude": 3.5104052315884484,
+        "altitude": 0.9045508503913879
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835243101738,
+        "longitude": 3.510400890133666,
+        "altitude": 0.8907453417778015
+      }
+    },
+    {
+      "frame_id": 1200,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318290933843876,
+        "longitude": 3.5103778237430423,
+        "altitude": 0.9136509895324707
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827765037859,
+        "longitude": 3.5103761323002693,
+        "altitude": 0.844718873500824
+      }
+    },
+    {
+      "frame_id": 1201,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836340545391,
+        "longitude": 3.5104020374042397,
+        "altitude": 0.8891900181770325
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835208833462,
+        "longitude": 3.5103949686042086,
+        "altitude": 0.8619447946548462
+      }
+    },
+    {
+      "frame_id": 1201,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318290269669774,
+        "longitude": 3.51037773917021,
+        "altitude": 0.9102043509483337
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827698620448,
+        "longitude": 3.5103760477274846,
+        "altitude": 0.8412722945213318
+      }
+    },
+    {
+      "frame_id": 1202,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318361910707516,
+        "longitude": 3.510404317947031,
+        "altitude": 0.8906786441802979
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834974393841,
+        "longitude": 3.510399658448505,
+        "altitude": 0.8660410642623901
+      }
+    },
+    {
+      "frame_id": 1202,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3182888550768,
+        "longitude": 3.510376824564097,
+        "altitude": 0.903537929058075
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182749130163,
+        "longitude": 3.510374404661684,
+        "altitude": 0.831779956817627
+      }
+    },
+    {
+      "frame_id": 1203,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836141899058,
+        "longitude": 3.5104010689697738,
+        "altitude": 0.8727619051933289
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834935874189,
+        "longitude": 3.5103936545601635,
+        "altitude": 0.832883894443512
+      }
+    },
+    {
+      "frame_id": 1203,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828815797506,
+        "longitude": 3.510376703569949,
+        "altitude": 0.8999500274658203
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827421591457,
+        "longitude": 3.510374283667607,
+        "altitude": 0.8281920552253723
+      }
+    },
+    {
+      "frame_id": 1204,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835987613837,
+        "longitude": 3.5104033597369937,
+        "altitude": 0.8727888464927673
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834695848798,
+        "longitude": 3.5103983733696555,
+        "altitude": 0.8347544074058533
+      }
+    },
+    {
+      "frame_id": 1204,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828657226486,
+        "longitude": 3.5103757366508037,
+        "altitude": 0.8919848799705505
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827185235159,
+        "longitude": 3.5103725762694427,
+        "altitude": 0.8163952827453613
+      }
+    },
+    {
+      "frame_id": 1205,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835934084934,
+        "longitude": 3.5104000540406037,
+        "altitude": 0.8535971641540527
+      },
+      "endpoint_geo": {
+        "latitude": 50.318346523972835,
+        "longitude": 3.5103922825421003,
+        "altitude": 0.7998072504997253
+      }
+    },
+    {
+      "frame_id": 1205,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828583626191,
+        "longitude": 3.5103755786313533,
+        "altitude": 0.8882054090499878
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827111635721,
+        "longitude": 3.51037241825009,
+        "altitude": 0.8126158118247986
+      }
+    },
+    {
+      "frame_id": 1206,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835775034556,
+        "longitude": 3.5104023570422402,
+        "altitude": 0.8530313968658447
+      },
+      "endpoint_geo": {
+        "latitude": 50.318344068979656,
+        "longitude": 3.5103970357326797,
+        "altitude": 0.8011747598648071
+      }
+    },
+    {
+      "frame_id": 1206,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828408670218,
+        "longitude": 3.5103745626540896,
+        "altitude": 0.8789506554603577
+      },
+      "endpoint_geo": {
+        "latitude": 50.318268481454346,
+        "longitude": 3.5103706528548964,
+        "altitude": 0.7985784411430359
+      }
+    },
+    {
+      "frame_id": 1207,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835701920497,
+        "longitude": 3.510398887875915,
+        "altitude": 0.8261210322380066
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183432950281,
+        "longitude": 3.5103906534405653,
+        "altitude": 0.7521482706069946
+      }
+    },
+    {
+      "frame_id": 1207,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318283306441515,
+        "longitude": 3.5103743671664183,
+        "altitude": 0.8749319911003113
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182677011851,
+        "longitude": 3.5103704573673533,
+        "altitude": 0.7945597767829895
+      }
+    },
+    {
+      "frame_id": 1208,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835544220819,
+        "longitude": 3.5104011124911776,
+        "altitude": 0.840645432472229
+      },
+      "endpoint_geo": {
+        "latitude": 50.318340908564075,
+        "longitude": 3.510395273713093,
+        "altitude": 0.7832320928573608
+      }
+    },
+    {
+      "frame_id": 1208,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828143687858,
+        "longitude": 3.510373318298131,
+        "altitude": 0.8649211525917053
+      },
+      "endpoint_geo": {
+        "latitude": 50.31826488176937,
+        "longitude": 3.510368664369787,
+        "altitude": 0.7793237566947937
+      }
+    },
+    {
+      "frame_id": 1209,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318354799445885,
+        "longitude": 3.510397850374124,
+        "altitude": 0.8366571068763733
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834034200421,
+        "longitude": 3.51038931461637,
+        "altitude": 0.7782289385795593
+      }
+    },
+    {
+      "frame_id": 1209,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828060912054,
+        "longitude": 3.510373085603986,
+        "altitude": 0.8606413006782532
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182640540199,
+        "longitude": 3.510368431669093,
+        "altitude": 0.7750439047813416
+      }
+    },
+    {
+      "frame_id": 1210,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318353145670926,
+        "longitude": 3.5104000576813337,
+        "altitude": 0.8394009470939636
+      },
+      "endpoint_geo": {
+        "latitude": 50.31833784352901,
+        "longitude": 3.5103939120943846,
+        "altitude": 0.7861133813858032
+      }
+    },
+    {
+      "frame_id": 1210,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31827397411695,
+        "longitude": 3.510374179383544,
+        "altitude": 0.7968620657920837
+      },
+      "endpoint_geo": {
+        "latitude": 50.31825236225758,
+        "longitude": 3.5103706805051935,
+        "altitude": 0.6594547629356384
+      }
+    },
+    {
+      "frame_id": 1211,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318352395521046,
+        "longitude": 3.5103966068704078,
+        "altitude": 0.8497264385223389
+      },
+      "endpoint_geo": {
+        "latitude": 50.31833710694867,
+        "longitude": 3.5103876106255107,
+        "altitude": 0.8082184791564941
+      }
+    },
+    {
+      "frame_id": 1211,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318272893522696,
+        "longitude": 3.5103740044459264,
+        "altitude": 0.7899916768074036
+      },
+      "endpoint_geo": {
+        "latitude": 50.31825128166333,
+        "longitude": 3.5103705055610237,
+        "altitude": 0.6525843739509583
+      }
+    },
+    {
+      "frame_id": 1212,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318350258536576,
+        "longitude": 3.51039863118169,
+        "altitude": 0.8809395432472229
+      },
+      "endpoint_geo": {
+        "latitude": 50.318333725976146,
+        "longitude": 3.5103918772915996,
+        "altitude": 0.869601845741272
+      }
+    },
+    {
+      "frame_id": 1212,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826852861177,
+        "longitude": 3.510375003493781,
+        "altitude": 0.8445701599121094
+      },
+      "endpoint_geo": {
+        "latitude": 50.318244060168695,
+        "longitude": 3.510372525706594,
+        "altitude": 0.7606090307235718
+      }
+    },
+    {
+      "frame_id": 1213,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834960779078,
+        "longitude": 3.510395205869908,
+        "altitude": 0.8676387071609497
+      },
+      "endpoint_geo": {
+        "latitude": 50.318333234552924,
+        "longitude": 3.510385655021264,
+        "altitude": 0.8447656631469727
+      }
+    },
+    {
+      "frame_id": 1213,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826730519989,
+        "longitude": 3.5103748796013408,
+        "altitude": 0.8403721451759338
+      },
+      "endpoint_geo": {
+        "latitude": 50.318242836756816,
+        "longitude": 3.5103724018209927,
+        "altitude": 0.7564110159873962
+      }
+    },
+    {
+      "frame_id": 1214,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318347564922576,
+        "longitude": 3.510397331123488,
+        "altitude": 0.8852896690368652
+      },
+      "endpoint_geo": {
+        "latitude": 50.31833008323383,
+        "longitude": 3.510390136973864,
+        "altitude": 0.8794342279434204
+      }
+    },
+    {
+      "frame_id": 1214,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826527325385,
+        "longitude": 3.510375103877534,
+        "altitude": 0.877202033996582
+      },
+      "endpoint_geo": {
+        "latitude": 50.31824010222426,
+        "longitude": 3.51037292862974,
+        "altitude": 0.8288922309875488
+      }
+    },
+    {
+      "frame_id": 1215,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834690237953,
+        "longitude": 3.5103938657228575,
+        "altitude": 0.8616371154785156
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832961215668,
+        "longitude": 3.5103838606993625,
+        "altitude": 0.8346393704414368
+      }
+    },
+    {
+      "frame_id": 1215,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826401470324,
+        "longitude": 3.5103749951120693,
+        "altitude": 0.8747865557670593
+      },
+      "endpoint_geo": {
+        "latitude": 50.31823884367364,
+        "longitude": 3.5103728198711024,
+        "altitude": 0.8264767527580261
+      }
+    },
+    {
+      "frame_id": 1216,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834450345282,
+        "longitude": 3.5103959307307653,
+        "altitude": 0.8852345943450928
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832582498882,
+        "longitude": 3.5103882465824596,
+        "altitude": 0.8808075785636902
+      }
+    },
+    {
+      "frame_id": 1216,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826205017186,
+        "longitude": 3.51037468267131,
+        "altitude": 0.9312101006507874
+      },
+      "endpoint_geo": {
+        "latitude": 50.31823626615067,
+        "longitude": 3.5103723305662844,
+        "altitude": 0.9339897036552429
+      }
+    },
+    {
+      "frame_id": 1217,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834341268806,
+        "longitude": 3.5103922340377305,
+        "altitude": 0.8756957054138184
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183245923686,
+        "longitude": 3.51038155399015,
+        "altitude": 0.8628416657447815
+      }
+    },
+    {
+      "frame_id": 1217,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826076095623,
+        "longitude": 3.51037456506734,
+        "altitude": 0.9313490390777588
+      },
+      "endpoint_geo": {
+        "latitude": 50.31823497695218,
+        "longitude": 3.510372212962442,
+        "altitude": 0.9341286420822144
+      }
+    },
+    {
+      "frame_id": 1218,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834128738527,
+        "longitude": 3.5103944469154236,
+        "altitude": 0.8869896531105042
+      },
+      "endpoint_geo": {
+        "latitude": 50.318321396295,
+        "longitude": 3.51038625045746,
+        "altitude": 0.8849281668663025
+      }
+    },
+    {
+      "frame_id": 1218,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31825656569795,
+        "longitude": 3.510377097442482,
+        "altitude": 0.8920835256576538
+      },
+      "endpoint_geo": {
+        "latitude": 50.318228259932,
+        "longitude": 3.5103770448577527,
+        "altitude": 0.8606699109077454
+      }
+    },
+    {
+      "frame_id": 1219,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834024796159,
+        "longitude": 3.5103907009661035,
+        "altitude": 0.8652620911598206
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832031631397,
+        "longitude": 3.5103794889890674,
+        "altitude": 0.8436542749404907
+      }
+    },
+    {
+      "frame_id": 1219,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3182551503942,
+        "longitude": 3.510377094813915,
+        "altitude": 0.8905128240585327
+      },
+      "endpoint_geo": {
+        "latitude": 50.31822684464542,
+        "longitude": 3.510377042229189,
+        "altitude": 0.8590992093086243
+      }
+    },
+    {
+      "frame_id": 1220,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833820906597,
+        "longitude": 3.5103930011892586,
+        "altitude": 0.8717401623725891
+      },
+      "endpoint_geo": {
+        "latitude": 50.318317335512646,
+        "longitude": 3.5103843744484653,
+        "altitude": 0.8569626212120056
+      }
+    },
+    {
+      "frame_id": 1220,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31825307957306,
+        "longitude": 3.5103778789601745,
+        "altitude": 0.8772748708724976
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182242052452,
+        "longitude": 3.510378508750755,
+        "altitude": 0.8357421159744263
+      }
+    },
+    {
+      "frame_id": 1221,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318337239216994,
+        "longitude": 3.510389243133204,
+        "altitude": 0.8474787473678589
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831643237377,
+        "longitude": 3.510377610826141,
+        "altitude": 0.811449408531189
+      }
+    },
+    {
+      "frame_id": 1221,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318251635849805,
+        "longitude": 3.5103779104443524,
+        "altitude": 0.875198245048523
+      },
+      "endpoint_geo": {
+        "latitude": 50.31822276153909,
+        "longitude": 3.510378540234895,
+        "altitude": 0.8336654305458069
+      }
+    },
+    {
+      "frame_id": 1222,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833524586469,
+        "longitude": 3.5103916041995213,
+        "altitude": 0.853228747844696
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831357818355,
+        "longitude": 3.5103826299644463,
+        "altitude": 0.824020504951477
+      }
+    },
+    {
+      "frame_id": 1222,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3182505812932,
+        "longitude": 3.5103788149264203,
+        "altitude": 0.8764903545379639
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182220443665,
+        "longitude": 3.510380201550808,
+        "altitude": 0.8378781676292419
+      }
+    },
+    {
+      "frame_id": 1223,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833428393474,
+        "longitude": 3.510387806708992,
+        "altitude": 0.8276529312133789
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183127259272,
+        "longitude": 3.5103758081435283,
+        "altitude": 0.7766658067703247
+      }
+    },
+    {
+      "frame_id": 1223,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31824915445373,
+        "longitude": 3.510378884254659,
+        "altitude": 0.874559760093689
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182206175099,
+        "longitude": 3.5103802708789638,
+        "altitude": 0.8359475135803223
+      }
+    },
+    {
+      "frame_id": 1224,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833230122697,
+        "longitude": 3.5103902132432587,
+        "altitude": 0.8335152864456177
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830992622792,
+        "longitude": 3.510380929398301,
+        "altitude": 0.7901235818862915
+      }
+    },
+    {
+      "frame_id": 1224,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3182469798988,
+        "longitude": 3.5103843093349316,
+        "altitude": 0.8380556106567383
+      },
+      "endpoint_geo": {
+        "latitude": 50.31821779496432,
+        "longitude": 3.5103903375322596,
+        "altitude": 0.7694801688194275
+      }
+    },
+    {
+      "frame_id": 1225,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183313188136,
+        "longitude": 3.510386361614165,
+        "altitude": 0.806669294834137
+      },
+      "endpoint_geo": {
+        "latitude": 50.318309066900795,
+        "longitude": 3.510374019507554,
+        "altitude": 0.7409992218017578
+      }
+    },
+    {
+      "frame_id": 1225,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318245520646094,
+        "longitude": 3.5103846107476584,
+        "altitude": 0.8346268534660339
+      },
+      "endpoint_geo": {
+        "latitude": 50.31821633572873,
+        "longitude": 3.5103906389379054,
+        "altitude": 0.7660514116287231
+      }
+    },
+    {
+      "frame_id": 1226,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31832943658553,
+        "longitude": 3.5103886718901722,
+        "altitude": 0.8313397765159607
+      },
+      "endpoint_geo": {
+        "latitude": 50.318306489921255,
+        "longitude": 3.510378972338738,
+        "altitude": 0.7909036874771118
+      }
+    },
+    {
+      "frame_id": 1226,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318244938526526,
+        "longitude": 3.510386767909887,
+        "altitude": 0.8295498490333557
+      },
+      "endpoint_geo": {
+        "latitude": 50.31821651353276,
+        "longitude": 3.510394403951531,
+        "altitude": 0.7595463395118713
+      }
+    }
+  ],
+  "cwa_q2": [
+    {
+      "frame_id": 1153,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318386000116824,
+        "longitude": 3.510408521185972,
+        "altitude": 0.9289426803588867
+      },
+      "endpoint_geo": {
+        "latitude": 50.318386000116824,
+        "longitude": 3.510408521185972,
+        "altitude": 0.9289426803588867
+      }
+    },
+    {
+      "frame_id": 1153,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318317143706395,
+        "longitude": 3.5103707470911383,
+        "altitude": 1.0267281532287598
+      },
+      "endpoint_geo": {
+        "latitude": 50.318317143706395,
+        "longitude": 3.5103707470911383,
+        "altitude": 1.0267281532287598
+      }
+    },
+    {
+      "frame_id": 1154,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838429401317,
+        "longitude": 3.510418960089491,
+        "altitude": 0.9559186697006226
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838420849541,
+        "longitude": 3.5104194833317464,
+        "altitude": 0.9572708010673523
+      }
+    },
+    {
+      "frame_id": 1154,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318319193627495,
+        "longitude": 3.510389313697541,
+        "altitude": 1.0877928733825684
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831929637889,
+        "longitude": 3.510390244339222,
+        "altitude": 1.0908536911010742
+      }
+    },
+    {
+      "frame_id": 1155,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838506803074,
+        "longitude": 3.5104136953526655,
+        "altitude": 0.9424091577529907
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838580137073,
+        "longitude": 3.510408651932948,
+        "altitude": 0.9294764995574951
+      }
+    },
+    {
+      "frame_id": 1155,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318318086639685,
+        "longitude": 3.5103799792418813,
+        "altitude": 1.0572113990783691
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831701930679,
+        "longitude": 3.510371039932343,
+        "altitude": 1.0279358625411987
+      }
+    },
+    {
+      "frame_id": 1156,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838468383397,
+        "longitude": 3.5104156781178424,
+        "altitude": 0.9475971460342407
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838435687008,
+        "longitude": 3.5104162652974935,
+        "altitude": 0.9493641257286072
+      }
+    },
+    {
+      "frame_id": 1156,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831842438532,
+        "longitude": 3.5103835259361875,
+        "altitude": 1.068949818611145
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831834238409,
+        "longitude": 3.5103846481075927,
+        "altitude": 1.0729351043701172
+      }
+    },
+    {
+      "frame_id": 1157,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838497196033,
+        "longitude": 3.5104131836033936,
+        "altitude": 0.9412786364555359
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838575054012,
+        "longitude": 3.510404606630964,
+        "altitude": 0.9197823405265808
+      }
+    },
+    {
+      "frame_id": 1157,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831783238021,
+        "longitude": 3.510379129288623,
+        "altitude": 1.0546395778656006
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831561572245,
+        "longitude": 3.5103640835468974,
+        "altitude": 1.0059412717819214
+      }
+    },
+    {
+      "frame_id": 1158,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318384552080516,
+        "longitude": 3.510414926474873,
+        "altitude": 0.9459073543548584
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838345983282,
+        "longitude": 3.5104152048444934,
+        "altitude": 0.9476674795150757
+      }
+    },
+    {
+      "frame_id": 1158,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318318057493045,
+        "longitude": 3.5103822738644195,
+        "altitude": 1.0651252269744873
+      },
+      "endpoint_geo": {
+        "latitude": 50.318317210649305,
+        "longitude": 3.510383117866482,
+        "altitude": 1.0691114664077759
+      }
+    },
+    {
+      "frame_id": 1159,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838472120866,
+        "longitude": 3.5104126443988988,
+        "altitude": 0.9401847124099731
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838453866157,
+        "longitude": 3.51040358749236,
+        "altitude": 0.918319582939148
+      }
+    },
+    {
+      "frame_id": 1159,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3183174341975,
+        "longitude": 3.5103782828253913,
+        "altitude": 1.05222487449646
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831422528054,
+        "longitude": 3.5103627281121383,
+        "altitude": 1.0029494762420654
+      }
+    },
+    {
+      "frame_id": 1160,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838421350767,
+        "longitude": 3.5104144710189904,
+        "altitude": 0.9450995922088623
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838211119816,
+        "longitude": 3.510414191272679,
+        "altitude": 0.9463689923286438
+      }
+    },
+    {
+      "frame_id": 1160,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831760120293,
+        "longitude": 3.5103815964819383,
+        "altitude": 1.0632210969924927
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831565316139,
+        "longitude": 3.510381795792485,
+        "altitude": 1.065773844718933
+      }
+    },
+    {
+      "frame_id": 1161,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318384310697795,
+        "longitude": 3.510412320471733,
+        "altitude": 0.9396746158599854
+      },
+      "endpoint_geo": {
+        "latitude": 50.318382931935496,
+        "longitude": 3.510404399289117,
+        "altitude": 0.921314537525177
+      }
+    },
+    {
+      "frame_id": 1161,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318316946514024,
+        "longitude": 3.5103778479705148,
+        "altitude": 1.050960898399353
+      },
+      "endpoint_geo": {
+        "latitude": 50.318313005315474,
+        "longitude": 3.5103646050414747,
+        "altitude": 1.0092084407806396
+      }
+    },
+    {
+      "frame_id": 1162,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318383778860316,
+        "longitude": 3.5104140965232506,
+        "altitude": 0.9442854523658752
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838086923969,
+        "longitude": 3.5104133587209088,
+        "altitude": 0.9442096948623657
+      }
+    },
+    {
+      "frame_id": 1162,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831704744139,
+        "longitude": 3.5103810700333584,
+        "altitude": 1.0612798929214478
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831409172257,
+        "longitude": 3.510380672549786,
+        "altitude": 1.0605568885803223
+      }
+    },
+    {
+      "frame_id": 1163,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838382700407,
+        "longitude": 3.5104121328012865,
+        "altitude": 0.939119815826416
+      },
+      "endpoint_geo": {
+        "latitude": 50.31838151092001,
+        "longitude": 3.5104054884947247,
+        "altitude": 0.9232208132743835
+      }
+    },
+    {
+      "frame_id": 1163,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3183163952724,
+        "longitude": 3.510377649348194,
+        "altitude": 1.049784541130066
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831189342375,
+        "longitude": 3.510366827030933,
+        "altitude": 1.0139347314834595
+      }
+    },
+    {
+      "frame_id": 1164,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838330415908,
+        "longitude": 3.5104137649588307,
+        "altitude": 0.9430718421936035
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837982496683,
+        "longitude": 3.510412733802186,
+        "altitude": 0.9407374262809753
+      }
+    },
+    {
+      "frame_id": 1164,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831642159402,
+        "longitude": 3.5103806053610254,
+        "altitude": 1.058733344078064
+      },
+      "endpoint_geo": {
+        "latitude": 50.318312638125626,
+        "longitude": 3.5103797759961757,
+        "altitude": 1.0535762310028076
+      }
+    },
+    {
+      "frame_id": 1165,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318383310594875,
+        "longitude": 3.5104119838039223,
+        "altitude": 0.9379915595054626
+      },
+      "endpoint_geo": {
+        "latitude": 50.318380315358155,
+        "longitude": 3.5104063125791103,
+        "altitude": 0.922340989112854
+      }
+    },
+    {
+      "frame_id": 1165,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831578331786,
+        "longitude": 3.5103775066902436,
+        "altitude": 1.0479841232299805
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831079505571,
+        "longitude": 3.510368475646596,
+        "altitude": 1.014681339263916
+      }
+    },
+    {
+      "frame_id": 1166,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838279966703,
+        "longitude": 3.5104134574573,
+        "altitude": 0.9410983324050903
+      },
+      "endpoint_geo": {
+        "latitude": 50.318378887676566,
+        "longitude": 3.5104122465930083,
+        "altitude": 0.9353200793266296
+      }
+    },
+    {
+      "frame_id": 1166,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318315727646,
+        "longitude": 3.5103801679763387,
+        "altitude": 1.0553754568099976
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831123115192,
+        "longitude": 3.510379038275298,
+        "altitude": 1.0450611114501953
+      }
+    },
+    {
+      "frame_id": 1167,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318382767619504,
+        "longitude": 3.51041182685386,
+        "altitude": 0.9359252452850342
+      },
+      "endpoint_geo": {
+        "latitude": 50.318379251540826,
+        "longitude": 3.510406815363289,
+        "altitude": 0.9183239340782166
+      }
+    },
+    {
+      "frame_id": 1167,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318315060461956,
+        "longitude": 3.5103773148800137,
+        "altitude": 1.0447667837142944
+      },
+      "endpoint_geo": {
+        "latitude": 50.318309493139445,
+        "longitude": 3.5103694154780407,
+        "altitude": 1.0100206136703491
+      }
+    },
+    {
+      "frame_id": 1168,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183822633144,
+        "longitude": 3.5104131611667904,
+        "altitude": 0.9381899237632751
+      },
+      "endpoint_geo": {
+        "latitude": 50.318377983009654,
+        "longitude": 3.5104118367802495,
+        "altitude": 0.9279046058654785
+      }
+    },
+    {
+      "frame_id": 1168,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318314909606734,
+        "longitude": 3.5103797115657427,
+        "altitude": 1.050540804862976
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183096389369,
+        "longitude": 3.5103783066954475,
+        "altitude": 1.033268928527832
+      }
+    },
+    {
+      "frame_id": 1169,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838219437335,
+        "longitude": 3.5104116439584883,
+        "altitude": 0.9327266216278076
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183782408065,
+        "longitude": 3.5104070515500063,
+        "altitude": 0.91129469871521
+      }
+    },
+    {
+      "frame_id": 1169,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831419298852,
+        "longitude": 3.5103770336775124,
+        "altitude": 1.0397167205810547
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830790185074,
+        "longitude": 3.5103697556889935,
+        "altitude": 1.0000112056732178
+      }
+    },
+    {
+      "frame_id": 1170,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838168695714,
+        "longitude": 3.5104128651649,
+        "altitude": 0.9340972304344177
+      },
+      "endpoint_geo": {
+        "latitude": 50.318377053417805,
+        "longitude": 3.510411457788519,
+        "altitude": 0.9180268049240112
+      }
+    },
+    {
+      "frame_id": 1170,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831395628317,
+        "longitude": 3.5103792182306264,
+        "altitude": 1.044100284576416
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830783604357,
+        "longitude": 3.5103775349094852,
+        "altitude": 1.0183764696121216
+      }
+    },
+    {
+      "frame_id": 1171,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183815809833,
+        "longitude": 3.5104114269604034,
+        "altitude": 0.9282102584838867
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837721806705,
+        "longitude": 3.510407074801758,
+        "altitude": 0.901195764541626
+      }
+    },
+    {
+      "frame_id": 1171,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831318481428,
+        "longitude": 3.510376659814412,
+        "altitude": 1.0329240560531616
+      },
+      "endpoint_geo": {
+        "latitude": 50.318306062516335,
+        "longitude": 3.5103696497499595,
+        "altitude": 0.9859082698822021
+      }
+    },
+    {
+      "frame_id": 1172,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838105936801,
+        "longitude": 3.5104125594117455,
+        "altitude": 0.9286633133888245
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837605234856,
+        "longitude": 3.5104110727165554,
+        "altitude": 0.9054772257804871
+      }
+    },
+    {
+      "frame_id": 1172,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831286663832,
+        "longitude": 3.5103786805283343,
+        "altitude": 1.0361104011535645
+      },
+      "endpoint_geo": {
+        "latitude": 50.318305824863,
+        "longitude": 3.5103767032873137,
+        "altitude": 1.0008469820022583
+      }
+    },
+    {
+      "frame_id": 1173,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318380914447985,
+        "longitude": 3.510411169869909,
+        "altitude": 0.9221574068069458
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837612903099,
+        "longitude": 3.5104069187817735,
+        "altitude": 0.8877335786819458
+      }
+    },
+    {
+      "frame_id": 1173,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831203568212,
+        "longitude": 3.510376194317527,
+        "altitude": 1.0244687795639038
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830398740058,
+        "longitude": 3.5103691991872106,
+        "altitude": 0.9684422612190247
+      }
+    },
+    {
+      "frame_id": 1174,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838037176871,
+        "longitude": 3.5104122356324767,
+        "altitude": 0.921687662601471
+      },
+      "endpoint_geo": {
+        "latitude": 50.318374952517956,
+        "longitude": 3.5104106550016216,
+        "altitude": 0.8898780941963196
+      }
+    },
+    {
+      "frame_id": 1174,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318311640200804,
+        "longitude": 3.510378092553063,
+        "altitude": 1.026607871055603
+      },
+      "endpoint_geo": {
+        "latitude": 50.318303606389385,
+        "longitude": 3.5103757935746303,
+        "altitude": 0.980901837348938
+      }
+    },
+    {
+      "frame_id": 1175,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31838018743327,
+        "longitude": 3.510410870690445,
+        "altitude": 0.9144494533538818
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837494855266,
+        "longitude": 3.5104066125561126,
+        "altitude": 0.8708801865577698
+      }
+    },
+    {
+      "frame_id": 1175,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318310748197455,
+        "longitude": 3.5103756412605316,
+        "altitude": 1.0144227743148804
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830169347298,
+        "longitude": 3.5103684775817845,
+        "altitude": 0.9481035470962524
+      }
+    },
+    {
+      "frame_id": 1176,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183796017304,
+        "longitude": 3.510411844117568,
+        "altitude": 0.918398916721344
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837368952341,
+        "longitude": 3.510410053240072,
+        "altitude": 0.8875741362571716
+      }
+    },
+    {
+      "frame_id": 1176,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31831028484685,
+        "longitude": 3.5103774527545344,
+        "altitude": 1.0157661437988281
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830120803096,
+        "longitude": 3.5103748014293017,
+        "altitude": 0.9591372013092041
+      }
+    },
+    {
+      "frame_id": 1177,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837933827921,
+        "longitude": 3.510410494631423,
+        "altitude": 0.917706310749054
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837349297628,
+        "longitude": 3.5104060826344345,
+        "altitude": 0.8886469006538391
+      }
+    },
+    {
+      "frame_id": 1177,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830933068215,
+        "longitude": 3.510375007441817,
+        "altitude": 1.0030208826065063
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829921302693,
+        "longitude": 3.5103675447971017,
+        "altitude": 0.9257676005363464
+      }
+    },
+    {
+      "frame_id": 1178,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837872631009,
+        "longitude": 3.5104114361469994,
+        "altitude": 0.9193766713142395
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837221507923,
+        "longitude": 3.510409444777649,
+        "altitude": 0.8968231081962585
+      }
+    },
+    {
+      "frame_id": 1178,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318308801399205,
+        "longitude": 3.5103767575020264,
+        "altitude": 1.0036894083023071
+      },
+      "endpoint_geo": {
+        "latitude": 50.318298635007096,
+        "longitude": 3.510373717361782,
+        "altitude": 0.9358744025230408
+      }
+    },
+    {
+      "frame_id": 1179,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318378678366706,
+        "longitude": 3.5104102940254096,
+        "altitude": 0.9158790111541748
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837274643182,
+        "longitude": 3.5104061271972227,
+        "altitude": 0.8883801102638245
+      }
+    },
+    {
+      "frame_id": 1179,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830778275912,
+        "longitude": 3.5103742955257236,
+        "altitude": 0.9903719425201416
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829655148756,
+        "longitude": 3.5103664352345327,
+        "altitude": 0.9018431901931763
+      }
+    },
+    {
+      "frame_id": 1180,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837818936398,
+        "longitude": 3.5104111955490818,
+        "altitude": 0.9152683019638062
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837185513397,
+        "longitude": 3.5104093492849118,
+        "altitude": 0.8893672227859497
+      }
+    },
+    {
+      "frame_id": 1180,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830719464015,
+        "longitude": 3.5103760048358863,
+        "altitude": 0.9905456304550171
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829590784395,
+        "longitude": 3.5103725402110353,
+        "altitude": 0.9116352200508118
+      }
+    },
+    {
+      "frame_id": 1181,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318378032490386,
+        "longitude": 3.510409971997766,
+        "altitude": 0.9188993573188782
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837203312764,
+        "longitude": 3.5104057557252917,
+        "altitude": 0.9033188223838806
+      }
+    },
+    {
+      "frame_id": 1181,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318306111199014,
+        "longitude": 3.510373510746947,
+        "altitude": 0.9766552448272705
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829373687162,
+        "longitude": 3.5103651837920284,
+        "altitude": 0.876909613609314
+      }
+    },
+    {
+      "frame_id": 1182,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837741965351,
+        "longitude": 3.510410850072749,
+        "altitude": 0.9272962212562561
+      },
+      "endpoint_geo": {
+        "latitude": 50.318370763603816,
+        "longitude": 3.5104089193356085,
+        "altitude": 0.9309755563735962
+      }
+    },
+    {
+      "frame_id": 1182,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830546649806,
+        "longitude": 3.5103751928837137,
+        "altitude": 0.9764227271080017
+      },
+      "endpoint_geo": {
+        "latitude": 50.318293037623114,
+        "longitude": 3.5103712705609413,
+        "altitude": 0.8866572380065918
+      }
+    },
+    {
+      "frame_id": 1183,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318377191169674,
+        "longitude": 3.510409586539794,
+        "altitude": 0.9272540211677551
+      },
+      "endpoint_geo": {
+        "latitude": 50.31837075442777,
+        "longitude": 3.510405202334587,
+        "altitude": 0.9304577708244324
+      }
+    },
+    {
+      "frame_id": 1183,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830484505604,
+        "longitude": 3.510374996764842,
+        "altitude": 0.97193443775177
+      },
+      "endpoint_geo": {
+        "latitude": 50.318292416172504,
+        "longitude": 3.5103710744421717,
+        "altitude": 0.8821689486503601
+      }
+    },
+    {
+      "frame_id": 1184,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837650692825,
+        "longitude": 3.5104104332133215,
+        "altitude": 0.9322354793548584
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836930723893,
+        "longitude": 3.5104082929376754,
+        "altitude": 0.9455891847610474
+      }
+    },
+    {
+      "frame_id": 1184,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830402924643,
+        "longitude": 3.5103766914046783,
+        "altitude": 0.970417857170105
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829119866089,
+        "longitude": 3.5103766768347042,
+        "altitude": 0.8867940902709961
+      }
+    },
+    {
+      "frame_id": 1185,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318376208308294,
+        "longitude": 3.5104091267122683,
+        "altitude": 0.928947925567627
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836913795004,
+        "longitude": 3.510404458508463,
+        "altitude": 0.9339658617973328
+      }
+    },
+    {
+      "frame_id": 1185,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830338771544,
+        "longitude": 3.510376690680877,
+        "altitude": 0.9662366509437561
+      },
+      "endpoint_geo": {
+        "latitude": 50.31829055712989,
+        "longitude": 3.510376676104192,
+        "altitude": 0.8826128840446472
+      }
+    },
+    {
+      "frame_id": 1186,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318375455417694,
+        "longitude": 3.510409946259346,
+        "altitude": 0.9310383200645447
+      },
+      "endpoint_geo": {
+        "latitude": 50.318367542689884,
+        "longitude": 3.5104074989926897,
+        "altitude": 0.9399361610412598
+      }
+    },
+    {
+      "frame_id": 1186,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3183024365957,
+        "longitude": 3.5103781276329222,
+        "altitude": 0.9633491039276123
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828898736398,
+        "longitude": 3.5103809859772754,
+        "altitude": 0.8823103904724121
+      }
+    },
+    {
+      "frame_id": 1187,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318375091503896,
+        "longitude": 3.510408597031799,
+        "altitude": 0.9249590039253235
+      },
+      "endpoint_geo": {
+        "latitude": 50.318367245731515,
+        "longitude": 3.510403560493848,
+        "altitude": 0.9200876951217651
+      }
+    },
+    {
+      "frame_id": 1187,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31830176413412,
+        "longitude": 3.5103782705478292,
+        "altitude": 0.9592971801757812
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828831490238,
+        "longitude": 3.5103811288921016,
+        "altitude": 0.878258466720581
+      }
+    },
+    {
+      "frame_id": 1188,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837427294237,
+        "longitude": 3.5104093932509404,
+        "altitude": 0.9245200157165527
+      },
+      "endpoint_geo": {
+        "latitude": 50.318365527168574,
+        "longitude": 3.5104065694792883,
+        "altitude": 0.9192360639572144
+      }
+    },
+    {
+      "frame_id": 1188,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318300644356576,
+        "longitude": 3.510379243732953,
+        "altitude": 0.9542539715766907
+      },
+      "endpoint_geo": {
+        "latitude": 50.318286333291844,
+        "longitude": 3.5103837016929322,
+        "altitude": 0.8713054656982422
+      }
+    },
+    {
+      "frame_id": 1189,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318373846434405,
+        "longitude": 3.510408001011681,
+        "altitude": 0.9160053133964539
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836512342686,
+        "longitude": 3.510402535219243,
+        "altitude": 0.8932976722717285
+      }
+    },
+    {
+      "frame_id": 1189,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829992880292,
+        "longitude": 3.5103794666313513,
+        "altitude": 0.9501065611839294
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828561773819,
+        "longitude": 3.5103839245911965,
+        "altitude": 0.867158055305481
+      }
+    },
+    {
+      "frame_id": 1190,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837296370607,
+        "longitude": 3.5104087763692373,
+        "altitude": 0.9134261608123779
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836329747645,
+        "longitude": 3.5104055254302304,
+        "altitude": 0.8876690864562988
+      }
+    },
+    {
+      "frame_id": 1190,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318299026268406,
+        "longitude": 3.5103800541734658,
+        "altitude": 0.9469807744026184
+      },
+      "endpoint_geo": {
+        "latitude": 50.318284366336094,
+        "longitude": 3.5103851925160874,
+        "altitude": 0.8659385442733765
+      }
+    },
+    {
+      "frame_id": 1191,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837247365264,
+        "longitude": 3.5104073394102855,
+        "altitude": 0.902776300907135
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836279318209,
+        "longitude": 3.5104013966874836,
+        "altitude": 0.8572450876235962
+      }
+    },
+    {
+      "frame_id": 1191,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829829327394,
+        "longitude": 3.510380311090672,
+        "altitude": 0.942928671836853
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828363333304,
+        "longitude": 3.5103854494331355,
+        "altitude": 0.8618864417076111
+      }
+    },
+    {
+      "frame_id": 1192,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837152762309,
+        "longitude": 3.510408095513579,
+        "altitude": 0.8984838724136353
+      },
+      "endpoint_geo": {
+        "latitude": 50.318360871345725,
+        "longitude": 3.5104043773585545,
+        "altitude": 0.848694920539856
+      }
+    },
+    {
+      "frame_id": 1192,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829753860481,
+        "longitude": 3.5103805204862746,
+        "altitude": 0.9410802721977234
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828283923134,
+        "longitude": 3.5103855723287065,
+        "altitude": 0.8640495538711548
+      }
+    },
+    {
+      "frame_id": 1193,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31837095409364,
+        "longitude": 3.5104066447599727,
+        "altitude": 0.894961416721344
+      },
+      "endpoint_geo": {
+        "latitude": 50.31836021181941,
+        "longitude": 3.5104002552568843,
+        "altitude": 0.8429907560348511
+      }
+    },
+    {
+      "frame_id": 1193,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829680363916,
+        "longitude": 3.5103807730814904,
+        "altitude": 0.9372287392616272
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828210426564,
+        "longitude": 3.5103858249170545,
+        "altitude": 0.8601979613304138
+      }
+    },
+    {
+      "frame_id": 1194,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318369948623875,
+        "longitude": 3.510407330295498,
+        "altitude": 0.8942241668701172
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835821726718,
+        "longitude": 3.5104030632029155,
+        "altitude": 0.846184253692627
+      }
+    },
+    {
+      "frame_id": 1194,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829601724208,
+        "longitude": 3.5103806170753464,
+        "altitude": 0.9348120093345642
+      },
+      "endpoint_geo": {
+        "latitude": 50.318281225821735,
+        "longitude": 3.510384937705003,
+        "altitude": 0.8603491187095642
+      }
+    },
+    {
+      "frame_id": 1195,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318369318490994,
+        "longitude": 3.5104058394931763,
+        "altitude": 0.8879991769790649
+      },
+      "endpoint_geo": {
+        "latitude": 50.318357495129504,
+        "longitude": 3.510398874892664,
+        "altitude": 0.831886351108551
+      }
+    },
+    {
+      "frame_id": 1195,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829527766549,
+        "longitude": 3.510380833108236,
+        "altitude": 0.9310888648033142
+      },
+      "endpoint_geo": {
+        "latitude": 50.31828048625371,
+        "longitude": 3.510385153737757,
+        "altitude": 0.8566259741783142
+      }
+    },
+    {
+      "frame_id": 1196,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836824071248,
+        "longitude": 3.510406498472717,
+        "altitude": 0.8909282088279724
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835538990308,
+        "longitude": 3.510401660550963,
+        "altitude": 0.8469238877296448
+      }
+    },
+    {
+      "frame_id": 1196,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318294344748146,
+        "longitude": 3.510380357269228,
+        "altitude": 0.9270734786987305
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827921088702,
+        "longitude": 3.510383452531667,
+        "altitude": 0.8520930409431458
+      }
+    },
+    {
+      "frame_id": 1197,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836753924358,
+        "longitude": 3.510404925321285,
+        "altitude": 0.8916274309158325
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835456401162,
+        "longitude": 3.51039727672839,
+        "altitude": 0.8537448048591614
+      }
+    },
+    {
+      "frame_id": 1197,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829358805639,
+        "longitude": 3.5103805120293763,
+        "altitude": 0.923324465751648
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827845419524,
+        "longitude": 3.510383607298428,
+        "altitude": 0.8483439683914185
+      }
+    },
+    {
+      "frame_id": 1198,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318366387468004,
+        "longitude": 3.5104056127897496,
+        "altitude": 0.8977051377296448
+      },
+      "endpoint_geo": {
+        "latitude": 50.31835235030507,
+        "longitude": 3.5104002229141575,
+        "altitude": 0.876652181148529
+      }
+    },
+    {
+      "frame_id": 1198,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3182926886579,
+        "longitude": 3.5103798659017302,
+        "altitude": 0.9200412631034851
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827730341666,
+        "longitude": 3.5103815502405924,
+        "altitude": 0.845881462097168
+      }
+    },
+    {
+      "frame_id": 1199,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836564705932,
+        "longitude": 3.5104040067973883,
+        "altitude": 0.8944178819656372
+      },
+      "endpoint_geo": {
+        "latitude": 50.318351528501644,
+        "longitude": 3.510395795526428,
+        "altitude": 0.8686476349830627
+      }
+    },
+    {
+      "frame_id": 1199,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31829191940182,
+        "longitude": 3.5103799501210475,
+        "altitude": 0.9163333177566528
+      },
+      "endpoint_geo": {
+        "latitude": 50.318276534152,
+        "longitude": 3.510381634459856,
+        "altitude": 0.8421734571456909
+      }
+    },
+    {
+      "frame_id": 1200,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836445516127,
+        "longitude": 3.5104046890613865,
+        "altitude": 0.8969889283180237
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834931075848,
+        "longitude": 3.510398784686954,
+        "altitude": 0.879365861415863
+      }
+    },
+    {
+      "frame_id": 1200,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318290935867324,
+        "longitude": 3.5103791540934144,
+        "altitude": 0.9125714898109436
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827517386048,
+        "longitude": 3.510379290655447,
+        "altitude": 0.8383169770240784
+      }
+    },
+    {
+      "frame_id": 1201,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836367796828,
+        "longitude": 3.510403051580399,
+        "altitude": 0.8903883695602417
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834849140609,
+        "longitude": 3.5103943138716547,
+        "altitude": 0.8606925010681152
+      }
+    },
+    {
+      "frame_id": 1201,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318290147764856,
+        "longitude": 3.510379160926552,
+        "altitude": 0.9088587760925293
+      },
+      "endpoint_geo": {
+        "latitude": 50.318274385757974,
+        "longitude": 3.5103792974818684,
+        "altitude": 0.8346042633056641
+      }
+    },
+    {
+      "frame_id": 1202,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836244780756,
+        "longitude": 3.5104037296298243,
+        "altitude": 0.8900972604751587
+      },
+      "endpoint_geo": {
+        "latitude": 50.318346267402305,
+        "longitude": 3.5103973453425312,
+        "altitude": 0.8629210591316223
+      }
+    },
+    {
+      "frame_id": 1202,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828899630124,
+        "longitude": 3.5103782342265126,
+        "altitude": 0.9037527441978455
+      },
+      "endpoint_geo": {
+        "latitude": 50.31827259526491,
+        "longitude": 3.5103767290831938,
+        "altitude": 0.8270480632781982
+      }
+    },
+    {
+      "frame_id": 1203,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836163187619,
+        "longitude": 3.510402059069676,
+        "altitude": 0.8806862831115723
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834543688685,
+        "longitude": 3.5103928223886074,
+        "altitude": 0.8365136384963989
+      }
+    },
+    {
+      "frame_id": 1203,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318288176248146,
+        "longitude": 3.510378158968986,
+        "altitude": 0.8999175429344177
+      },
+      "endpoint_geo": {
+        "latitude": 50.318271775211805,
+        "longitude": 3.5103766538257184,
+        "altitude": 0.8232128620147705
+      }
+    },
+    {
+      "frame_id": 1204,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31836035974179,
+        "longitude": 3.5104027319481954,
+        "altitude": 0.8779996037483215
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834318876592,
+        "longitude": 3.5103958903714148,
+        "altitude": 0.8328180313110352
+      }
+    },
+    {
+      "frame_id": 1204,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828687016536,
+        "longitude": 3.5103771442324496,
+        "altitude": 0.8936179280281067
+      },
+      "endpoint_geo": {
+        "latitude": 50.31826961343901,
+        "longitude": 3.5103739850694597,
+        "altitude": 0.8125744462013245
+      }
+    },
+    {
+      "frame_id": 1205,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318359503820794,
+        "longitude": 3.5104010272384665,
+        "altitude": 0.8663299083709717
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834233839272,
+        "longitude": 3.510391309490519,
+        "altitude": 0.8012848496437073
+      }
+    },
+    {
+      "frame_id": 1205,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828600732861,
+        "longitude": 3.510376986280286,
+        "altitude": 0.8895657062530518
+      },
+      "endpoint_geo": {
+        "latitude": 50.31826875060228,
+        "longitude": 3.5103738271107,
+        "altitude": 0.8085222840309143
+      }
+    },
+    {
+      "frame_id": 1206,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835818982839,
+        "longitude": 3.510401695429285,
+        "altitude": 0.8618001341819763
+      },
+      "endpoint_geo": {
+        "latitude": 50.31834006249077,
+        "longitude": 3.5103944136496983,
+        "altitude": 0.7940584421157837
+      }
+    },
+    {
+      "frame_id": 1206,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318284540978716,
+        "longitude": 3.51037590915057,
+        "altitude": 0.8820004463195801
+      },
+      "endpoint_geo": {
+        "latitude": 50.31826622023233,
+        "longitude": 3.510371129477314,
+        "altitude": 0.7947633862495422
+      }
+    },
+    {
+      "frame_id": 1207,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835721895642,
+        "longitude": 3.5103999039378326,
+        "altitude": 0.8449569940567017
+      },
+      "endpoint_geo": {
+        "latitude": 50.31833895546302,
+        "longitude": 3.5103896092713107,
+        "altitude": 0.7488129138946533
+      }
+    },
+    {
+      "frame_id": 1207,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828362493668,
+        "longitude": 3.5103756701681617,
+        "altitude": 0.8776386380195618
+      },
+      "endpoint_geo": {
+        "latitude": 50.31826530419029,
+        "longitude": 3.51037089049509,
+        "altitude": 0.7904015183448792
+      }
+    },
+    {
+      "frame_id": 1208,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318355873711944,
+        "longitude": 3.510400509255231,
+        "altitude": 0.8457157015800476
+      },
+      "endpoint_geo": {
+        "latitude": 50.31833669821887,
+        "longitude": 3.5103925787375077,
+        "altitude": 0.7613200545310974
+      }
+    },
+    {
+      "frame_id": 1208,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31828201944582,
+        "longitude": 3.5103745581877916,
+        "altitude": 0.869079053401947
+      },
+      "endpoint_geo": {
+        "latitude": 50.318262481602915,
+        "longitude": 3.5103682374245446,
+        "altitude": 0.7744318246841431
+      }
+    },
+    {
+      "frame_id": 1209,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835491812107,
+        "longitude": 3.5103987896034266,
+        "altitude": 0.8402379751205444
+      },
+      "endpoint_geo": {
+        "latitude": 50.318335749358475,
+        "longitude": 3.5103880662876863,
+        "altitude": 0.7531870007514954
+      }
+    },
+    {
+      "frame_id": 1209,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318281042553686,
+        "longitude": 3.510374242154875,
+        "altitude": 0.8643466830253601
+      },
+      "endpoint_geo": {
+        "latitude": 50.31826150471076,
+        "longitude": 3.5103679213851766,
+        "altitude": 0.7696994543075562
+      }
+    },
+    {
+      "frame_id": 1210,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.3183535249636,
+        "longitude": 3.510399388390926,
+        "altitude": 0.8382568359375
+      },
+      "endpoint_geo": {
+        "latitude": 50.3183334386092,
+        "longitude": 3.5103910606991735,
+        "altitude": 0.7562114596366882
+      }
+    },
+    {
+      "frame_id": 1210,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31827659262351,
+        "longitude": 3.5103743798143245,
+        "altitude": 0.8239291310310364
+      },
+      "endpoint_geo": {
+        "latitude": 50.31825091774457,
+        "longitude": 3.510368860755215,
+        "altitude": 0.6662241816520691
+      }
+    },
+    {
+      "frame_id": 1211,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835250128917,
+        "longitude": 3.5103975770750058,
+        "altitude": 0.8410240411758423
+      },
+      "endpoint_geo": {
+        "latitude": 50.318332374064944,
+        "longitude": 3.510386304990746,
+        "altitude": 0.7734785676002502
+      }
+    },
+    {
+      "frame_id": 1211,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318275308875705,
+        "longitude": 3.5103741038608915,
+        "altitude": 0.8160438537597656
+      },
+      "endpoint_geo": {
+        "latitude": 50.31824963399676,
+        "longitude": 3.5103685848020802,
+        "altitude": 0.6583389639854431
+      }
+    },
+    {
+      "frame_id": 1212,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31835084699921,
+        "longitude": 3.510398064944203,
+        "altitude": 0.8558973073959351
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832935214981,
+        "longitude": 3.510389012293281,
+        "altitude": 0.8268747925758362
+      }
+    },
+    {
+      "frame_id": 1212,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31827144670584,
+        "longitude": 3.510374513924673,
+        "altitude": 0.8365651369094849
+      },
+      "endpoint_geo": {
+        "latitude": 50.318241212504525,
+        "longitude": 3.5103702079323704,
+        "altitude": 0.7290902137756348
+      }
+    },
+    {
+      "frame_id": 1213,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318349793739614,
+        "longitude": 3.510396226166406,
+        "altitude": 0.8531358242034912
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832834423031,
+        "longitude": 3.5103842476593976,
+        "altitude": 0.8213473558425903
+      }
+    },
+    {
+      "frame_id": 1213,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826993500179,
+        "longitude": 3.510374298626941,
+        "altitude": 0.8311914205551147
+      },
+      "endpoint_geo": {
+        "latitude": 50.31823970080045,
+        "longitude": 3.510369992634913,
+        "altitude": 0.7237164974212646
+      }
+    },
+    {
+      "frame_id": 1214,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318348133107555,
+        "longitude": 3.5103967338905773,
+        "altitude": 0.8636240363121033
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832544211279,
+        "longitude": 3.5103870912919812,
+        "altitude": 0.8573291897773743
+      }
+    },
+    {
+      "frame_id": 1214,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318267251171655,
+        "longitude": 3.5103744876908576,
+        "altitude": 0.8528880476951599
+      },
+      "endpoint_geo": {
+        "latitude": 50.31823494352661,
+        "longitude": 3.5103708970090794,
+        "altitude": 0.7932999134063721
+      }
+    },
+    {
+      "frame_id": 1215,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834704377499,
+        "longitude": 3.5103948639631386,
+        "altitude": 0.855972945690155
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832444822296,
+        "longitude": 3.510382292002131,
+        "altitude": 0.8341924548149109
+      }
+    },
+    {
+      "frame_id": 1215,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826563578253,
+        "longitude": 3.5103743081569885,
+        "altitude": 0.8499086499214172
+      },
+      "endpoint_geo": {
+        "latitude": 50.31823332813749,
+        "longitude": 3.5103707174754537,
+        "altitude": 0.7903205156326294
+      }
+    },
+    {
+      "frame_id": 1216,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834518414611,
+        "longitude": 3.510395329199251,
+        "altitude": 0.8681640028953552
+      },
+      "endpoint_geo": {
+        "latitude": 50.31832104802631,
+        "longitude": 3.5103850661144906,
+        "altitude": 0.8744152188301086
+      }
+    },
+    {
+      "frame_id": 1216,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826322963418,
+        "longitude": 3.5103742360429426,
+        "altitude": 0.8889405727386475
+      },
+      "endpoint_geo": {
+        "latitude": 50.31822952288366,
+        "longitude": 3.5103708354233993,
+        "altitude": 0.9036837220191956
+      }
+    },
+    {
+      "frame_id": 1217,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834382259087,
+        "longitude": 3.5103933286665416,
+        "altitude": 0.867053210735321
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831935981993,
+        "longitude": 3.510379926013852,
+        "altitude": 0.8702999353408813
+      }
+    },
+    {
+      "frame_id": 1217,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31826154429324,
+        "longitude": 3.5103740660121865,
+        "altitude": 0.8896777033805847
+      },
+      "endpoint_geo": {
+        "latitude": 50.3182278375427,
+        "longitude": 3.510370665392885,
+        "altitude": 0.9044209122657776
+      }
+    },
+    {
+      "frame_id": 1218,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.318341993528435,
+        "longitude": 3.5103938247437476,
+        "altitude": 0.8745712041854858
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831625177228,
+        "longitude": 3.510382883735993,
+        "altitude": 0.8933442234992981
+      }
+    },
+    {
+      "frame_id": 1218,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318258043067765,
+        "longitude": 3.5103756111842164,
+        "altitude": 0.8796464800834656
+      },
+      "endpoint_geo": {
+        "latitude": 50.31822112324782,
+        "longitude": 3.510375245479163,
+        "altitude": 0.8753358125686646
+      }
+    },
+    {
+      "frame_id": 1219,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31834060556336,
+        "longitude": 3.5103917841322465,
+        "altitude": 0.8670589923858643
+      },
+      "endpoint_geo": {
+        "latitude": 50.318314650881334,
+        "longitude": 3.510377690503651,
+        "altitude": 0.8679938912391663
+      }
+    },
+    {
+      "frame_id": 1219,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318256197082775,
+        "longitude": 3.5103755928992855,
+        "altitude": 0.8794309496879578
+      },
+      "endpoint_geo": {
+        "latitude": 50.318219277245674,
+        "longitude": 3.51037522719426,
+        "altitude": 0.8751202821731567
+      }
+    },
+    {
+      "frame_id": 1220,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833878520425,
+        "longitude": 3.5103923053762878,
+        "altitude": 0.8702602386474609
+      },
+      "endpoint_geo": {
+        "latitude": 50.318311727338056,
+        "longitude": 3.5103807994476792,
+        "altitude": 0.8778538107872009
+      }
+    },
+    {
+      "frame_id": 1220,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31825378318736,
+        "longitude": 3.510376489028253,
+        "altitude": 0.8752973675727844
+      },
+      "endpoint_geo": {
+        "latitude": 50.31821585850263,
+        "longitude": 3.5103777412780945,
+        "altitude": 0.8640541434288025
+      }
+    },
+    {
+      "frame_id": 1221,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833741768818,
+        "longitude": 3.5103902563961356,
+        "altitude": 0.8591568470001221
+      },
+      "endpoint_geo": {
+        "latitude": 50.31831032897486,
+        "longitude": 3.510375639791455,
+        "altitude": 0.842511773109436
+      }
+    },
+    {
+      "frame_id": 1221,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31825188694541,
+        "longitude": 3.5103765516394505,
+        "altitude": 0.8747351765632629
+      },
+      "endpoint_geo": {
+        "latitude": 50.318213962277824,
+        "longitude": 3.5103778038891917,
+        "altitude": 0.8634920120239258
+      }
+    },
+    {
+      "frame_id": 1222,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833562106917,
+        "longitude": 3.510390806048477,
+        "altitude": 0.8596224784851074
+      },
+      "endpoint_geo": {
+        "latitude": 50.318307598994885,
+        "longitude": 3.5103788923133306,
+        "altitude": 0.8457170724868774
+      }
+    },
+    {
+      "frame_id": 1222,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318250278773334,
+        "longitude": 3.5103775225157157,
+        "altitude": 0.875830352306366
+      },
+      "endpoint_geo": {
+        "latitude": 50.31821286377308,
+        "longitude": 3.510380381738309,
+        "altitude": 0.8675194382667542
+      }
+    },
+    {
+      "frame_id": 1223,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833426865416,
+        "longitude": 3.510388745860861,
+        "altitude": 0.8457191586494446
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830634934571,
+        "longitude": 3.5103737408516795,
+        "altitude": 0.8039339780807495
+      }
+    },
+    {
+      "frame_id": 1223,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.3182484080199,
+        "longitude": 3.5103776654725896,
+        "altitude": 0.8754147887229919
+      },
+      "endpoint_geo": {
+        "latitude": 50.31821099301964,
+        "longitude": 3.5103805247016697,
+        "altitude": 0.8671038746833801
+      }
+    },
+    {
+      "frame_id": 1224,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833249185856,
+        "longitude": 3.5103893218074886,
+        "altitude": 0.8442298173904419
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830376867991,
+        "longitude": 3.510377116133466,
+        "altitude": 0.8037109375
+      }
+    },
+    {
+      "frame_id": 1224,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31824645574667,
+        "longitude": 3.510381286591577,
+        "altitude": 0.8540492653846741
+      },
+      "endpoint_geo": {
+        "latitude": 50.31820889647506,
+        "longitude": 3.5103902993035736,
+        "altitude": 0.8086739182472229
+      }
+    },
+    {
+      "frame_id": 1225,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31833114682269,
+        "longitude": 3.5103872456005227,
+        "altitude": 0.8280147910118103
+      },
+      "endpoint_geo": {
+        "latitude": 50.318302615996494,
+        "longitude": 3.510371945659436,
+        "altitude": 0.757545530796051
+      }
+    },
+    {
+      "frame_id": 1225,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.31824457777709,
+        "longitude": 3.5103817372271795,
+        "altitude": 0.8517805337905884
+      },
+      "endpoint_geo": {
+        "latitude": 50.31820701850546,
+        "longitude": 3.5103907499384643,
+        "altitude": 0.8064051270484924
+      }
+    },
+    {
+      "frame_id": 1226,
+      "track_id": 0,
+      "position_geo": {
+        "latitude": 50.31832943490524,
+        "longitude": 3.5103877780521127,
+        "altitude": 0.8341977000236511
+      },
+      "endpoint_geo": {
+        "latitude": 50.31830030170822,
+        "longitude": 3.510375216763499,
+        "altitude": 0.7842166423797607
+      }
+    },
+    {
+      "frame_id": 1226,
+      "track_id": 1,
+      "position_geo": {
+        "latitude": 50.318243620838516,
+        "longitude": 3.5103840896907816,
+        "altitude": 0.8430660367012024
+      },
+      "endpoint_geo": {
+        "latitude": 50.31820769094423,
+        "longitude": 3.510396466904153,
+        "altitude": 0.7862877249717712
+      }
+    }
+  ]
+}

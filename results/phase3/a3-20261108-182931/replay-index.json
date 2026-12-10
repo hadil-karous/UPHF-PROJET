@@ -1,0 +1,648 @@
+[
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-00.uper",
+    "sha256": "affe8ef39ec18d276129a7a94c1a7dbb69efd0131bb736bfe4d420dd647bd792",
+    "capture_index": 0,
+    "frame_id": 1153,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 482.57483171297645,
+    "measurement_sumo_s": 0.1,
+    "send_time_s": 0.210276337038,
+    "reference_time_ms": 448538400210,
+    "receive_time_ms": 448538400210,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-01.uper",
+    "sha256": "4961c45db96f152cdce3c7cdf0364f409f6e9437db9d9a3090cb9a20618297d2",
+    "capture_index": 1,
+    "frame_id": 1155,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 482.67483171446656,
+    "measurement_sumo_s": 0.2,
+    "send_time_s": 0.310276337038,
+    "reference_time_ms": 448538400310,
+    "receive_time_ms": 448538400310,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-02.uper",
+    "sha256": "dd14019f4a2ecf2c177c044ba7eb05747f07fd09ac97da46a1df8fd32e820e02",
+    "capture_index": 2,
+    "frame_id": 1157,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 482.7748317159567,
+    "measurement_sumo_s": 0.3,
+    "send_time_s": 0.410276337038,
+    "reference_time_ms": 448538400410,
+    "receive_time_ms": 448538400410,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-03.uper",
+    "sha256": "48e66feb33df01bd05d2d30933f158db99b3c128d89bcc9a35e5756a0e643381",
+    "capture_index": 3,
+    "frame_id": 1159,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 482.8748317174468,
+    "measurement_sumo_s": 0.4,
+    "send_time_s": 0.510276337038,
+    "reference_time_ms": 448538400510,
+    "receive_time_ms": 448538400510,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-04.uper",
+    "sha256": "2c7b7a7bf6a3b73e331423d1e9d7d6b348ba93894e8de8bfb03180cca6d00135",
+    "capture_index": 4,
+    "frame_id": 1161,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 482.9748317189369,
+    "measurement_sumo_s": 0.5,
+    "send_time_s": 0.610276337038,
+    "reference_time_ms": 448538400610,
+    "receive_time_ms": 448538400610,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-05.uper",
+    "sha256": "0a68a16d53bbd600fa56dd0639a689c6d6167f03ee8512e104324c1a3bd1025c",
+    "capture_index": 5,
+    "frame_id": 1163,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.074831720427,
+    "measurement_sumo_s": 0.6,
+    "send_time_s": 0.710276337038,
+    "reference_time_ms": 448538400710,
+    "receive_time_ms": 448538400710,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-06.uper",
+    "sha256": "ca405b4a3b95b408e8c32b8bf06af244ce83bd527d8dd60090ecca9c85064bc6",
+    "capture_index": 6,
+    "frame_id": 1165,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.17483172191714,
+    "measurement_sumo_s": 0.7,
+    "send_time_s": 0.810276337038,
+    "reference_time_ms": 448538400810,
+    "receive_time_ms": 448538400810,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-07.uper",
+    "sha256": "f17f983729343145bdb2621cd6cd25afa292e8aa63807be8539eed9d910d7635",
+    "capture_index": 7,
+    "frame_id": 1167,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.27483172340726,
+    "measurement_sumo_s": 0.8,
+    "send_time_s": 0.9102763370379999,
+    "reference_time_ms": 448538400910,
+    "receive_time_ms": 448538400910,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-08.uper",
+    "sha256": "cc0f272f38491e63a932d29e2e80a850b0c05702e151a8c6e047363883255bff",
+    "capture_index": 8,
+    "frame_id": 1169,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.3748317248974,
+    "measurement_sumo_s": 0.9,
+    "send_time_s": 1.010276337038,
+    "reference_time_ms": 448538401010,
+    "receive_time_ms": 448538401010,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-09.uper",
+    "sha256": "5b186e29bfe0d12df3febedbdccdc26eb2555663ce5d03c3c6f8648082063959",
+    "capture_index": 9,
+    "frame_id": 1171,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.4748317263875,
+    "measurement_sumo_s": 1.0,
+    "send_time_s": 1.110276337038,
+    "reference_time_ms": 448538401110,
+    "receive_time_ms": 448538401110,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-10.uper",
+    "sha256": "e0a7697c979efeb3ce4725be045cc3cf3d750169f5cc589148ff8c034c98b7a5",
+    "capture_index": 10,
+    "frame_id": 1173,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.5748317278776,
+    "measurement_sumo_s": 1.1,
+    "send_time_s": 1.210276337038,
+    "reference_time_ms": 448538401210,
+    "receive_time_ms": 448538401210,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-11.uper",
+    "sha256": "e1ebe3acadba995183c3842221eadb74c4e4dc1801797ac73c8782fd71c539e8",
+    "capture_index": 11,
+    "frame_id": 1175,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.6748317293677,
+    "measurement_sumo_s": 1.2,
+    "send_time_s": 1.310276337038,
+    "reference_time_ms": 448538401310,
+    "receive_time_ms": 448538401310,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-12.uper",
+    "sha256": "01754b41ce7d8a5b693a2cfe6a4d828659a718ae1d483020f34c954c7109351b",
+    "capture_index": 12,
+    "frame_id": 1177,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.77483173085784,
+    "measurement_sumo_s": 1.3,
+    "send_time_s": 1.410276337038,
+    "reference_time_ms": 448538401410,
+    "receive_time_ms": 448538401410,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-13.uper",
+    "sha256": "1590e427e05fe59b4ffbde7e625b12fa2f0c8f2a6d04480bef76521813a152e9",
+    "capture_index": 13,
+    "frame_id": 1179,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.87483173234796,
+    "measurement_sumo_s": 1.4,
+    "send_time_s": 1.510276337038,
+    "reference_time_ms": 448538401510,
+    "receive_time_ms": 448538401510,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-14.uper",
+    "sha256": "8d0899784d61d86d5939caa748001c898ea0447e5c45745fe59aaff8d49b79e3",
+    "capture_index": 14,
+    "frame_id": 1181,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 483.9748317338381,
+    "measurement_sumo_s": 1.5,
+    "send_time_s": 1.610276337038,
+    "reference_time_ms": 448538401610,
+    "receive_time_ms": 448538401610,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-15.uper",
+    "sha256": "20f79427d74d06930d50908c2a3d664d507396d62f057b7f4641e117abe54ddb",
+    "capture_index": 15,
+    "frame_id": 1183,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.0748317353282,
+    "measurement_sumo_s": 1.6,
+    "send_time_s": 1.7102763370379999,
+    "reference_time_ms": 448538401710,
+    "receive_time_ms": 448538401710,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-16.uper",
+    "sha256": "8fed77d407e4fdfecd472c932af92c4e2b82bd41a25384ce7608bd3b2f90579d",
+    "capture_index": 16,
+    "frame_id": 1185,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.1748317368183,
+    "measurement_sumo_s": 1.7,
+    "send_time_s": 1.810276337038,
+    "reference_time_ms": 448538401810,
+    "receive_time_ms": 448538401810,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-17.uper",
+    "sha256": "26907aa331f892cdac7fcce1338dee2063464fed638fa1f184b38d17e57f240b",
+    "capture_index": 17,
+    "frame_id": 1187,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.2748317383084,
+    "measurement_sumo_s": 1.8,
+    "send_time_s": 1.910276337038,
+    "reference_time_ms": 448538401910,
+    "receive_time_ms": 448538401910,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-18.uper",
+    "sha256": "27525252dd63881d6da10c343aaacc0f8d469be2774e1a76f5c44983931bc76a",
+    "capture_index": 18,
+    "frame_id": 1189,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.37483173979854,
+    "measurement_sumo_s": 1.9,
+    "send_time_s": 2.010276337038,
+    "reference_time_ms": 448538402010,
+    "receive_time_ms": 448538402010,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-19.uper",
+    "sha256": "933512449fa397ca67a91317ebf664a0d81f1d25ec2282ffd9a3de1cabda2407",
+    "capture_index": 19,
+    "frame_id": 1191,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.47483174128865,
+    "measurement_sumo_s": 2.0,
+    "send_time_s": 2.110276337038,
+    "reference_time_ms": 448538402110,
+    "receive_time_ms": 448538402110,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-20.uper",
+    "sha256": "64bca9fafe4f8e1c372993fdab3df16c8e5f38324d950686a14a3ec43feebd9c",
+    "capture_index": 20,
+    "frame_id": 1193,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.57483174277877,
+    "measurement_sumo_s": 2.1,
+    "send_time_s": 2.210276337038,
+    "reference_time_ms": 448538402210,
+    "receive_time_ms": 448538402210,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-21.uper",
+    "sha256": "c6966b74ea05b618ac93a60adfbcc1dbf4f10212952451fe7debcf4f79e961ff",
+    "capture_index": 21,
+    "frame_id": 1195,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.6748317442689,
+    "measurement_sumo_s": 2.2,
+    "send_time_s": 2.310276337038,
+    "reference_time_ms": 448538402310,
+    "receive_time_ms": 448538402310,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-22.uper",
+    "sha256": "10d2cd49b6fba7bf233a5f4147cf3c916fd4bf22fde15a27de7900c8bfadb3bf",
+    "capture_index": 22,
+    "frame_id": 1197,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.774831745759,
+    "measurement_sumo_s": 2.3,
+    "send_time_s": 2.410276337038,
+    "reference_time_ms": 448538402410,
+    "receive_time_ms": 448538402410,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-23.uper",
+    "sha256": "397458be5f92f2c8da2e24def52d356af4f525eb932e4c58d0eb042215ff6584",
+    "capture_index": 23,
+    "frame_id": 1199,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.8748317472491,
+    "measurement_sumo_s": 2.4,
+    "send_time_s": 2.510276337038,
+    "reference_time_ms": 448538402510,
+    "receive_time_ms": 448538402510,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-24.uper",
+    "sha256": "026697dde841201b4e95b5802c33c26b468011d0cd22ca30e609abb9fa997d00",
+    "capture_index": 24,
+    "frame_id": 1201,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 484.97483174873923,
+    "measurement_sumo_s": 2.5,
+    "send_time_s": 2.610276337038,
+    "reference_time_ms": 448538402610,
+    "receive_time_ms": 448538402610,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-25.uper",
+    "sha256": "e0b68baf4148acab3b8e1b65bf977dca5a777993f3bc450a726407b07a9cbed9",
+    "capture_index": 25,
+    "frame_id": 1203,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.07483175022935,
+    "measurement_sumo_s": 2.6,
+    "send_time_s": 2.710276337038,
+    "reference_time_ms": 448538402710,
+    "receive_time_ms": 448538402710,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-26.uper",
+    "sha256": "1d481a47be20bf336013315b1994e872727e8e4241b23ab52aee12b5e5192a6c",
+    "capture_index": 26,
+    "frame_id": 1205,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.17483175171947,
+    "measurement_sumo_s": 2.7,
+    "send_time_s": 2.8102763370379997,
+    "reference_time_ms": 448538402810,
+    "receive_time_ms": 448538402810,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-27.uper",
+    "sha256": "9d2979d68a97daa2f8cc53a39ca4ef1a6ac2a5148f15a3cbb5f0fb9cbf901f67",
+    "capture_index": 27,
+    "frame_id": 1207,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.2748317532096,
+    "measurement_sumo_s": 2.8,
+    "send_time_s": 2.910276337038,
+    "reference_time_ms": 448538402910,
+    "receive_time_ms": 448538402910,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-28.uper",
+    "sha256": "c7992cc562aaf097532910dfe0f0cb2d29d3aa0c182920f99aef50a766ba3d5d",
+    "capture_index": 28,
+    "frame_id": 1209,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.3748317546997,
+    "measurement_sumo_s": 2.9,
+    "send_time_s": 3.010276337038,
+    "reference_time_ms": 448538403010,
+    "receive_time_ms": 448538403010,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-29.uper",
+    "sha256": "2167f493e24ca4bd197c52a08fbbb8422413f7a65ef17df575ab4edfd02d178b",
+    "capture_index": 29,
+    "frame_id": 1211,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.4748317561898,
+    "measurement_sumo_s": 3.0,
+    "send_time_s": 3.110276337038,
+    "reference_time_ms": 448538403110,
+    "receive_time_ms": 448538403110,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-30.uper",
+    "sha256": "337dcab204091df20bb6fcbe09f167b2435ed14d2d8e47afda2c1ca9c5848573",
+    "capture_index": 30,
+    "frame_id": 1213,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.57483175767993,
+    "measurement_sumo_s": 3.1,
+    "send_time_s": 3.210276337038,
+    "reference_time_ms": 448538403210,
+    "receive_time_ms": 448538403210,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-31.uper",
+    "sha256": "15658682269f14b7167fac4e8ae3c0508807c3bf76ffbb17502f1772bcd19324",
+    "capture_index": 31,
+    "frame_id": 1215,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.67483175917005,
+    "measurement_sumo_s": 3.2,
+    "send_time_s": 3.3102763370379997,
+    "reference_time_ms": 448538403310,
+    "receive_time_ms": 448538403310,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-32.uper",
+    "sha256": "bcea86962707bb4a3debd96d2cc2aee21f20663f31a14d34062d647deb83910d",
+    "capture_index": 32,
+    "frame_id": 1217,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.77483176066016,
+    "measurement_sumo_s": 3.3,
+    "send_time_s": 3.410276337038,
+    "reference_time_ms": 448538403410,
+    "receive_time_ms": 448538403410,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-33.uper",
+    "sha256": "36bae69ebb99ab9ab737ce77becf788e6c96716066f7b4bd4b15b0c24e509182",
+    "capture_index": 33,
+    "frame_id": 1219,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.8748317621503,
+    "measurement_sumo_s": 3.4,
+    "send_time_s": 3.510276337038,
+    "reference_time_ms": 448538403510,
+    "receive_time_ms": 448538403510,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-34.uper",
+    "sha256": "01c53d729d9219beec60763b18cd0c01656e36bccb9d499ac99d107db0563f1f",
+    "capture_index": 34,
+    "frame_id": 1221,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 485.9748317636404,
+    "measurement_sumo_s": 3.5,
+    "send_time_s": 3.610276337038,
+    "reference_time_ms": 448538403610,
+    "receive_time_ms": 448538403610,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-35.uper",
+    "sha256": "cf994231966978b0468a73832b8ac105453318decead9d4042c159b1d60a46b4",
+    "capture_index": 35,
+    "frame_id": 1223,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 486.0748317651305,
+    "measurement_sumo_s": 3.6,
+    "send_time_s": 3.710276337038,
+    "reference_time_ms": 448538403710,
+    "receive_time_ms": 448538403710,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-36.uper",
+    "sha256": "7be60f944e8d32fc999ea97a66625f1486a5aa62c819a053dd1ee654531776e1",
+    "capture_index": 36,
+    "frame_id": 1225,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 486.1748317666206,
+    "measurement_sumo_s": 3.7,
+    "send_time_s": 3.8102763370379997,
+    "reference_time_ms": 448538403810,
+    "receive_time_ms": 448538403810,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  },
+  {
+    "path": "/evidence/a3-20261108-182931/recorded-20261108-174159-341503/a1-37.uper",
+    "sha256": "9c3ebe83a43f88450e289bc8b78dd451417eebd611b0a9fb31b38b3cf5b5562a",
+    "capture_index": 37,
+    "frame_id": 1225,
+    "object_ids": [
+      0,
+      1
+    ],
+    "measurement_carla_s": 486.1748317666206,
+    "measurement_sumo_s": 3.7,
+    "send_time_s": 3.910276337038,
+    "reference_time_ms": 448538403910,
+    "receive_time_ms": 448538403910,
+    "receiver": 101,
+    "source_csv": "results/phase1/a1-e2e-20261106-161848/attempt-02/validation-01/object-comparisons.csv"
+  }
+]

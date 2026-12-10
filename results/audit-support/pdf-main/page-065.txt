@@ -1,0 +1,23 @@
+Chapter 4. V alidation exp érimen tale et résultats
+4.7 Syn thèse
+Ce c hapitre a présen té les v alidations exp érimen tales du framew ork ExFMD-CP . La
+reconstruction de la piste UPHF Gyro via a p ermis d'obtenir un en vironnemen t comm un
+p our CARLA, SUMO et Artery . La comparaison visuelle a v ec la piste réelle ainsi que
+la v érication du géoréférencemen t conrmen t l'adéquation de la carte aux scénarios de
+co-sim ulation étudiés.
+La caractérisation du canal V2X a p ermis d'observ er la disparition des réceptions
+autour de la distance limite imp osée par la conguration radio reten ue. Les éc hanges
+CAM en tre v éhicules sim ulés, ainsi que l'in terfaçage a v ec le v éhicule Origin DS7 équip é
+d'un cub e C-ITS, conrmen t le fonctionnemen t de la c haîne de comm unication en tre les
+comp osan ts sim ulés et l'équip emen t ph ysique.
+Les CPM générés par le v éhicule héros et par la RSU on t été v ériés par capture,
+déco dage et insp ection des con teneurs attendus. Deux mo des de p erception on t été
+étudiés : un mo de séman tique de référence, utilisé p our les v alidations con trôlées, et un
+mo de fondé sur les données brutes, asso cian t P oin tPillars et détection d'images, destiné
+à représen ter les limitations d'une p erception plus réaliste.
+Enn, les scénarios A ddOb j et DropOb j on t été in tégrés au framew ork an de p ermettre
+l'étude de la détection de comp ortemen ts malv eillan ts sur les CPM. Les résultats obten us
+metten t en évidence les capacités actuelles du framew ork et les pistes d'amélioration
+relativ es à l'év aluation statistique de F2MD, à la prise en compte d'incertitudes de
+p erception plus réalistes et à l'extension des scénarios de comm unication co op érativ e.
+57

@@ -1,0 +1,17 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Génération des CPM Release 2
+Les messages CPM conformes à ETSI TS 103 324 V2.1.1 son t générés par deux services
+Artery dév elopp és p our ce pro jet, en s'inspiran t du service CAM existan t CarlaCaService
+: CarlaPerceptionService p our le v éhicule héros et RsuPerceptionService p our la
+RSU.
+Figure 3.10: Pip eline de génération des messages CPM ETSI Release 2.
+La gure 3.10 illustre le pip eline complet, depuis la lecture de la mémoire partagée
+jusqu'à l'émission sur le canal ITS-G5. Les deux services de p erception alimen ten t la
+même c haîne de traitemen t Artery/V anetza, qui se c harge de la construction du message,
+de l'enco dage ASN.1 et du routage GeoNet w orking.
+Services de p erception v éhicule et RSU
+CarlaCaService , service ociel d'Artery , lit les p ositions des v éhicules depuis la mémoire
+partagée et génère des messages CAM conformes à la norme ETSI. Les deux services de
+p erception dév elopp és suiv en t la même arc hitecture : lecture du SHM, construction du
+message, enco dage ASN.1 et transmission via GeoNet w orking.
+31

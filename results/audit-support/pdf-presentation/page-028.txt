@@ -1,0 +1,16 @@
+ N = 2 420
+messages
+I n t e r p r é t a t i o n :
+ ✓  A d d O b j  m i e u x  d é t e c t é
+ ⚠  D r o p O b j  p l u s  d i f f i c i l e  
+→  F 2 M D  f o n c t i o n n e  m a i s  d e s  m a r g e s  d ' a m é l i o r a t i o n  e x i s t e n t  Résultats
+ Latence < 15 ms 
+AddObj DropObj020,040,060,080,0
+Détecté
+22Manqué
+8
+Détecté
+19Manqué
+11
+AddObjDropObj
+28

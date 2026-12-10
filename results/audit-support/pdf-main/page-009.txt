@@ -1,0 +1,30 @@
+In tro duction générale
+Les systèmes de transp ort in telligen ts co op ératifs rep osen t sur l'éc hange d'informations
+en tre les v éhicules, les infrastructures routières et les autres usagers de la route. Ces
+éc hanges p ermetten t d'améliorer la sécurité, la uidité du trac et la connaissance de
+l'en vironnemen t routier. Grâce aux comm unications en tre v éhicules et infrastructures,
+un v éhicule p eut notammen t être informé d'un danger ou d'un obstacle qu'il ne p eut pas
+détecter directemen t a v ec ses propres capteurs.
+T outefois, ces systèmes soulèv en t de nouv eaux dés. Les informations éc hangées
+doiv en t être ables, car une donnée erronée ou falsiée p eut aecter la prise de décision
+d'un v éhicule connecté. L'étude de ces situations en conditions réelles reste dicile : elle
+demande des mo y ens matériels imp ortan ts et p eut présen ter des risques p our les usagers.
+La sim ulation constitue donc une solution adaptée p our repro duire des scénarios v ariés
+dans un en vironnemen t con trôlé, rép étable et sécurisé.
+Dans ce con texte, ce pro jet consiste à dév elopp er ExFMD-CP , un en vironnemen t
+de sim ulation destiné aux systèmes de transp ort in telligen ts co op ératifs. Son ob jectif
+principal est de réunir, dans un même framew ork, les élémen ts nécessaires p our représen ter
+le déplacemen t des v éhicules, leurs comm unications, leur p erception de l'en vironnemen t
+et leurs in teractions a v ec l'infrastructure routière. Le framew ork in tègre égalemen t des
+données et des équip emen ts issus d'un en vironnemen t réel an de rappro c her les scénarios
+sim ulés des conditions exp érimen tales.
+Cet en vironnemen t p ermet ensuite d'étudier diéren ts cas d'usage liés à la p erception
+collectiv e et à la sécurité des comm unications. Il p eut notammen t être utilisé p our sim uler
+l'éc hange d'informations en tre v éhicules, in tro duire des comp ortemen ts malv eillan ts de
+manière con trôlée et év aluer les mécanismes p ermettan t de détecter des données incohéren tes
+ou falsiées. Ce rapp ort est organisé en quatre c hapitres. Le premier présen te le con texte
+du pro jet, l'état de l'art, la problématique, les ob jectifs et les en vironnemen ts utilisés. Le
+deuxième exp ose les fondemen ts théoriques nécessaires à la compréhension du tra v ail. Le
+troisième décrit la conception et l'implémen tation du framew ork dév elopp é. Le quatrième
+présen te les exp érimen tations conduites et les résultats obten us.
+1

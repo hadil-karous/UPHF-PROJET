@@ -1,0 +1,8 @@
+A r c h i t e c t u r e
+CAM à 10 Hz
+ repère WGS84
+ latence < 50 msCAM ITS-
+G5
+CAM
+(WGS84)
+24

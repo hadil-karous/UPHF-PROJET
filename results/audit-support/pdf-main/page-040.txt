@@ -1,0 +1,42 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+CarlaPerceptionService lit les ob jets du v éhicule héros depuis /dev/shm/perceived_-
+hero . Il construit les con teneurs asso ciés à la station émettrice, puis renseigne le PerceivedObjectContainer
+à partir des ob jets fournis par la c haîne de p erception. La p osition de la station émettrice
+est con v ertie v ers les co ordonnées géographiques nécessaires aux informations de référence
+du CPM. La p osition de c haque ob jet est exprimée dans le rep ère lo cal de cette station
+et quan tiée dans les c hamps relatifs prévus par le message.
+RsuPerceptionService suit le même pip eline depuis /dev/shm/perceived_rsu_0 ,
+a v ec un OriginatingRSUContainer à la place du OriginatingVehicleContainer .
+La con v ersion des p ositions du rep ère CARLA (main gauc he, mètres) v ers les co ordonnées
+géographiques W GS84 est eectuée directemen t dans les services de p erception. Elle
+applique la pro jection lo calemen t plane dénie par le p oin t de référence de la carte
+CARLA, puis con v ertit en latitude et longitude p our remplir le c hamp referencePosition
+du managementContainer .
+3.2.5 In terfaçage a v ec le v éhicule Origin DS7
+Réception des CAM du v éhicule réel
+Le DS7 émet des CAM en con tin u via son équip emen t C-ITS em barqué. Chaque message
+con tien t l'état cinématique du v éhicule : p osition GPS en co ordonnées W GS84, vitesse,
+cap et dimensions. Ces messages son t publiés sur le topic R OS 2 /its/cam_received au
+l des réceptions.
+Sync hronisation du v éhicule fan tôme dans CARLA
+Le cam_bridge souscrit à ce topic et traite c haque message à sa réception. Il en extrait
+la latitude et la longitude, les con v ertit dans le rep ère cartésien de CARLA en appliquan t
+la pro jection lo calemen t plane dénie par le p oin t de référence de la carte Gyro via, puis
+con v ertit le cap géographique en angle de rotation Unreal Engine selon la con v en tion main
+gauc he : y a wCARLA = (90− capgeo) mod 360 . L'app el set_transform(x, y, z, yaw)
+est ensuite transmis à l'API CARLA, qui rep ositionne instan tanémen t le ghost T esla dans
+la scène.
+Le v éhicule fan tôme suit ainsi la tra jectoire du DS7 ph ysique en temps réel, a v ec une
+latence limitée au délai de traitemen t du cam_bridge et au tic k CARLA de 50 ms.
+Exp ort des CAM sim ulés v ers le DS7
+Après son traitemen t dans Artery , le CAM reçu ou généré est exp orté par le CamUdpExportService
+v ers le p ort UDP 9201. Le cam_bridge le con v ertit ensuite dans le format utilisé par les
+comp osan ts R OS 2 et le publie sur le topic dédié. Cette passerelle assure la liaison en tre le
+domaine de sim ulation et l'équip emen t du v éhicule réel. Le dash b oard du DS7 consomme
+alors les messages issus des v éhicules sim ulés et les ac he dans son in terface.
+V alidation de l'in terop érabilité
+La v alidation des CAM a été réalisée à deux niv eaux. Premièremen t, les messages
+générés par le framew ork on t été capturés et déco dés an de v érier la présence et la
+cohérence des c hamps attendus. Deuxièmemen t, les messages exp ortés v ers la c haîne
+d'in terfaçage on t été reçus par l'équip emen t C-ITS du v éhicule Origin DS7 sur la piste
+32

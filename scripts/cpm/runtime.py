@@ -13,8 +13,17 @@ def validated_core(root=Path('/repo')):
         raise RuntimeError('CPM v2 core missing: run scripts/cpm/run-tests.ps1 -Integration first')
     build=json.loads(manifest.read_text())
     for relative, digest in build['source_hashes'].items():
-        if hashlib.sha256((root/relative).read_bytes()).hexdigest()!=digest:
-            raise RuntimeError('CPM v2 source changed: rebuild before starting Artery')
+        content=(root/relative).read_bytes()
+        if hashlib.sha256(content).hexdigest()!=digest:
+            # Explicit archived build provenance also handles mixed LF/CRLF sources.
+            # The archive must match the original manifest exactly, then only line
+            # endings may differ in the current checkout. No other edits are ignored.
+            archive=os.environ.get('EXFMD_CPM_SOURCE_ARCHIVE')
+            archived=Path(archive)/relative if archive else None
+            if (archived is None or not archived.is_file() or
+                hashlib.sha256(archived.read_bytes()).hexdigest()!=digest or
+                content.replace(b'\r\n',b'\n')!=archived.read_bytes().replace(b'\r\n',b'\n')):
+                raise RuntimeError('CPM v2 source changed: rebuild before starting Artery')
     if hashlib.sha256(core.read_bytes()).hexdigest()!=build['patched_core_sha256']:
         raise RuntimeError('CPM v2 binary does not match build manifest')
     return core

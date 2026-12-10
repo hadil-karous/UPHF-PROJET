@@ -1,0 +1,5 @@
+Validation du géoréférencement
+D e u x  r e p è r e s  d i f f é r e n t s  d o i v e n t  c o ï n c i d e r  :  
+ L e  m o n d e  r é e l  ( W G S 8 4 ,  G P S )  
+ L a  s i m u l a t i o n  C A R L A  ( r e p è r e  c a r t é s i e n  l o c a l )   
+C e t t e  c o r r e s p o n d a n c e  c o n d i t i o n n e  t o u t e  l a  b o u c l e  s i m - t o - r e a l14

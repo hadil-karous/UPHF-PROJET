@@ -1,0 +1,342 @@
+[INFO] [1793979019.113221005] [artery_ros2_bridge]: Publisher RAW: /simulator/vehicle1/cam
+[INFO] [1793979019.117412380] [artery_ros2_bridge]: Publisher RAW: /simulator/vehicle2/cam
+[INFO] [1793979019.120097698] [artery_ros2_bridge]: Publisher RAW: /simulator/vehicle3/cam
+[INFO] [1793979019.122824611] [artery_ros2_bridge]: UDP JSON listener port 9001
+[INFO] [1793979019.132302369] [artery_ros2_bridge]: UDP JSON listener port 9003
+[INFO] [1793979019.143624000] [artery_ros2_bridge]: UDP RAW listener port 9301 → vehicle1
+[INFO] [1793979019.144501947] [artery_ros2_bridge]: UDP JSON listener port 9002
+[INFO] [1793979019.146444941] [artery_ros2_bridge]: UDP RAW listener port 9302 → vehicle2
+[INFO] [1793979019.152011809] [artery_ros2_bridge]: UDP RAW listener port 9303 → vehicle3
+[INFO] [1793979019.154650292] [artery_ros2_bridge]: Artery → ROS2 bridge démarré
+[INFO] [1793979019.159896752] [cpm_ros2_bridge]: Publisher RAW CPM: /simulator/vehicle1/cpm
+[INFO] [1793979019.161605216] [cpm_ros2_bridge]: Publisher RAW CPM: /simulator/vehicle2/cpm
+[INFO] [1793979019.163349010] [cpm_ros2_bridge]: Publisher RAW CPM: /simulator/vehicle3/cpm
+[INFO] [1793979019.166088378] [cpm_ros2_bridge]: UDP RAW CPM listener port 9601 -> vehicle1
+[INFO] [1793979019.168465605] [cpm_ros2_bridge]: UDP RAW CPM listener port 9602 -> vehicle2
+[INFO] [1793979019.171666154] [cpm_ros2_bridge]: CPM -> ROS2 bridge demarre
+[INFO] [1793979019.175355499] [cpm_ros2_bridge]: UDP RAW CPM listener port 9603 -> vehicle3
+/repo/cosimulation/sumo-integration/carla/Co-Simulation/Sumo/sumo_integration/sumo_simulation.py:299: FutureWarning: This search incorrectly ignores the root element, and will be fixed in a future version.  If you rely on the current behaviour, change it to './/net-file'
+  tag = tree.find('//net-file')
+WARNING: No InMemoryMap cache found. Setting up local map. This may take a while... 
+[FusionDetector] Sensors attachés sur vehicle.tesla.model3
+step 0 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.3)]
+[INFO] [1793979034.596598881] [artery_ros2_bridge]: Publisher CAM: /its/cam/v88
+[INFO] [1793979034.618217000] [artery_ros2_bridge]: Publisher CAM: /its/cam/v234
+[INFO] [1793979034.654046466] [artery_ros2_bridge]: Publisher CAM: /its/cam/v161
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 12.7)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.0)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 12.9)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.1)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 12.9)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.1)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 12.9)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.1)]
+step 10 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 12.9)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.1)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 12.9)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.1)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.0)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.2)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.0)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.2)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.1)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.3)]
+step 20 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.2)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.4)]
+[DET] 2 objets: [('Car', 1.0, 5.2), ('Car', 1.0, 13.3)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.5)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.4)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.6)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.5)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.7)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.6)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.8)]
+step 30 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.7)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.7)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.7)]
+[DET] 2 objets: [('Car', 1.0, 5.3), ('Car', 1.0, 13.7)]
+[DET] 2 objets: [('Car', 1.0, 5.4), ('Car', 1.0, 13.7)]
+[DET] 2 objets: [('Car', 1.0, 5.4), ('Car', 1.0, 13.7)]
+[DET] 2 objets: [('Car', 1.0, 5.4), ('Car', 1.0, 13.8)]
+[DET] 2 objets: [('Car', 1.0, 5.4), ('Car', 1.0, 13.8)]
+[DET] 2 objets: [('Car', 1.0, 5.5), ('Car', 1.0, 13.9)]
+[DET] 2 objets: [('Car', 1.0, 5.5), ('Car', 1.0, 13.9)]
+step 40 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 5.5), ('Car', 1.0, 13.9)]
+[DET] 2 objets: [('Car', 1.0, 5.5), ('Car', 1.0, 13.9)]
+[DET] 2 objets: [('Car', 1.0, 5.6), ('Car', 1.0, 13.9)]
+[DET] 2 objets: [('Car', 1.0, 5.6), ('Car', 1.0, 13.9)]
+[DET] 2 objets: [('Car', 1.0, 5.6), ('Car', 1.0, 14.0)]
+[DET] 2 objets: [('Car', 1.0, 5.7), ('Car', 1.0, 14.0)]
+[DET] 2 objets: [('Car', 1.0, 5.7), ('Car', 1.0, 14.0)]
+[DET] 2 objets: [('Car', 1.0, 5.7), ('Car', 1.0, 14.0)]
+[DET] 2 objets: [('Car', 1.0, 5.8), ('Car', 1.0, 14.1)]
+[DET] 2 objets: [('Car', 1.0, 5.8), ('Car', 1.0, 14.1)]
+step 50 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 5.8), ('Car', 1.0, 14.2)]
+[DET] 2 objets: [('Car', 1.0, 5.9), ('Car', 1.0, 14.2)]
+[DET] 2 objets: [('Car', 1.0, 5.9), ('Car', 1.0, 14.3)]
+[DET] 2 objets: [('Car', 1.0, 5.9), ('Car', 1.0, 14.3)]
+[DET] 2 objets: [('Car', 1.0, 6.0), ('Car', 1.0, 14.4)]
+[DET] 2 objets: [('Car', 1.0, 6.0), ('Car', 1.0, 14.4)]
+[DET] 2 objets: [('Car', 1.0, 6.0), ('Car', 1.0, 14.5)]
+[DET] 2 objets: [('Car', 1.0, 6.1), ('Car', 1.0, 14.5)]
+[DET] 2 objets: [('Car', 1.0, 6.1), ('Car', 1.0, 15.1)]
+[DET] 2 objets: [('Car', 1.0, 6.2), ('Car', 1.0, 15.1)]
+step 60 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 6.2), ('Car', 1.0, 15.5)]
+[DET] 2 objets: [('Car', 1.0, 6.3), ('Car', 1.0, 15.5)]
+[DET] 2 objets: [('Car', 1.0, 6.3), ('Car', 1.0, 15.6)]
+[DET] 2 objets: [('Car', 1.0, 6.4), ('Car', 1.0, 15.6)]
+[DET] 2 objets: [('Car', 1.0, 6.5), ('Car', 1.0, 15.7)]
+[DET] 2 objets: [('Car', 1.0, 6.5), ('Car', 1.0, 15.7)]
+[DET] 2 objets: [('Car', 1.0, 6.6), ('Car', 1.0, 16.0)]
+[DET] 2 objets: [('Car', 1.0, 6.6), ('Car', 1.0, 16.1)]
+[DET] 2 objets: [('Car', 1.0, 6.7), ('Car', 1.0, 16.2)]
+[DET] 2 objets: [('Car', 1.0, 6.7), ('Car', 1.0, 16.2)]
+step 70 vehicles 3
+[DET] 2 objets: [('Car', 1.0, 6.8), ('Car', 1.0, 16.2)]
+[DET] 2 objets: [('Car', 1.0, 6.8), ('Car', 1.0, 16.2)]
+[DET] 2 objets: [('Car', 1.0, 6.9), ('Car', 1.0, 16.2)]
+[DET] 2 objets: [('Car', 1.0, 6.9), ('Car', 1.0, 16.3)]
+{
+  "scenario": "explicit Gyrovia diagnostic derivative",
+  "rsu_count": 1,
+  "vehicles": 3,
+  "samples": 225,
+  "displacement_m": 4.718836627879975,
+  "max_sync_position_error_m": 1.9660499219753547e-06,
+  "max_speed_m_s": 3.999959666124778,
+  "fusion_objects": [
+    {
+      "x": 6.921409584122919,
+      "y": -0.01491713086718427,
+      "z": -1.668660223712437,
+      "vx": -0.6891701427259215,
+      "vy": -2.553388781336861,
+      "vz": -0.04043606635105319,
+      "distance": 6.9214256589218595,
+      "velocity": 2.644758921769961,
+      "class": "Car",
+      "class_id": 1,
+      "score": 1.0,
+      "track_id": 0,
+      "hits": 74,
+      "misses": 0,
+      "source_object_id": 14
+    },
+    {
+      "x": 15.961014987011596,
+      "y": 2.5756802922840523,
+      "z": -1.6704501665235307,
+      "vx": 0.5425505132021793,
+      "vy": -3.1629901494977544,
+      "vz": -0.070003521948638,
+      "distance": 16.16750223082308,
+      "velocity": 3.209184903553514,
+      "class": "Car",
+      "class_id": 1,
+      "score": 1.0,
+      "track_id": 1,
+      "hits": 52,
+      "misses": 0,
+      "source_object_id": 15
+    }
+  ],
+  "wall_seconds": 84.11499112199999,
+  "ros_topics": [
+    [
+      "/carla/hero/perceived_objects",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/its/cam/v161",
+      [
+        "etsi_its_cam_msgs/msg/CAM"
+      ]
+    ],
+    [
+      "/its/cam/v234",
+      [
+        "etsi_its_cam_msgs/msg/CAM"
+      ]
+    ],
+    [
+      "/its/cam/v88",
+      [
+        "etsi_its_cam_msgs/msg/CAM"
+      ]
+    ],
+    [
+      "/parameter_events",
+      [
+        "rcl_interfaces/msg/ParameterEvent"
+      ]
+    ],
+    [
+      "/rosout",
+      [
+        "rcl_interfaces/msg/Log"
+      ]
+    ],
+    [
+      "/simulator/vehicle1/cam",
+      [
+        "std_msgs/msg/ByteMultiArray"
+      ]
+    ],
+    [
+      "/simulator/vehicle1/cpm",
+      [
+        "std_msgs/msg/ByteMultiArray"
+      ]
+    ],
+    [
+      "/simulator/vehicle2/cam",
+      [
+        "std_msgs/msg/ByteMultiArray"
+      ]
+    ],
+    [
+      "/simulator/vehicle2/cpm",
+      [
+        "std_msgs/msg/ByteMultiArray"
+      ]
+    ],
+    [
+      "/simulator/vehicle3/cam",
+      [
+        "std_msgs/msg/ByteMultiArray"
+      ]
+    ],
+    [
+      "/simulator/vehicle3/cpm",
+      [
+        "std_msgs/msg/ByteMultiArray"
+      ]
+    ],
+    [
+      "/vehicle_1/camera/image_raw",
+      [
+        "sensor_msgs/msg/Image"
+      ]
+    ],
+    [
+      "/vehicle_1/gnss/fix",
+      [
+        "sensor_msgs/msg/NavSatFix"
+      ]
+    ],
+    [
+      "/vehicle_1/imu/data",
+      [
+        "sensor_msgs/msg/Imu"
+      ]
+    ],
+    [
+      "/vehicle_1/lidar/points",
+      [
+        "sensor_msgs/msg/PointCloud2"
+      ]
+    ],
+    [
+      "/vehicle_1/odometry",
+      [
+        "nav_msgs/msg/Odometry"
+      ]
+    ],
+    [
+      "/vehicle_1/vehicle_status",
+      [
+        "geometry_msgs/msg/TwistStamped"
+      ]
+    ],
+    [
+      "/vehicle_1/vehicle_transform",
+      [
+        "geometry_msgs/msg/TransformStamped"
+      ]
+    ]
+  ],
+  "ros_nodes": [
+    "artery_ros2_bridge",
+    "cpm_ros2_bridge",
+    "exfmd_recorder",
+    "vehicle_agent_1"
+  ],
+  "topic_counts": {
+    "/vehicle_1/vehicle_status": {
+      "count": 285,
+      "first": 3905.38802213,
+      "last": 3983.49107456
+    },
+    "/vehicle_1/lidar/points": {
+      "count": 74,
+      "first": 3905.402186702,
+      "last": 3976.702612149,
+      "last_bytes": 5264
+    },
+    "/simulator/vehicle1/cam": {
+      "count": 39,
+      "first": 3905.439469416,
+      "last": 3981.937046257
+    },
+    "/vehicle_1/gnss/fix": {
+      "count": 74,
+      "first": 3905.44137076,
+      "last": 3977.538045359
+    },
+    "/vehicle_1/imu/data": {
+      "count": 74,
+      "first": 3905.443923451,
+      "last": 3977.541901315
+    },
+    "/carla/hero/perceived_objects": {
+      "count": 73,
+      "first": 3905.45277356,
+      "last": 3976.706525478
+    },
+    "/vehicle_1/camera/image_raw": {
+      "count": 74,
+      "first": 3907.250624374,
+      "last": 3978.428450177,
+      "last_bytes": 691200
+    },
+    "/simulator/vehicle2/cam": {
+      "count": 38,
+      "first": 3907.294082075,
+      "last": 3981.864213853
+    },
+    "/simulator/vehicle2/cpm": {
+      "count": 38,
+      "first": 3907.30419625,
+      "last": 3981.877289078
+    },
+    "/simulator/vehicle3/cam": {
+      "count": 38,
+      "first": 3907.361180912,
+      "last": 3981.934105163
+    },
+    "/its/cam/v88": {
+      "count": 37,
+      "first": 3910.196024525,
+      "last": 3981.871598612
+    },
+    "/its/cam/v234": {
+      "count": 37,
+      "first": 3910.219183088,
+      "last": 3981.906189244
+    },
+    "/its/cam/v161": {
+      "count": 37,
+      "first": 3910.252913106,
+      "last": 3981.94032574
+    }
+  }
+}

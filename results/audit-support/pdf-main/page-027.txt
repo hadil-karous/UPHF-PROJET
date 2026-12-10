@@ -1,0 +1,32 @@
+Chapter 2. F ondemen ts théoriques
+Figure 2.3: Structure hiérarc hique de la PDU d'un message CPM (d'après
+ETSI TS 103 324 V2.1.1).
+La gure 2.3 s'organise sur trois niv eaux. Le premier sépare l'en-tête de la c harge
+utile, celle-ci se divisan t en managementContainer et cpmContainers . Le second fait
+apparaître le WrappedCpmContainer , structure générique d'où parten t cinq èc hes v ers
+les cinq t yp es de con teneurs. Le troisième ne concerne que les trois con teneurs de droite,
+qui se prolongen t v ers des élémen ts rép étables.
+Les con teneurs d'origine décriv en t un état unique, celui de l'émetteur, quand les
+con teneurs de p erception p euv en t en con tenir des dizaines. Un CPM n'a donc pas de
+taille xe : il grossit a v ec ce que la station p erçoit.
+T rois règles encadren t l'encapsulation. Le blo c cpmContainers accepte en tre 1 et
+8 con teneurs en v elopp és. Chaque t yp e ne p eut apparaître qu'une fois. Et un seul
+con teneur d'origine est autorisé, soit OriginatingVehicleContainer si l'émetteur roule,
+soit OriginatingRSUContainer s'il s'agit d'une station xe.
+Chaque con teneur remplit une fonction distincte :
+ managementContainer : paramètres de gestion de la station émettrice et cadrage
+spatio-temp orel du message. Obligatoire.
+ OriginatingVehicleContainer ou OriginatingRSUContainer : état dynamique
+de l'émetteur, selon qu'il est mobile ou xe.
+ SensorInformationContainer : caractéristiques des capteurs em barqués, jusqu'à
+128 descriptions.
+ PerceptionRegionContainer : zones eectiv emen t bala y ées par la station, 255
+régions au maxim um. Ce con teneur est plus utile qu'il n'y paraît : sans lui, un
+récepteur ne p eut pas distinguer un ob jet que l'émetteur n'a pas vu d'un ob jet qu'il
+a c hoisi de taire.
+ PerceivedObjectContainer : le c÷ur du message, jusqu'à 255 ob jets détectés.
+Chacun est décrit par un iden tian t, sa cinématique 3D relativ e, ses dimensions,
+une qualité de détection et une classication assortie d'un niv eau de conance.
+Cette structure décrit le message une fois constitué. Sa fabrication suit une c haîne de
+traitemen t distincte, de l'acquisition des données capteurs jusqu'à la sérialisation.
+19

@@ -1,0 +1,6 @@
+Conclusion
+ExFMD-CP est le premier framework open source qui
+permet de tester la perception collective V2X en reliant
+simulation haute fidélité et véhicule réel équipé, dans le
+respect strict des standards ETSI
+33

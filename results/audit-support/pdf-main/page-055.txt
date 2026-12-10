@@ -1,0 +1,14 @@
+Chapter 4. V alidation exp érimen tale et résultats
+Les données de tra jectoire collectées sur la piste Gyro via a v ec le DS7 couvren t 376 secondes
+de conduite réelle à 200 Hz. La gure 4.10 mon tre le tracé GPS reconstruit depuis les 13
+c hiers .trj . La tra jectoire suit dèlemen t le tracé de la piste, conrman t la qualité du
+géoréférencemen t et la cohérence en tre le rep ère GPS du capteur SBG et le rep ère de la
+carte CARLA.
+Figure 4.11: Ghost T esla dans CARLA suiv an t la tra jectoire réelle du DS7.
+La gure 4.11 mon tre le ghost T esla se déplaçan t dans la scène CARLA en suiv an t les
+CAM émis par le DS7 ph ysique. À c haque message reçu sur le topic R OS 2 /its/cam_-
+received , le cam_bridge extrait la p osition GPS et le cap, les con v ertit dans le rep ère
+CARLA et rep ositionne le v éhicule fan tôme via set_transform . Le ghost T esla est ainsi
+visible p our les capteurs des autres en tités sim ulées, qui p euv en t l'inclure dans leurs
+messages CPM.
+47

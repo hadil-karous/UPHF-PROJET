@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "errors": [],
+  "captured_cpm": 38,
+  "emission_traces": 38,
+  "matched_payloads": 38,
+  "compared_object_rows": 76,
+  "unique_emitted_frames": 37,
+  "ros_perception_frames": 73,
+  "joined_frames": 73,
+  "fusion_frames": 74,
+  "registered_frames": 75,
+  "track_source_actor_ids": {
+    "0": [
+      14
+    ],
+    "1": [
+      15
+    ]
+  },
+  "predicted_track_states": 22,
+  "max_position_quantization_error_m": 0.004938410497719148,
+  "max_velocity_quantization_error_m_s": 0.004944037767839415,
+  "max_frame_join_error_s": 0.0,
+  "measurement_age_ms": [
+    110,
+    210
+  ],
+  "max_enu_recomputation_error_m": 7.181490957464121e-10,
+  "max_enu_velocity_recomputation_error_m_s": 7.181490957464121e-10,
+  "example": {
+    "capture_index": 1,
+    "jsonl_line": 28,
+    "frame_id": 1155,
+    "track_id": 0,
+    "station_id": 88,
+    "payload_sha256": "4961c45db96f152cdce3c7cdf0364f409f6e9437db9d9a3090cb9a20618297d2",
+    "measurement_sumo_s": 0.2,
+    "measurement_carla_s": 482.67483171446656,
+    "emission_sumo_s": 0.310276337038,
+    "reference_tai_ms": 448538400310,
+    "measurement_delta_ms": -110,
+    "source_x_m": -0.9316457426304922,
+    "decoded_x_m": -0.93,
+    "source_y_m": -2.596366303982844,
+    "decoded_y_m": -2.6,
+    "source_z_m": 0.9491630784062216,
+    "decoded_z_m": 0.95,
+    "source_vx_m_s": -0.3220197709589664,
+    "decoded_vx_m_s": -0.32,
+    "source_vy_m_s": 0.07304932380351525,
+    "decoded_vy_m_s": 0.07
+  },
+  "execution": {
+    "ros_exit_code": 0,
+    "artery_exit_code": 0,
+    "core": "/repo/results/phase1/a1-e2e-20261106-161848/build/libartery_core.so",
+    "f2md_loaded": false,
+    "nominal_steps": 75,
+    "nominal_sumo_time_s": 3.75
+  }
+}

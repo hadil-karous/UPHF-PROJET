@@ -1,0 +1,35 @@
+Con ten ts
+T able des gures iii
+Liste des T ableaux iv
+Liste des Abréviations v
+In tro duction générale 1
+1 Con texte et Dénition du Pro jet 2
+1.1 Présen tation de l'organisme d'accueil . . . . . . . . . . . . . . . . . . . . . 2
+1.1.1 L'Univ ersité P olytec hnique Hauts-de-F rance (UPHF) . . . . . . . . 2
+1.1.2 L'Institut d'Électronique, de Micro électronique et de Nanotec hnologie
+(IEMN) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.1.3 Le group e COMNUM . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.2 Con texte tec hnique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+1.2.1 Comm unications v éhiculaires V2X . . . . . . . . . . . . . . . . . . . 4
+1.2.2 Messages co op ératifs normalisés par l'ETSI . . . . . . . . . . . . . . 5
+1.2.3 V ulnérabilité des réseaux V2X et b esoin de sim ulation . . . . . . . . 6
+1.3 État de l'art : framew orks de sim ulation p our les STI . . . . . . . . . . . . 7
+1.3.1 F ramew orks couplan t mobilité et comm unication . . . . . . . . . . . 7
+1.3.2 F ramew orks in tégran t la p erception 3D . . . . . . . . . . . . . . . . 8
+1.3.3 P ositionnemen t du pro jet . . . . . . . . . . . . . . . . . . . . . . . 9
+1.4 Problématique et ob jectifs . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1.4.1 Problématique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1.4.2 Ob jectif général . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.4.3 Ob jectifs sp éciques . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.5 Outils et en vironnemen ts utilisés . . . . . . . . . . . . . . . . . . . . . . . . 12
+1.6 En vironnemen t matériel . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+1.6.1 Serv eur de calcul  syfra-lab . . . . . . . . . . . . . . . . . . . . . 13
+1.6.2 Infrastructure réelle  piste UPHF Gyro via et v éhicule Origin DS7 13
+1.7 Syn thèse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+2 F ondemen ts théoriques 15
+2.1 Arc hitecture de référence ETSI ITS et services de messagerie . . . . . . . . 15
+2.1.1 P érimètre normatif et gestion des v ersions . . . . . . . . . . . . . . 15
+2.1.2 Organisation en couc hes . . . . . . . . . . . . . . . . . . . . . . . . 17
+2.1.3 Messages d'a v ertissemen t co op ératif (CAM) . . . . . . . . . . . . . 17
+2.1.4 Service de p erception collectiv e et messages CPM . . . . . . . . . . 18
+ii

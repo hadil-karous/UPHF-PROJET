@@ -4,7 +4,7 @@ import json
 import sys
 from pathlib import Path
 
-from .importers import import_run
+from .importers import finalize_run, import_run
 from .pipeline import build, split_runs
 from .quality import validate
 from .storage import Recorder, read_json, write_json
@@ -23,6 +23,9 @@ def main(argv=None):
     importer.add_argument("--run-id", required=True)
     importer.add_argument("--observer-id", default="/carla/hero")
     importer.add_argument("--metadata", help="Explicit recorded metadata JSON")
+    finalizer = commands.add_parser("finalize-run", help="Attach finalized simulator files to a closed live run")
+    finalizer.add_argument("--source", required=True)
+    finalizer.add_argument("--run-id", required=True)
     commands.add_parser("build", help="Generate tabular and graph views from preserved raw")
     commands.add_parser("validate", help="Recheck all on-disk data and checksums")
     commands.add_parser("visualize", help="Write a standalone offline HTML explorer")
@@ -43,6 +46,8 @@ def main(argv=None):
     if args.command == "import-run":
         print(json.dumps(import_run(args.source, root, args.run_id, args.observer_id,
                                     read_json(args.metadata) if args.metadata else None), indent=2))
+    elif args.command == "finalize-run":
+        print(json.dumps(finalize_run(args.source, root, args.run_id), indent=2))
     elif args.command == "pilot":
         source = REPO / "results" / "integrated" / "demo-003"
         for run_id in ("integrated-demo-003", "native-f2md-probe"):

@@ -1,0 +1,12 @@
+{
+  "offline_only": true,
+  "map_source": "/repo/map-uphf/uphf_piste_aligned.xodr",
+  "map_sha256": "7ed794d644bb71f2a2a28d1e5d2810e9cfaefc3e486a72b4743f857f8a7f8411",
+  "samples_checked": 370,
+  "max_errors": {
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "altitude": 0.0
+  },
+  "matches_archived_projection": true
+}

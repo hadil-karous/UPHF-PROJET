@@ -1,0 +1,55 @@
+{
+  "converted": true,
+  "decoded": true,
+  "legacy_delta_ms": 55038,
+  "legacy_roundtrip": true,
+  "legacy_valid": true,
+  "notes": [
+    {
+      "field": "referenceTime",
+      "reason": "full milliseconds kept in sidecar; legacy field is modulo 65536"
+    },
+    {
+      "field": "stationType",
+      "reason": "R2 originating vehicle kind does not identify a vehicle subclass; unknown"
+    },
+    {
+      "field": "coverage",
+      "reason": "no trustworthy historical sensor FoV conversion; distance check not evaluable"
+    }
+  ],
+  "objects": [
+    {
+      "acceleration_present": false,
+      "classification_present": true,
+      "id": 0,
+      "length_present": false,
+      "measurement_delta_ms": -110,
+      "measurement_time_ms": 448538400400,
+      "velocity_available": true,
+      "vx_cm_s": -50,
+      "vy_cm_s": -1,
+      "width_present": false,
+      "x_cm": -98,
+      "y_cm": -257,
+      "z_cm": 95
+    },
+    {
+      "acceleration_present": false,
+      "classification_present": true,
+      "id": 1,
+      "length_present": false,
+      "measurement_delta_ms": -110,
+      "measurement_time_ms": 448538400400,
+      "velocity_available": true,
+      "vx_cm_s": -86,
+      "vy_cm_s": -27,
+      "width_present": false,
+      "x_cm": -346,
+      "y_cm": -1007,
+      "z_cm": 106
+    }
+  ],
+  "reference_time_ms": 448538400510,
+  "station_id": 88
+}

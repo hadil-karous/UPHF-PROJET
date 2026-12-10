@@ -1,0 +1,39 @@
+Chapter 4. V alidation exp érimen tale et résultats
+système em barqué réel, mais sa qualité dép end des données d'en traînemen t, des mo dèles
+utilisés et de l'écart en tre les données syn thétiques et les données réelles.
+T able 4.4: Comparaison des deux mo des de p erception d'ExFMD-CP .
+Critère Mo de séman tique Mo de données brutes
+En trées LiD AR séman tique
+et caméra séman tique
+CARLALiD AR brut et caméra
+R GB
+Source des ob jets Métadonnées
+séman tiques du
+sim ulateurP oin tPillars et détecteur
+d'images
+Niv eau de
+conanceFixé à 1,0 ; non
+probabilistePro duit par les mo dèles de
+détection
+Erreurs de
+p erceptionAbsen tes ou in tro duites
+de manière con trôléeNon-détections, faux
+p ositifs et erreurs de
+classication p ossibles
+Utilisation
+principaleV alidation con trôlée
+des CPM et de la
+comm unication V2XÉtude de l'impact des
+incertitudes de p erception
+4.6 Év aluation de la détection d'attaques
+4.6.1 Proto cole des scénarios A ddOb j et DropOb j
+Les attaques son t injectées dans la liste des ob jets p erçus a v an t l'enco dage du CPM, de
+manière à mo dier le con ten u séman tique du message tout en conserv an t une structure
+ASN.1 v alide. Le scénario A ddOb j consiste à a jouter un ou plusieurs ob jets inexistan ts
+dans le PerceivedObjectContainer . Le scénario DropOb j consiste à supprimer un ob jet
+eectiv emen t présen t dans la liste des ob jets p erçus.
+P our c haque scénario, une phase sans attaque est exécutée an d'établir le comp ortemen t
+nominal du détecteur. Une phase d'attaque est ensuite appliquée a v ec les mêmes conditions
+de mobilité et de p erception. Les alertes pro duites par F2MD son t enregistrées et comparées
+à la v érité terrain du scénario.
+55

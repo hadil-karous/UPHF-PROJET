@@ -1,0 +1,26 @@
+Chapter 3
+Conception et implémen tation du framew ork
+ExFMD-CP
+Ce c hapitre présen te la conception et la mise en ÷uvre du framew ork ExFMD-CP . L'ob jectif
+est de construire un en vironnemen t de co-sim ulation cohéren t asso cian t mobilité routière,
+scène 3D, p erception virtuelle, comm unications V2X et in terfaçage a v ec une station ITS-
+G5 ph ysique.
+La conception du framew ork rép ond aux con train tes iden tiées au c hapitre précéden t
+: cohérence géométrique en tre CARLA, SUMO et Artery , sync hronisation temp orelle
+des sim ulateurs, in tégration d'ob jets issus de la p erception dans les messages CPM et
+compatibilité a v ec le mo dule de détection F2MD. Le c hapitre décrit égalemen t l'in tégration
+de la piste UPHF Gyro via et du v éhicule Origin DS7 dans la b oucle exp érimen tale.
+3.1 Arc hitecture générale et in teractions
+Cette section présen te l'organisation du framew ork ExFMD-CP à deux niv eaux de gran ularité
+: une vue d'ensem ble qui situe les grands comp osan ts et leurs in teractions, puis des
+diagrammes de séquence qui détaillen t les ux de données p our c haque scénario d'utilisation.
+3.1.1 V ue d'ensem ble
+ExFMD-CP est un en vironnemen t de co-sim ulation destiné à l'étude des systèmes de
+transp ort in telligen ts co op ératifs. Il asso cie quatre couc hes logicielles hétérogènes et
+une infrastructure exp érimen tale réelle an de repro duire des scénarios de mobilité, de
+comm unication V2X et de p erception collectiv e dans un en vironnemen t con trôlé. La
+gure 3.1 présen te l'organisation générale du framew ork.
+Figure 3.1: Arc hitecture globale du framew ork ExFMD-CP .
+La couc he sim ulation regroup e CARLA 0.9.16, qui fournit la scène 3D, les v éhicules et
+les capteurs virtuels sur la piste Gyro via, ainsi que SUMO, qui fournit la mobilité utilisée
+20

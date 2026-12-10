@@ -1,0 +1,10 @@
+{
+  "scripts/run_integrated_demo.py": "859b304a1c06cf6e3099d6d20a3595f30ee955db0cee190d00a8a1cb38be8545",
+  "scripts/run_artery_diagnostic.py": "c13d1a0e3113cac56eccdb690844f98e7e0f835767d203e6f055a7b1a1775399",
+  "cosimulation/carla_multi_agent/fusion_detector.py": "6d48fc0e0e375ca6add42c081c6e452c745ab2dcb145088cbabb3cafa253004e",
+  "cosimulation/carla_multi_agent/vehicle_agent.py": "f9b02b87bba9c1b45b40edcdaa0246dd33281040f1a20ce542fce056caeb8f60",
+  "cosimulation/carla_multi_agent/perception_contract.py": "2a8122dd19f353e361418255c50bbcd44049062444db62b51433c0a6f562202a",
+  "artery-services/CarlaPerceptionService.cc": "807ce68aaae4afd0ad6260d429b8bb039d3a5ccabb108de96e52648a3a13c01e",
+  "artery-services/CarlaPerceptionService.h": "ac23fb461e034e972da32d5bfc3efc19279f1f701913404fa38573b18c6464f9",
+  "artery-services/cpm/PerceptionCpm.h": "e78ffa4cb3abbade0e1711a8cfb2d1f5fd999db9dda568e0f55e7ca83c253b32"
+}

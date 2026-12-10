@@ -1,0 +1,353 @@
+{
+  "run": "results\\phase1\\a1-e2e-20261106-161848\\attempt-02",
+  "frames": 74,
+  "tracked_states": 148,
+  "raw_centroids": 126,
+  "pose_rows": 225,
+  "track_to_carla_explicit": {
+    "0": 14,
+    "1": 15
+  },
+  "carla_to_sumo_explicit_archived": false,
+  "carla_to_sumo_geometric_inference": {
+    "14": "hero1",
+    "15": "hero2"
+  },
+  "ply_header": [
+    "ply",
+    "format ascii 1.0",
+    "element vertex 173",
+    "property float32 x",
+    "property float32 y",
+    "property float32 z",
+    "property float32 I"
+  ],
+  "ply_scope": "first saved frame of a separate ordinary ray_cast LiDAR, no saved frame/actor index; not semantic per-frame input",
+  "carla_object_boxes_or_dimensions_archived": false,
+  "sumo_vtype_configured_length_m": 4.5,
+  "ros_cloud_data_logged": false,
+  "ros_cloud_note": "Recorder returns after counting PointCloud2 bytes; no cloud payload in JSONL",
+  "available_pointcloud_files": [
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-01\\lidar.ply",
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\lidar.ply",
+    "results\\integrated\\demo-002\\lidar.ply",
+    "results\\integrated\\demo-003\\lidar.ply",
+    "results\\integrated\\run-20261104-193341\\lidar.ply",
+    "results\\integrated\\run-20261105-151425\\lidar.ply"
+  ],
+  "data_files": {
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1153.json": {
+      "bytes": 2627,
+      "sha256": "40b9b3f751dd519e9698d8345a34bab35b9be5a126ee39cf93251f2b7e96d80f"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1154.json": {
+      "bytes": 2819,
+      "sha256": "7fbc0fb8a1b53891390bbdcbd7f7a65e21490b161adf51a7028fb32037131b0e"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1155.json": {
+      "bytes": 2811,
+      "sha256": "6e1a62db69df13c9a72a5b6d1974f22849f10171609ef40090478028af8222a2"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1156.json": {
+      "bytes": 2819,
+      "sha256": "139a954360034fdf198ddaf9fc9b2a89e17716bc3e2b155ffed0be36eb668b2e"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1157.json": {
+      "bytes": 2814,
+      "sha256": "5b1c2c8bcfe1a2c87e678087fd113092af882fe0ada9cc707288994677ccf9f0"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1158.json": {
+      "bytes": 2822,
+      "sha256": "11bcf72448fd31e1e96b00e276a9c4289d636bf12075ab78e2b8dba2b3644dc1"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1159.json": {
+      "bytes": 2817,
+      "sha256": "d52ddafa77c34aaed93a2a51c3ccf4815677091aa2105d3da2c94619ec036a8a"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1160.json": {
+      "bytes": 2831,
+      "sha256": "187873fd71072fc99978639a8e93dda69cbd6ab17cda4c3c56c076e1f720e302"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1161.json": {
+      "bytes": 2815,
+      "sha256": "e43b20fa1b0d39beeb8b71d19da02301a1a8824dfd71398d33cc5b6ee18b5978"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1162.json": {
+      "bytes": 2837,
+      "sha256": "364125bcb72c82af19dd57213b99063a66afff1832857b9448e4e8f845f3d384"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1163.json": {
+      "bytes": 2820,
+      "sha256": "07f0f2cf6cb25a98c4d2cda050f9cb97da404d1998b762ddda32adfb609ebca3"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1164.json": {
+      "bytes": 2828,
+      "sha256": "6e7d60b90c0b2d1e2c652f729b33f03f5c4740f11a646fc7cbfc5cc55f12317c"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1165.json": {
+      "bytes": 2826,
+      "sha256": "ccb08024a8a1f1817944828ec588dbb29d55c4abc4d727832181938012b00aab"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1166.json": {
+      "bytes": 2824,
+      "sha256": "ca1874f42284799d255ccf8d62087e00120d3cee383f252b39de576eadef5266"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1167.json": {
+      "bytes": 2816,
+      "sha256": "b86387dd9f6b5653eccec3315c6edb7d11bad34efee908acb231effd56e17bf8"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1168.json": {
+      "bytes": 2825,
+      "sha256": "15aeab8dcc452b6c8672c8f72d7e87d2f98a411cb1e26c5d1a16086e39052f02"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1169.json": {
+      "bytes": 2814,
+      "sha256": "d2d4310d37598a61248ccbdfafa7ea9e212a66028373cbf9d489bb6c634e4a62"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1170.json": {
+      "bytes": 2823,
+      "sha256": "d2a32e77543268900f10122eff1557ae2368b1245b015747d9e1d69b189bd2dc"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1171.json": {
+      "bytes": 2826,
+      "sha256": "ea79399f6d9bcf348df6181808599f7bd3572e81046da11d94aa04f413bb5a49"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1172.json": {
+      "bytes": 2827,
+      "sha256": "96f225c2e0488ab575dc4fb7b894481e001a57b6feb4f7e9a9b09fb70d5fae7d"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1173.json": {
+      "bytes": 2815,
+      "sha256": "ad695c92ac1be419f651be7bb23c81b09ed34d3e94b16665bb031e8009594a19"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1174.json": {
+      "bytes": 2822,
+      "sha256": "bb4ecd52a77a0cc84c49848f88fcfc02beb9c79f40d46e84534e630707f0de3e"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1175.json": {
+      "bytes": 2823,
+      "sha256": "f063160c946af879c61a82b6920fe868ee478504499bd6a8df3d118133551c0b"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1176.json": {
+      "bytes": 2826,
+      "sha256": "2652d082c4965cc2d3ccc8228b1f19df64ed29e61293c90a06591cb33e34e20e"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1177.json": {
+      "bytes": 2819,
+      "sha256": "7485dd8b6284f6f1e3c89f53dcbfc6dd6e49719ef3bc26b17f1be05d13a7820a"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1178.json": {
+      "bytes": 2819,
+      "sha256": "70862b42b1e3fec5b9f3540a8cc6924dbf91184d579c91403d0f70334981fe80"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1179.json": {
+      "bytes": 2822,
+      "sha256": "7b8e2d8929a46b2101ca39e83484a9fa2fb6ffac803a1a506192a53a6dcfde80"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1180.json": {
+      "bytes": 2811,
+      "sha256": "1561c07bec53e8909aa5c23eea53d039b80333489458360c426ba6a10a19da68"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1181.json": {
+      "bytes": 2816,
+      "sha256": "6610b272782bb817fb0293273f188f5f9c4e1423676219e2256c003f77611af0"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1182.json": {
+      "bytes": 2818,
+      "sha256": "fdaf7a7689db3ec8f114a388bd020c5f05ac2182354bdfdfd2e82d41c6467d45"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1183.json": {
+      "bytes": 2648,
+      "sha256": "5ed1f628bdfc499c7f844d5653b46651c8907043f00eaaafe23a096ee9ccda88"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1184.json": {
+      "bytes": 2819,
+      "sha256": "bbefae2730f0668f9928297de10666c433da95847a626ab9cb0dcd8bd8b60ee5"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1185.json": {
+      "bytes": 2642,
+      "sha256": "cfbe06aed726a7fe7703c64a7219262adaf5e3136b8e4c5ddfa4aad5bed1109f"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1186.json": {
+      "bytes": 2815,
+      "sha256": "252010444d8658f42a15a334f35595c8f4c73f55772c4e738ef4d5d211398160"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1187.json": {
+      "bytes": 2648,
+      "sha256": "ee1dd6ac33e2a4517591ea8c18de4532799d64abf85ded34b2c14b13c121cf98"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1188.json": {
+      "bytes": 2819,
+      "sha256": "a7c5c66452ab99e0baf1061b58429a7e552a681732fbb4d0fcc9ec7dd0ef14f4"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1189.json": {
+      "bytes": 2648,
+      "sha256": "d704b53a1a66204ebc9d793eea343719bf33ff5d41f106bfc7877fc08c4ea91e"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1190.json": {
+      "bytes": 2819,
+      "sha256": "13464513288431d70e57de03a73d1759e942174af5ac23b97c4105142de2a884"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1191.json": {
+      "bytes": 2648,
+      "sha256": "6db0d3b9a50e7770e465f110b106cf983699b5c7affa1e553740954501aa2382"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1192.json": {
+      "bytes": 2812,
+      "sha256": "0f1095e5c311d3215e8943f98035eb2cd124eb0a8fb9bbe3e13bc2c1dc7cb430"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1193.json": {
+      "bytes": 2649,
+      "sha256": "42bc0ef2befaafee7bb67dd954d02a0e1fd1244b5ae6ad64c7bcbf3ef9caa4cf"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1194.json": {
+      "bytes": 2815,
+      "sha256": "2cfb46f44bc3b5280716debbf4adcee269097834722d5022efb27084f9138fc3"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1195.json": {
+      "bytes": 2645,
+      "sha256": "cbe13fcf54f80dc578f02641d35c96e6c1e31653a808b4545f20da98bbfa0685"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1196.json": {
+      "bytes": 2817,
+      "sha256": "0c54afe5293ee68ca18c3265c48fa3786e97664b4d27420a2e924944d58eaf46"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1197.json": {
+      "bytes": 2641,
+      "sha256": "5aadd43eaa607ab059a0fee8276a77c9e9d6148891b1414a8c210e6daa649dc5"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1198.json": {
+      "bytes": 2811,
+      "sha256": "bd5d0291da85858287bfd7329b67792a5e825826e9c1fc49758732165bbc9420"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1199.json": {
+      "bytes": 2652,
+      "sha256": "a1d3c4ea80e61eed9e4120c26b657db662ab864711f0aa51a328f567d6df38ab"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1200.json": {
+      "bytes": 2809,
+      "sha256": "82f14cdace73d0b53f0b03c74f56d48a7cbd0f95bc7d833537568b8e5648bbe7"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1201.json": {
+      "bytes": 2648,
+      "sha256": "984eca7ff2ecddb38a67d5898ec0b3d6c558456eec6831de9b81d7a26bca1147"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1202.json": {
+      "bytes": 2810,
+      "sha256": "666cb9e42bb9847e95b73eae648c2d6b1ff5b73ff29ce8a26dce321861e3259b"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1203.json": {
+      "bytes": 2650,
+      "sha256": "182f9fe1489850c31c01c69fe59983152391f4083fa43fab1a4a560dc68f490b"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1204.json": {
+      "bytes": 2820,
+      "sha256": "e0127101720a68b686f57daa98f4eca075c35a097194b51c01bd2eb883bc3997"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1205.json": {
+      "bytes": 2646,
+      "sha256": "84ec2c813019b116cad7dfd8b922136eaa9274f86027eacb74a239d3d288354a"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1206.json": {
+      "bytes": 2817,
+      "sha256": "93f75f647caefd629e5eff7b99432394d121f5593fec8fd1b3b16487e0cf3b48"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1207.json": {
+      "bytes": 2641,
+      "sha256": "fbe7efc7076e93258f5e14344500c7361d99b11ba8fab0a7f44bcfccc2baaab8"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1208.json": {
+      "bytes": 2812,
+      "sha256": "ec5f21f255ead3c6099d23787a66285d4181b568214006c99cdd6183162ba7e3"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1209.json": {
+      "bytes": 2639,
+      "sha256": "6a74c40beb57c81ad294489a6ae16d2c6f808edaba197559f9f08eb2f97669b7"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1210.json": {
+      "bytes": 2819,
+      "sha256": "a30a639484f6e4ef9b92b5e9cfdb6425cd752bda0c66a4bc0c87435c01843c90"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1211.json": {
+      "bytes": 2647,
+      "sha256": "95614f0f7100a165a4e7a2f03f4fbf19a66762abf1e37e048613668773d069b2"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1212.json": {
+      "bytes": 2812,
+      "sha256": "707c47aa3b03599102e1c38b2b297b7f778251d3a7d824b2b877fc4c98008eb5"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1213.json": {
+      "bytes": 2638,
+      "sha256": "de7a445aca6102fdac1e45646907b712491df897b12decbecd9294270fb2e3f9"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1214.json": {
+      "bytes": 2808,
+      "sha256": "f03cccbd5261c34e997b6fb811515f0fd899758680a261c310915a46b278787e"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1215.json": {
+      "bytes": 2638,
+      "sha256": "16d34a74684f1033b706163bd2737e5daeae22c9feb0678e7d667573041e2429"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1216.json": {
+      "bytes": 2811,
+      "sha256": "46a96caba9e3fd8d9821b8cf703b6e81144fe67928e0c6ea0b66c3f77889fc75"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1217.json": {
+      "bytes": 2633,
+      "sha256": "0fc05481ebe85f3c67f8dc9831a404f6f390d185bcb4211c2dee4d71a36cb0b3"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1218.json": {
+      "bytes": 2804,
+      "sha256": "67527b14165f00d8a8be576c1bf77a1c2161bcd670f2d3f58f39e526d8606588"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1219.json": {
+      "bytes": 2634,
+      "sha256": "79d80c7e6f40df1f58464cfd8e85972b2074806eb3e56c7e530216489374e241"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1220.json": {
+      "bytes": 2802,
+      "sha256": "1fc903c81278b5cd8ab61ce954f1687512cd94259689fec22c07a6c7c46500f4"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1221.json": {
+      "bytes": 2638,
+      "sha256": "f5d2b2bf5e13a799b554d466075be95fb6f2f937444e09108e83d632fdd27454"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1222.json": {
+      "bytes": 2807,
+      "sha256": "17cf61535c88e7cc91c78bcd651531dd3d399624b9af5185ca49465a34096145"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1223.json": {
+      "bytes": 2634,
+      "sha256": "978094ae5e37481b02a7f5e158e5417f699f74c1b41fd11309b39b7538c61d98"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1224.json": {
+      "bytes": 2808,
+      "sha256": "07b510c44a46b109a0434b5c14d9743fbecececd520a6968082c892f5b1bff10"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1225.json": {
+      "bytes": 2634,
+      "sha256": "c427e4121c3dff6f582efbc8a2e5c767efd72cabf7d677c8d8c4c59219499cde"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\fusion\\frame-1226.json": {
+      "bytes": 2807,
+      "sha256": "0c1eb7a7492657cfc9bd44f292c5707c8fd7843b18eac2ab9a9d741af3829d19"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\positions.csv": {
+      "bytes": 20332,
+      "sha256": "fdf5996846e8c0f6c83ee8c47ac18f35dfd86d8125af5dd918a861fd5925fe7e"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\frame-times.jsonl": {
+      "bytes": 5615,
+      "sha256": "7638717ec7d5721c0574efe936467ef19a8b0fbbd583309373a1d17422a03145"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\lidar.ply": {
+      "bytes": 5405,
+      "sha256": "085ac53832feb48ac7e28608d70807678684c241eb812586113a1c7ceb93b3be"
+    },
+    "results\\phase1\\a1-e2e-20261106-161848\\attempt-02\\hero.rou.xml": {
+      "bytes": 570,
+      "sha256": "ed47bf309d28dbdf2a51c702fc1499b12f1ca57116c6797ed4ed441667b33eb9"
+    }
+  },
+  "packet_binary_not_lidar": "results/phase1/cpm-first-geonet-btp.bin"
+}

@@ -1,0 +1,19 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.3: Diagramme de séquence : CAM des v éhicules sim ulés v ers le dash b oard DS7.
+À c haque pas de sim ulation, l'état cinématique de c haque v éhicule sim ulé est transmis
+au service de génération des CAM. Ce service v érie si les règles de génération ETSI son t
+satisfaites et construit le message corresp ondan t lorsque c'est le cas.
+Après sa génération et son traitemen t dans Artery , c haque CAM issu d'un v éhicule
+sim ulé est exp orté par le CamUdpExportService v ers le p ort UDP 9201. Le cam_bridge le
+con v ertit ensuite dans le format utilisé par les comp osan ts R OS 2 et le publie sur le topic
+dédié.. Cette passerelle assure la liaison en tre le domaine de sim ulation et l'équip emen t
+du v éhicule réel. Le dash b oard du DS7 consomme alors les messages issus des v éhicules
+sim ulés et les ac he dans son in terface.
+P erception et génération des CPM
+Les messages CPM son t générés par deux en tités distinctes dans le framew ork : le v éhicule
+héros et la RSU. Les deux suiv en t le même pip eline, mais depuis des capteurs et des zones
+de p erception diéren ts.
+CPM du v éhicule héros. Le v éhicule héros p erçoit son en vironnemen t via ses capteurs
+em barqués. Le détecteur traite les données brutes et pro duit une liste d'ob jets, à partir
+de laquelle le service de p erception construit les messages CPM.
+23

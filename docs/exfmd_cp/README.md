@@ -52,6 +52,7 @@ datasets/exfmd_cp_v1/
     reference.jsonl        independent simulator measurements
     original/              byte-exact copies of imported recordings
     native/                byte-exact revisions from the optional sidecar watcher
+    finalized/             finalized native channels and source artifacts with their own manifest
   tabular/
     observations.csv       one individual observation per row
     observations.jsonl     same canonical rows, preserving nulls/types
@@ -118,7 +119,19 @@ docker exec -it exfmd-ros bash -lc "source /opt/ros/humble/setup.bash && cd /rep
 
 Stop this subscriber with Ctrl+C. Multiple `--topic TOPIC=OBSERVER` arguments preserve different observers separately; observer identity is a recorded namespace, not an inferred ITS station number. Exact original perception `String.data` is additionally retained in `ros-perception-strings.jsonl`. CPM copies retain original bytes as hex. Best-effort QoS accepts both best-effort and reliable publishers; network/queue losses remain possible. A clean shutdown means the captured files closed correctly, not that every publisher message was delivered.
 
-Use `--watch CHANNEL=DIRECTORY` to additionally preserve native `cpm`, `f2md` or `reference` sidecars from an existing run. These folders must contain relevant historical `.json` or append-only `.jsonl` files, not latest-value shared memory. The watcher archives each observed byte revision and consumes each appended JSONL event once; truncation/replacement of append logs is an error. Retain original native run folders after the run and import them for a definitive archive. The native CPM/F2MD sources can write only at shutdown, so a live poll cannot guarantee visibility before then. Final incomplete JSON is reported. The watcher is optional; native offline import is supported independently.
+Use `--watch CHANNEL=DIRECTORY` to preserve native `cpm`, `f2md` or `reference` histories during an acquisition. The watcher archives each observed byte revision and consumes each appended JSONL event once. A truncated log or incomplete final record fails capture. Some native sources finalize their logs only at shutdown.
+
+After the recorder closes and the simulator finishes, attach the finalized attempt to the **same** run ID:
+
+```bat
+python -m scripts.exfmd_cp --root datasets\exfmd_cp_capture finalize-run --run-id capture-001 --source path\to\attempt-01
+python -m scripts.exfmd_cp --root datasets\exfmd_cp_capture build
+python -m scripts.exfmd_cp --root datasets\exfmd_cp_capture validate
+```
+
+The finalizer retains its own SHA-256 manifest, imports simulator reference data and native communication records, and preserves the original ROS log bytes. It uses the passive recorder as the observation stream. A single-observer live capture can supplement a missing score when a same-frame archived Fusion contract exactly equals the recorded ROS payload. The native Fusion trace remains the provenance for this score.
+
+`python -m scripts.exfmd_cp.acquire --help` lists the integrated launcher options for a dedicated Docker environment. The launcher starts the passive subscriber, waits for its subscriptions, runs the existing simulation, closes the subscriber and attaches native artifacts under the same run ID.
 
 ## Feature and graph semantics
 
@@ -166,7 +179,7 @@ Do not fit a scaler, imputer, category vocabulary or sequence window across part
 
 `validate` recomputes normalization from preserved raw data, verifies all raw SHA-256 manifests and channel counts, checks CSV/JSON equality, validates identifier scope, numeric values, declared units, timestamps and frame-time consistency, and verifies every graph edge, node feature, mask, categorical value and annotation/reference pointer against its observation. It reports repeated values without removing them, missing feature counts, empty frames, graph counts, recording channel counts, malformed native logs and missing synchronization. Fixed feature allowlists keep independent reference data, source actor IDs, predictions and labels out of model arrays.
 
-Quality `passed=true` means structural preservation/correspondence checks passed. Consult `temporal_ready`, `coordinate_ready`, warnings and annotation status separately. A dataset can pass structural checks while remaining unusable for temporal or supervised research.
+Quality `passed=true` means the integrity and correspondence checks passed. Temporal readiness additionally requires recorded simulation timestamps and frame IDs. The validator checks frame/time agreement across observers and checks available independent CARLA and SUMO reference timestamps in their declared clocks. `reference_time_matched_frames` reports the cross-source coverage. Coordinate readiness requires ENU observations, ground ENU velocity declarations and per-frame origins. Annotation status remains independent of these checks.
 
 The core build currently materializes one dataset in memory. Large runs should be partitioned on disk and streamed in a subsequent scalability phase. It uses exact timestamps rather than heuristic nearest-neighbor synchronization. It does not decode arbitrary rosbag2/CDR or ASN.1 binaries, infer physical object associations, recover historical missing clocks, infer station pseudonym mappings, calibrate confidences, or verify annotation evidence scientifically.
 

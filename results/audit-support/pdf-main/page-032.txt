@@ -1,0 +1,12 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.4: Diagramme de séquence : génération CPM par le v éhicule héros.
+À c haque pas de sim ulation, les capteurs du v éhicule acquièren t leurs données et les
+transmetten t au détecteur. Celui-ci iden tie les ob jets présen ts dans la scène, estime leur
+p osition et leurs dimensions, puis stabilise les détections dans le temps.
+Le service de p erception récup ère cette liste d'ob jets, la con v ertit dans le format
+attendu par la norme et construit le message CPM corresp ondan t. Le message est ensuite
+enco dé et diusé sur le canal V2X sim ulé.
+CPM de la RSU. La RSU est une station xe placée en hauteur sur la piste, équip ée
+des mêmes capteurs que le v éhicule héros. Elle suit le même pip eline, à la diérence
+qu'elle disp ose de son propre service de p erception.
+24

@@ -1,0 +1,14 @@
+{
+  "main": {
+    "path": "D:\\synergylidar\\main.pdf",
+    "pages": 66,
+    "sha256": "35e30bf735e10b1605e0bf360ebafff2566dceda74b038c9ea859f065e23d57e",
+    "characters": 118808
+  },
+  "presentation": {
+    "path": "D:\\synergylidar\\presentation.pdf",
+    "pages": 34,
+    "sha256": "fee63177669238c6959c96004df8c9692096b48a692ff4b20e08ab466231ac71",
+    "characters": 5363
+  }
+}

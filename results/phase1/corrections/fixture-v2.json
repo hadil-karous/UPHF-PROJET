@@ -1,0 +1,33 @@
+{
+  "frame": "ENU",
+  "frame_id": 42,
+  "measurement_time_s": 0.4,
+  "objects": [
+    {
+      "class": "Pedestrian",
+      "track_id": 71,
+      "velocity": 5.0,
+      "vx": -3.0,
+      "vy": 4.0,
+      "x": 1.234,
+      "y": -2.346,
+      "z": null
+    },
+    {
+      "class": "Cyclist",
+      "track_id": 9,
+      "vx": 0,
+      "vy": 0,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "reference": {
+    "heading_deg": 90.0,
+    "latitude": 50.3184295,
+    "longitude": 3.5104363
+  },
+  "schema_version": 2,
+  "time_base": "sumo_simulation_seconds",
+  "velocity_frame": "ground_ENU"
+}

@@ -1,0 +1,15 @@
+Chapter 4. V alidation exp érimen tale et résultats
+Figure 4.16: Distribution des scores de conance pro duits par P oin tPillars sur des
+données CARLA.
+La gure 4.16 illustre la distribution des scores de conance. Aucun ob jet n'attein t le
+seuil de 0,5 requis p our être considéré comme une détection v alide. Ce résultat s'explique
+par le domain gap en tre les données KITTI (LiD AR V elo dyne réel) et les données CARLA
+(n uage syn thétique), do cumen té au c hapitre précéden t.
+Un ne-tuning a été ten té sur 431 exemples annotés générés dans CARLA, sur 30
+ép o ques.
+Figure 4.17: Courb e de loss lors du ne-tuning de P oin tPillars sur 431 exemples CARLA.
+La gure 4.17 mon tre la courb e de loss lors de l'en traînemen t. La loss d'en traînemen t
+con v erge v ers 3,9×10−10. Cette v aleur très faible, com binée à l'absence de détections sur de
+nouv eaux exemples CARLA, indique que le mo dèle a mémorisé les données d'en traînemen t
+sans généraliser correctemen t à des scènes non vues. Le mo dèle ne-tuné pro duit zéro
+52

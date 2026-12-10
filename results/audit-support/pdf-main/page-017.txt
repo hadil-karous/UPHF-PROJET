@@ -1,0 +1,45 @@
+Chapter 1. Con texte et Dénition du Pro jet
+T able 1.2: Comparaison des framew orks selon la p erception, les CPM et la détection de
+comp ortemen ts malv eillan ts.
+F ramew ork P erception 3D CPM ETSI Détection d'attaques Données réelles / HIL
+V eins Non Non Non Extension
+Artery Non Extension Extension Non
+VENTOS Non Non Non HIL
+V aN3T win Non Oui Non Non
+V aN3T winCARLA / Op enCD A Oui P artiel Non Non
+ExFMD-CP Oui Oui (R2) Oui Oui (ITS-G5 + DS7 réel)
+Le terme Oui asso cié à la p erception 3D dans le tableau ne désigne pas une p erception
+ph ysique réelle. Il indique une p erception virtuelle , pro duite à partir de capteurs sim ulés
+dans un en vironnemen t 3D. Dans le cas d'ExFMD-CP , les capteurs séman tiques de CARLA
+p ermetten t d'obtenir des étiquettes de référence con trôlées par le sim ulateur, ce qui facilite
+l'év aluation du pip eline CPM et isole les eets liés à la comm unication V2X.
+1.3.3 P ositionnemen t du pro jet
+Les tableaux 1.1 et 1.2 metten t en évidence une complémen tarité en tre les appro c hes
+existan tes. Les framew orks tels que V eins, Artery et VENTOS oren t des mécanismes
+solides de co-sim ulation en tre trac routier et comm unication V2X, mais ne fournissen t
+généralemen t pas de p erception 3D complète. Les appro c hes fondées sur CARLA et
+Op enCD A app orten t une représen tation plus ric he de l'en vironnemen t et des capteurs,
+mais le niv eau de compatibilité a v ec les sp écications ETSI et les formats CPM doit être
+v érié p our c haque in tégration.
+Dans le p érimètre des framew orks op en-source étudiés, aucune solution iden tiée ne
+fournit directemen t, sans extension sp écique, l'ensem ble des fonctionnalités requises p our
+ce pro jet : mobilité routière, p erception virtuelle par capteurs 3D, comm unication ITS-
+G5, génération de CPM selon le p érimètre ETSI TS 103 324 Release 2, détection de
+comp ortemen ts malv eillan ts et exploitation de tra jectoires asso ciées à une infrastructure
+d'essai réelle.
+ExFMD-CP se p ositionne ainsi comme une in tégration de comp osan ts op en-source
+complémen taires et comme une extension de leurs fonctionnalités. SUMO assure la
+mobilité et la géométrie du réseau routier ; CARLA fournit l'en vironnemen t 3D et les
+capteurs virtuels ; Artery/OMNeT++ assure la sim ulation de la comm unication ITS-
+G5. Les con tributions sp éciques du pro jet concernen t d'ab ord la construction d'une
+c haîne de co-sim ulation cohéren te en tre mobilité, comm unication et p erception virtuelle.
+Elles incluen t la reconstruction de la piste UPHF Gyro via, l'in tégration des tra jectoires
+du v éhicule Origin DS7, le couplage bidirectionnel a v ec son cub e C-ITS, la génération
+de CPM Release 2, puis l'adaptation de ces messages au mo dule F2MD an d'étudier
+l'injection et la détection de comp ortemen ts malv eillan ts.
+Le framew ork in tègre égalemen t une b oucle exp érimen tale a v ec le v éhicule réel. Le
+cub e C-ITS em barqué dans l'Origin DS7 transmet des CAM reçus par le framew ork.
+Ces informations son t utilisées p our mettre à jour en temps réel la p osition, la vitesse
+et l'orien tation d'un v éhicule fan tôme dans CARLA. Dans le sens in v erse, les CAM
+générés par les v éhicules sim ulés son t exp ortés v ers l'équip emen t ITS-G5 du DS7 réel.
+9

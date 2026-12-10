@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "exact_control_comparisons": 76,
+  "exact_payloads_and_provenance": 76,
+  "independent_source_frame_and_history_checks": 152,
+  "anomaly_observations": 40,
+  "previous_a2_native_receptions_compared": 20,
+  "previous_a2_native_speed_checks_identical": 36,
+  "receivers": [
+    158,
+    229
+  ],
+  "speed_limit_by_receiver": {
+    "158": 4.1,
+    "229": 4.1
+  }
+}

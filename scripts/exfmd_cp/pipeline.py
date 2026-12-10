@@ -9,7 +9,7 @@ from urllib.parse import quote
 
 from .schema import (CATEGORICAL, CLOCKS, EDGE_FEATURES, NODE_FEATURES, NUMERIC,
                      TABLE_COLUMNS, schema)
-from .storage import digest, json_lines, read_json, write_json
+from .storage import FINALIZED, channel_events, json_lines, read_json, write_json
 
 
 def number(value):
@@ -39,15 +39,34 @@ def canonical_events(root):
         yield from json_lines(path)
 
 
+def tracked_world(root, event, meta, payload, frame_id):
+    original = event["payload"]
+    if "tracked_world" in original:
+        return original["tracked_world"]
+    # A single observer and an exact archived contract identify the same
+    # measurement. Keep source actor IDs and world kinematics out of features.
+    topics = meta.get("topics", [])
+    if len(topics) == 1 and list(topics[0]) == [event["source"], event["observer_id"]] and frame_id and frame_id.isdecimal():
+        trace = Path(root) / "raw" / event["run_id"] / FINALIZED / "original" / "fusion" / f"frame-{frame_id}.json"
+        if trace.is_file():
+            evidence = read_json(trace)
+            if evidence.get("contract") == payload:
+                return evidence.get("tracked_world", [])
+    return []
+
+
 def normalize(root):
     rows, frames, issues = [], [], []
     history = {}
     last_times = {}
     last_hits = {}
     epochs = collections.defaultdict(int)
+    run_metadata = {}
     for event in canonical_events(root):
         run = event["run_id"]
-        meta = read_json(Path(root) / "metadata" / f"{run}.json")
+        if run not in run_metadata:
+            run_metadata[run] = read_json(Path(root) / "metadata" / f"{run}.json")
+        meta = run_metadata[run]
         original = event["payload"]
         payload = original.get("contract", original)
         observer = identifier(event.get("observer_id"))
@@ -79,7 +98,7 @@ def normalize(root):
         # Fusion world diagnostics supplement score/range ONLY via an exact local
         # tracker join. World positions and simulator IDs never enter features.
         world = collections.defaultdict(list)
-        for item in original.get("tracked_world", []):
+        for item in tracked_world(root, event, meta, payload, frame_id):
             world[identifier(item.get("track_id"))].append(item)
         for index, obj in enumerate(objects):
             if not isinstance(obj, dict):
@@ -219,8 +238,10 @@ def make_graphs(rows, frames, metadata):
 def reference_index(root):
     records = []
     frame_lookup = collections.defaultdict(list)
-    for path in sorted((Path(root) / "raw").glob("*/reference.jsonl")):
-        for event in json_lines(path):
+    for run_dir in sorted((Path(root) / "raw").iterdir()):
+        if not run_dir.is_dir():
+            continue
+        for event in channel_events(run_dir, "reference"):
             payload = event["payload"]
             records.append(event)
             fid = identifier(payload.get("frame_id", payload.get("carla_frame")))

@@ -1,0 +1,32 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+V2X et les mécanismes de détection dans des conditions où la v érité terrain est conn ue. Le
+second mo de exploite des données capteurs plus pro c hes de celles d'un système em barqué
+réel. Il p ermet d'étudier l'impact des faux p ositifs, des non-détections et des incertitudes
+de lo calisation sur les ob jets transmis dans les CPM.
+Les deux mo des pro duisen t une représen tation comm une des ob jets p erçus, comprenan t
+notammen t leur iden tian t, leur classe, leur p osition relativ e, leurs dimensions, leur vitesse
+estimée et leur niv eau de conance. Cette représen tation est ensuite transmise aux services
+de p erception c hargés de construire les CPM.
+Mo de fondé sur les données brutes
+La première appro c he utilise le LiD AR brut ( sensor.lidar.ray_cast ) traité par P oin tPillars
+via Op enPCDet p our pro duire des b oîtes engloban tes 3D. Cette appro c he est la plus
+pro c he d'un système réel, puisqu'elle ne s'appuie pas sur les métadonnées du sim ulateur.
+Figure 3.7: Arc hitecture du pip eline P oin tPillars.
+Le pip eline, illustré en gure 3.7, com bine deux ux de capteurs. Le LiD AR brut
+fournit un n uage de p oin ts (x, y, z, r ) traité par P oin tPillars, qui pro duit des b oîtes
+engloban tes 3D (x, y, z, w, l, h, θ ) a v ec un score de conance. En parallèle, la caméra R GB
+fournit une image traitée par F aster R-CNN, qui pro duit des b oîtes 2D a v ec classication.
+Les deux sorties son t fusionnées p our obtenir des ob jets 3D enric his de leur classe séman tique,
+a v an t de passer par le trac k er (Kalman + hongrois) qui stabilise les détections dans le
+temps. Les ob jets stables son t nalemen t écrits dans /dev/shm/perceived_hero p our
+consommation par CarlaPerceptionService .
+Les exp érimen tations initiales on t mis en évidence un écart de domaine en tre le
+mo dèle P oin tPillars pré-en traîné sur des données LiD AR réelles et les données syn thétiques
+générées par CARLA. Dans les scénarios testés, les scores de conance obten us restaien t
+inférieurs au seuil de 0,5 reten u p our la détection. Un a justemen t du mo dèle sur un
+ensem ble limité d'exemples CARLA a égalemen t rév élé un risque de sur-appren tissage.
+Le mo de fondé sur les données brutes a été conserv é an d'étudier les dicultés et
+les incertitudes asso ciées à une c haîne de p erception plus réaliste. P our les scénarios
+nécessitan t une v érité terrain maîtrisée et une p erception stable, le mo de séman tique est
+utilisé comme référence.
+28

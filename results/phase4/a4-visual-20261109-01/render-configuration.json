@@ -1,0 +1,23 @@
+{
+  "render_mode": "offscreen",
+  "display": null,
+  "wayland_display": null,
+  "gpu_requests": [
+    {
+      "Driver": "",
+      "Count": -1,
+      "DeviceIDs": null,
+      "Capabilities": [
+        [
+          "gpu"
+        ]
+      ],
+      "Options": {}
+    }
+  ],
+  "mounts": [],
+  "image_id": "sha256:ed0f3173e89a5220a07431117c8bba66428d73fc06a13e70ae31ae377a29004b",
+  "no_rendering_mode": false,
+  "gpu_acceleration_confirmed": false,
+  "note": "lavapipe warning observed; a GPU request and this warning do not identify the renderer actually selected by UE4"
+}

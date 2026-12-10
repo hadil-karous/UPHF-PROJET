@@ -11,6 +11,7 @@ import subprocess
 
 ROOT=Path(__file__).resolve().parents[2]
 parser=argparse.ArgumentParser(); parser.add_argument('--attempt',required=True)
+parser.add_argument('--f2md',action='store_true',help='Require the validated A3 library instead of the A1-only configuration')
 args=parser.parse_args(); attempt=Path(args.attempt).resolve()
 relative=attempt.relative_to(ROOT)
 out=next(attempt/('validation-%02d'%i) for i in range(1,100) if not (attempt/('validation-%02d'%i)).exists())
@@ -143,7 +144,10 @@ require(duplicate_source_matches==0,'two tracks associate to same detected actor
 require(used==set(traces),'some emitted CPM traces absent from ROS captures')
 execution=load(attempt/'execution.json'); require(execution['ros_exit_code']==0 and execution['artery_exit_code']==0,'scenario exit')
 memory=(attempt/'artery-memory-maps.txt').read_text()
-require('libartery_F2MD' not in memory,'F2MD library loaded')
+if args.f2md:
+    require('/repo/results/phase3/calibration-20261108-190113/build/libartery_F2MD.so' in memory,'validated F2MD missing')
+    require('/artery/build/src/artery/application/F2MD/libartery_F2MD.so' not in memory,'original F2MD loaded')
+else: require('libartery_F2MD' not in memory,'F2MD library loaded')
 summary={'passed':not errors,'errors':errors,'captured_cpm':len(packets),'emission_traces':len(traces),
     'matched_payloads':len(used),'compared_object_rows':len(rows),'unique_emitted_frames':len(set(r['frame_id'] for r in rows)),
     'ros_perception_frames':len(perceptions),'joined_frames':len(joined),'fusion_frames':len(fusion),'registered_frames':len(times),

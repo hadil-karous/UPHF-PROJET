@@ -1,0 +1,157 @@
+{
+  "exit_code": 0,
+  "captured_packets": 3,
+  "decoded": [
+    {
+      "consumed_bytes": 79,
+      "containers": [
+        1,
+        5
+      ],
+      "decode_code": 0,
+      "decoded": true,
+      "format": "r2",
+      "input_bytes": 79,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "class_choice": 2,
+          "id": 71,
+          "length_present": false,
+          "measurement_delta_ms": -35,
+          "sensor_ids_present": false,
+          "vru_choice": 1,
+          "vx_m_s": -3.0,
+          "vy_m_s": 4.0,
+          "width_present": false,
+          "x_m": 1.23,
+          "y_m": -2.35
+        },
+        {
+          "acceleration_present": false,
+          "class_choice": 2,
+          "id": 9,
+          "length_present": false,
+          "measurement_delta_ms": -35,
+          "sensor_ids_present": false,
+          "vru_choice": 2,
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.0,
+          "width_present": false,
+          "x_m": 0.0,
+          "y_m": 0.0
+        }
+      ],
+      "reference": {
+        "latitude": 50.3184295,
+        "longitude": 3.5104363
+      },
+      "reference_time_ms": 448538400434,
+      "station_id": 88,
+      "valid": true,
+      "validation_error": ""
+    },
+    {
+      "consumed_bytes": 79,
+      "containers": [
+        1,
+        5
+      ],
+      "decode_code": 0,
+      "decoded": true,
+      "format": "r2",
+      "input_bytes": 79,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "class_choice": 2,
+          "id": 71,
+          "length_present": false,
+          "measurement_delta_ms": -135,
+          "sensor_ids_present": false,
+          "vru_choice": 1,
+          "vx_m_s": -3.0,
+          "vy_m_s": 4.0,
+          "width_present": false,
+          "x_m": 1.23,
+          "y_m": -2.35
+        },
+        {
+          "acceleration_present": false,
+          "class_choice": 2,
+          "id": 9,
+          "length_present": false,
+          "measurement_delta_ms": -135,
+          "sensor_ids_present": false,
+          "vru_choice": 2,
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.0,
+          "width_present": false,
+          "x_m": 0.0,
+          "y_m": 0.0
+        }
+      ],
+      "reference": {
+        "latitude": 50.3184295,
+        "longitude": 3.5104363
+      },
+      "reference_time_ms": 448538400534,
+      "station_id": 88,
+      "valid": true,
+      "validation_error": ""
+    },
+    {
+      "consumed_bytes": 79,
+      "containers": [
+        1,
+        5
+      ],
+      "decode_code": 0,
+      "decoded": true,
+      "format": "r2",
+      "input_bytes": 79,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "class_choice": 2,
+          "id": 71,
+          "length_present": false,
+          "measurement_delta_ms": -235,
+          "sensor_ids_present": false,
+          "vru_choice": 1,
+          "vx_m_s": -3.0,
+          "vy_m_s": 4.0,
+          "width_present": false,
+          "x_m": 1.23,
+          "y_m": -2.35
+        },
+        {
+          "acceleration_present": false,
+          "class_choice": 2,
+          "id": 9,
+          "length_present": false,
+          "measurement_delta_ms": -235,
+          "sensor_ids_present": false,
+          "vru_choice": 2,
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.0,
+          "width_present": false,
+          "x_m": 0.0,
+          "y_m": 0.0
+        }
+      ],
+      "reference": {
+        "latitude": 50.3184295,
+        "longitude": 3.5104363
+      },
+      "reference_time_ms": 448538400634,
+      "station_id": 88,
+      "valid": true,
+      "validation_error": ""
+    }
+  ],
+  "baseline_original_core": false,
+  "r2_rx_logged": true,
+  "tx_logged": true,
+  "scope": "Actual patched Artery service; frozen fixture; 0.7s SUMO; no CARLA/ROS/F2MD"
+}

@@ -1,0 +1,15 @@
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.6 Réception des CPM par le DS7
+Figure 4.15: Réception des CPM sim ulés par le cub e C-ITS du DS7 sur la piste Gyro via.
+La gure 4.15 conrme la réception des CPM générés par le framew ork sur le cub e C-ITS
+em barqué dans le DS7. Les ob jets p erçus par les capteurs sim ulés son t transmis au v éhicule
+réel, qui p eut ainsi b énécier de la p erception collectiv e des en tités sim ulées. Cette
+v alidation conrme l'in terop érabilité du framew ork a v ec un équip emen t V2X ph ysique
+conforme aux standards ETSI.
+4.5 Év aluation des mo des de p erception
+4.5.1 Mo de fondé sur les données brutes
+Le mo dèle P oin tPillars pré-en traîné sur KITTI a été testé sur des n uages de p oin ts générés
+par CARLA 0.9.16. Les scores de conance pro duits p our l'ensem ble des ob jets présen ts
+dans la scène son t restés inférieurs à 0,35, a v ec zéro détection après application du seuil
+standard de 0,5.
+51

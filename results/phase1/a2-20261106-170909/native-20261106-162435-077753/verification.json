@@ -1,0 +1,1426 @@
+{
+  "passed": true,
+  "native_messages_compared": 20,
+  "exact_legacy_payload_matches": 20,
+  "exact_control_matches": 20,
+  "comparisons": [
+    {
+      "receiver": 158,
+      "event_id": 1,
+      "source_sha256": "affe8ef39ec18d276129a7a94c1a7dbb69efd0131bb736bfe4d420dd647bd792",
+      "legacy_sha256": "2c797d9136a852689bbddacd62e9e59fb57fad13ca3a9a058102ed701d56f71b",
+      "reference_time_ms": 448538400210,
+      "legacy_delta_ms": 54738,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400100,
+          "velocity_available": false,
+          "vx_cm_s": 16383,
+          "vy_cm_s": 16383,
+          "width_present": false,
+          "x_cm": -127,
+          "y_cm": -252,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400100,
+          "velocity_available": false,
+          "vx_cm_s": 16383,
+          "vy_cm_s": 16383,
+          "width_present": false,
+          "x_cm": -396,
+          "y_cm": -1018,
+          "z_cm": 103
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [],
+        "non_evaluable": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "reason": "velocity unavailable"
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "reason": "velocity unavailable"
+          },
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "non_evaluable"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 3,
+      "source_sha256": "4961c45db96f152cdce3c7cdf0364f409f6e9437db9d9a3090cb9a20618297d2",
+      "legacy_sha256": "89443d46972dc089727c85e730e71bd7321881173c99d0c802c3179ed8163c31",
+      "reference_time_ms": 448538400310,
+      "legacy_delta_ms": 54838,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400200,
+          "velocity_available": true,
+          "vx_cm_s": -32,
+          "vy_cm_s": 7,
+          "width_present": false,
+          "x_cm": -93,
+          "y_cm": -260,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400200,
+          "velocity_available": true,
+          "vx_cm_s": -57,
+          "vy_cm_s": -11,
+          "width_present": false,
+          "x_cm": -336,
+          "y_cm": -1007,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 5,
+      "source_sha256": "dd14019f4a2ecf2c177c044ba7eb05747f07fd09ac97da46a1df8fd32e820e02",
+      "legacy_sha256": "f1b79e6422c241b511252e389a3515e1a4270da2fbef3e5cbe63589e9814f14a",
+      "reference_time_ms": 448538400410,
+      "legacy_delta_ms": 54938,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400300,
+          "velocity_available": true,
+          "vx_cm_s": -49,
+          "vy_cm_s": 7,
+          "width_present": false,
+          "x_cm": -97,
+          "y_cm": -258,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400300,
+          "velocity_available": true,
+          "vx_cm_s": -86,
+          "vy_cm_s": -20,
+          "width_present": false,
+          "x_cm": -342,
+          "y_cm": -1007,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 7,
+      "source_sha256": "48e66feb33df01bd05d2d30933f158db99b3c128d89bcc9a35e5756a0e643381",
+      "legacy_sha256": "f561004c9d2e51bdbfb737ef515cf508c86d78c6334454fa4459b2cfac2c20ec",
+      "reference_time_ms": 448538400510,
+      "legacy_delta_ms": 55038,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400400,
+          "velocity_available": true,
+          "vx_cm_s": -50,
+          "vy_cm_s": -1,
+          "width_present": false,
+          "x_cm": -98,
+          "y_cm": -257,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400400,
+          "velocity_available": true,
+          "vx_cm_s": -86,
+          "vy_cm_s": -27,
+          "width_present": false,
+          "x_cm": -346,
+          "y_cm": -1007,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 9,
+      "source_sha256": "2c7b7a7bf6a3b73e331423d1e9d7d6b348ba93894e8de8bfb03180cca6d00135",
+      "legacy_sha256": "d36cdaf36e7a8c5f74d4bf4638fd736b8920f0d2b4c90bfa32e07319a7e52429",
+      "reference_time_ms": 448538400610,
+      "legacy_delta_ms": 55138,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400500,
+          "velocity_available": true,
+          "vx_cm_s": -46,
+          "vy_cm_s": -10,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -257,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400500,
+          "velocity_available": true,
+          "vx_cm_s": -77,
+          "vy_cm_s": -33,
+          "width_present": false,
+          "x_cm": -347,
+          "y_cm": -1008,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 11,
+      "source_sha256": "0a68a16d53bbd600fa56dd0639a689c6d6167f03ee8512e104324c1a3bd1025c",
+      "legacy_sha256": "6d3e732eee56a36853b6b38241bee7f3f12e4a123fb402db734e7e5051cd6597",
+      "reference_time_ms": 448538400710,
+      "legacy_delta_ms": 55238,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400600,
+          "velocity_available": true,
+          "vx_cm_s": -41,
+          "vy_cm_s": -17,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -257,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400600,
+          "velocity_available": true,
+          "vx_cm_s": -68,
+          "vy_cm_s": -38,
+          "width_present": false,
+          "x_cm": -347,
+          "y_cm": -1009,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 13,
+      "source_sha256": "ca405b4a3b95b408e8c32b8bf06af244ce83bd527d8dd60090ecca9c85064bc6",
+      "legacy_sha256": "3c118dac32e5ddea77d27a1850326ed3210b6c91e1bf55d31146de065a53b508",
+      "reference_time_ms": 448538400810,
+      "legacy_delta_ms": 55338,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400700,
+          "velocity_available": true,
+          "vx_cm_s": -38,
+          "vy_cm_s": -23,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -258,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400700,
+          "velocity_available": true,
+          "vx_cm_s": -61,
+          "vy_cm_s": -44,
+          "width_present": false,
+          "x_cm": -347,
+          "y_cm": -1011,
+          "z_cm": 105
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 15,
+      "source_sha256": "f17f983729343145bdb2621cd6cd25afa292e8aa63807be8539eed9d910d7635",
+      "legacy_sha256": "6395b9c5582a1ba4fa6efb64beca466c9cf7ec731f2993cc618d7e1da1ace035",
+      "reference_time_ms": 448538400910,
+      "legacy_delta_ms": 55438,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400800,
+          "velocity_available": true,
+          "vx_cm_s": -35,
+          "vy_cm_s": -28,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -259,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400800,
+          "velocity_available": true,
+          "vx_cm_s": -57,
+          "vy_cm_s": -50,
+          "width_present": false,
+          "x_cm": -348,
+          "y_cm": -1015,
+          "z_cm": 105
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 17,
+      "source_sha256": "cc0f272f38491e63a932d29e2e80a850b0c05702e151a8c6e047363883255bff",
+      "legacy_sha256": "1caeb07b04b4d95a8243c0eefd4885ca6f879ba0524e4049f4ace18edf786d92",
+      "reference_time_ms": 448538401010,
+      "legacy_delta_ms": 55538,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400900,
+          "velocity_available": true,
+          "vx_cm_s": -34,
+          "vy_cm_s": -33,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -260,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400900,
+          "velocity_available": true,
+          "vx_cm_s": -55,
+          "vy_cm_s": -58,
+          "width_present": false,
+          "x_cm": -349,
+          "y_cm": -1020,
+          "z_cm": 104
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 158,
+      "event_id": 19,
+      "source_sha256": "5b186e29bfe0d12df3febedbdccdc26eb2555663ce5d03c3c6f8648082063959",
+      "legacy_sha256": "772d1b2f894baa7f4a586e4478ba0ddde691e8faf6231ba2a6ea3d97a07a7f03",
+      "reference_time_ms": 448538401110,
+      "legacy_delta_ms": 55638,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538401000,
+          "velocity_available": true,
+          "vx_cm_s": -33,
+          "vy_cm_s": -37,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -262,
+          "z_cm": 93
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538401000,
+          "velocity_available": true,
+          "vx_cm_s": -54,
+          "vy_cm_s": -66,
+          "width_present": false,
+          "x_cm": -351,
+          "y_cm": -1027,
+          "z_cm": 103
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 2,
+      "source_sha256": "affe8ef39ec18d276129a7a94c1a7dbb69efd0131bb736bfe4d420dd647bd792",
+      "legacy_sha256": "2c797d9136a852689bbddacd62e9e59fb57fad13ca3a9a058102ed701d56f71b",
+      "reference_time_ms": 448538400210,
+      "legacy_delta_ms": 54738,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400100,
+          "velocity_available": false,
+          "vx_cm_s": 16383,
+          "vy_cm_s": 16383,
+          "width_present": false,
+          "x_cm": -127,
+          "y_cm": -252,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400100,
+          "velocity_available": false,
+          "vx_cm_s": 16383,
+          "vy_cm_s": 16383,
+          "width_present": false,
+          "x_cm": -396,
+          "y_cm": -1018,
+          "z_cm": 103
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [],
+        "non_evaluable": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "reason": "velocity unavailable"
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "reason": "velocity unavailable"
+          },
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "non_evaluable"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 4,
+      "source_sha256": "4961c45db96f152cdce3c7cdf0364f409f6e9437db9d9a3090cb9a20618297d2",
+      "legacy_sha256": "89443d46972dc089727c85e730e71bd7321881173c99d0c802c3179ed8163c31",
+      "reference_time_ms": 448538400310,
+      "legacy_delta_ms": 54838,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400200,
+          "velocity_available": true,
+          "vx_cm_s": -32,
+          "vy_cm_s": 7,
+          "width_present": false,
+          "x_cm": -93,
+          "y_cm": -260,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400200,
+          "velocity_available": true,
+          "vx_cm_s": -57,
+          "vy_cm_s": -11,
+          "width_present": false,
+          "x_cm": -336,
+          "y_cm": -1007,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 6,
+      "source_sha256": "dd14019f4a2ecf2c177c044ba7eb05747f07fd09ac97da46a1df8fd32e820e02",
+      "legacy_sha256": "f1b79e6422c241b511252e389a3515e1a4270da2fbef3e5cbe63589e9814f14a",
+      "reference_time_ms": 448538400410,
+      "legacy_delta_ms": 54938,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400300,
+          "velocity_available": true,
+          "vx_cm_s": -49,
+          "vy_cm_s": 7,
+          "width_present": false,
+          "x_cm": -97,
+          "y_cm": -258,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400300,
+          "velocity_available": true,
+          "vx_cm_s": -86,
+          "vy_cm_s": -20,
+          "width_present": false,
+          "x_cm": -342,
+          "y_cm": -1007,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 8,
+      "source_sha256": "48e66feb33df01bd05d2d30933f158db99b3c128d89bcc9a35e5756a0e643381",
+      "legacy_sha256": "f561004c9d2e51bdbfb737ef515cf508c86d78c6334454fa4459b2cfac2c20ec",
+      "reference_time_ms": 448538400510,
+      "legacy_delta_ms": 55038,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400400,
+          "velocity_available": true,
+          "vx_cm_s": -50,
+          "vy_cm_s": -1,
+          "width_present": false,
+          "x_cm": -98,
+          "y_cm": -257,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400400,
+          "velocity_available": true,
+          "vx_cm_s": -86,
+          "vy_cm_s": -27,
+          "width_present": false,
+          "x_cm": -346,
+          "y_cm": -1007,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 10,
+      "source_sha256": "2c7b7a7bf6a3b73e331423d1e9d7d6b348ba93894e8de8bfb03180cca6d00135",
+      "legacy_sha256": "d36cdaf36e7a8c5f74d4bf4638fd736b8920f0d2b4c90bfa32e07319a7e52429",
+      "reference_time_ms": 448538400610,
+      "legacy_delta_ms": 55138,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400500,
+          "velocity_available": true,
+          "vx_cm_s": -46,
+          "vy_cm_s": -10,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -257,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400500,
+          "velocity_available": true,
+          "vx_cm_s": -77,
+          "vy_cm_s": -33,
+          "width_present": false,
+          "x_cm": -347,
+          "y_cm": -1008,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 12,
+      "source_sha256": "0a68a16d53bbd600fa56dd0639a689c6d6167f03ee8512e104324c1a3bd1025c",
+      "legacy_sha256": "6d3e732eee56a36853b6b38241bee7f3f12e4a123fb402db734e7e5051cd6597",
+      "reference_time_ms": 448538400710,
+      "legacy_delta_ms": 55238,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400600,
+          "velocity_available": true,
+          "vx_cm_s": -41,
+          "vy_cm_s": -17,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -257,
+          "z_cm": 95
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400600,
+          "velocity_available": true,
+          "vx_cm_s": -68,
+          "vy_cm_s": -38,
+          "width_present": false,
+          "x_cm": -347,
+          "y_cm": -1009,
+          "z_cm": 106
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 14,
+      "source_sha256": "ca405b4a3b95b408e8c32b8bf06af244ce83bd527d8dd60090ecca9c85064bc6",
+      "legacy_sha256": "3c118dac32e5ddea77d27a1850326ed3210b6c91e1bf55d31146de065a53b508",
+      "reference_time_ms": 448538400810,
+      "legacy_delta_ms": 55338,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400700,
+          "velocity_available": true,
+          "vx_cm_s": -38,
+          "vy_cm_s": -23,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -258,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400700,
+          "velocity_available": true,
+          "vx_cm_s": -61,
+          "vy_cm_s": -44,
+          "width_present": false,
+          "x_cm": -347,
+          "y_cm": -1011,
+          "z_cm": 105
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 16,
+      "source_sha256": "f17f983729343145bdb2621cd6cd25afa292e8aa63807be8539eed9d910d7635",
+      "legacy_sha256": "6395b9c5582a1ba4fa6efb64beca466c9cf7ec731f2993cc618d7e1da1ace035",
+      "reference_time_ms": 448538400910,
+      "legacy_delta_ms": 55438,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400800,
+          "velocity_available": true,
+          "vx_cm_s": -35,
+          "vy_cm_s": -28,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -259,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400800,
+          "velocity_available": true,
+          "vx_cm_s": -57,
+          "vy_cm_s": -50,
+          "width_present": false,
+          "x_cm": -348,
+          "y_cm": -1015,
+          "z_cm": 105
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 18,
+      "source_sha256": "cc0f272f38491e63a932d29e2e80a850b0c05702e151a8c6e047363883255bff",
+      "legacy_sha256": "1caeb07b04b4d95a8243c0eefd4885ca6f879ba0524e4049f4ace18edf786d92",
+      "reference_time_ms": 448538401010,
+      "legacy_delta_ms": 55538,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400900,
+          "velocity_available": true,
+          "vx_cm_s": -34,
+          "vy_cm_s": -33,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -260,
+          "z_cm": 94
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538400900,
+          "velocity_available": true,
+          "vx_cm_s": -55,
+          "vy_cm_s": -58,
+          "width_present": false,
+          "x_cm": -349,
+          "y_cm": -1020,
+          "z_cm": 104
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    },
+    {
+      "receiver": 229,
+      "event_id": 20,
+      "source_sha256": "5b186e29bfe0d12df3febedbdccdc26eb2555663ce5d03c3c6f8648082063959",
+      "legacy_sha256": "772d1b2f894baa7f4a586e4478ba0ddde691e8faf6231ba2a6ea3d97a07a7f03",
+      "reference_time_ms": 448538401110,
+      "legacy_delta_ms": 55638,
+      "objects": [
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 0,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538401000,
+          "velocity_available": true,
+          "vx_cm_s": -33,
+          "vy_cm_s": -37,
+          "width_present": false,
+          "x_cm": -99,
+          "y_cm": -262,
+          "z_cm": 93
+        },
+        {
+          "acceleration_present": false,
+          "classification_present": true,
+          "id": 1,
+          "length_present": false,
+          "measurement_delta_ms": -110,
+          "measurement_time_ms": 448538401000,
+          "velocity_available": true,
+          "vx_cm_s": -54,
+          "vy_cm_s": -66,
+          "width_present": false,
+          "x_cm": -351,
+          "y_cm": -1027,
+          "z_cm": 103
+        }
+      ],
+      "checks": {
+        "anomalies": 0.0,
+        "complete": false,
+        "evaluated": [
+          {
+            "check": "speed_plausibility",
+            "id": 0,
+            "result": 0.0
+          },
+          {
+            "check": "speed_plausibility",
+            "id": 1,
+            "result": 0.0
+          }
+        ],
+        "non_evaluable": [
+          {
+            "check": "distance_plausibility",
+            "reason": "sensor FoV unavailable or not mapped; no fabricated coverage/dimensions"
+          },
+          {
+            "check": "temporal_consistency",
+            "reason": "historical checks mix Cartesian speed/angle, integer time and inconsistent units; R2 path not validated"
+          },
+          {
+            "check": "kalman_consistency",
+            "reason": "historical confidence/acceleration/coordinate contracts not validated for R2"
+          }
+        ],
+        "verdict": "no_anomaly_in_evaluated_checks"
+      }
+    }
+  ]
+}

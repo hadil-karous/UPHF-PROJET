@@ -1,0 +1,43 @@
+Chapter 1. Con texte et Dénition du Pro jet
+Cette comm unication bidirectionnelle p ermet de v alider l'in terfaçage en tre les comp osan ts
+sim ulés et une station ITS ph ysique dans un en vironnemen t con trôlé.
+1.4 Problématique et ob jectifs
+1.4.1 Problématique
+Les tra v aux présen tés dans l'état de l'art metten t en évidence une couv erture fragmen tée
+des b esoins de sim ulation des systèmes de transp ort in telligen ts co op ératifs. Certaines
+solutions privilégien t la mobilité routière et la sim ulation des comm unications V2X, tandis
+que d'autres in tègren t une scène 3D et des capteurs virtuels. T outefois, dans le p érimètre
+des solutions op en-source étudiées, l'in tégration conjoin te d'une mobilité cohéren te, d'une
+p erception virtuelle, d'une comm unication ITS-G5, d'un supp ort CPM selon le p érimètre
+ETSI Release 2 et d'un in terfaçage a v ec un v éhicule réel nécessite généralemen t des
+extensions sp éciques.
+Le b esoin principal de ce pro jet consiste donc à construire un en vironnemen t de co-
+sim ulation unié, réaliste et réutilisable p our l'étude des systèmes C-ITS. Cet en vironnemen t
+doit p ermettre de sync hroniser les sim ulateurs, d'assurer la cohérence des p ositions et
+des rep ères géographiques, de faire circuler les données de p erception v ers la pile de
+comm unication V2X et d'in teragir a v ec une station ITS-G5 ph ysique. Une fois cette
+infrastructure établie, elle p eut être utilisée p our étudier diéren ts services co op ératifs,
+don t la p erception collectiv e et la sécurité des messages CPM. Ce pro jet c herc he à rép ondre
+à la question suiv an te :
+Comment c onc evoir un envir onnement de c o-simulation haute délité, gé ométriquement
+c ohér ent et extensible, c ombinant mobilité r outièr e, c ommunic ation V2X, p er c eption
+virtuel le p ar c apteurs simulés et interfaçage ave c une station ITS-G5 physique,
+an de r epr o duir e des sc énarios C-ITS r é alistes et de p ermettr e l'évaluation de
+servic es c o op ér atifs tels que la p er c eption c ol le ctive et la déte ction de c omp ortements
+malveil lants ?
+Cette problématique soulèv e trois dés tec hniques principaux :
+1. La cohérence géométrique et temp orelle en tre sim ulateurs. Dans une
+co-sim ulation asso cian t CARLA, SUMO et Artery , les v éhicules son t représen tés
+sim ultanémen t dans plusieurs moteurs disp osan t de leurs propres rep ères, horloges
+et mo dèles de mobilité. La p osition utilisée par CARLA p our la scène 3D et les
+capteurs doit rester cohéren te a v ec celle fournie par SUMO au mo dèle radio et
+a v ec celle transmise dans les messages V2X. Sans cette cohérence, les distances,
+les in teractions en tre v éhicules et les résultats de propagation radio p erden t leur
+signication ph ysique.
+2. L'in tégration de la p erception collectiv e dans la c haîne V2X. Les ob jets
+extraits des capteurs virtuels de CARLA doiv en t être transformés, suivis dans le
+temps, exprimés dans le rep ère approprié puis transmis à la pile de comm unication.
+Cette c haîne implique la con v ersion des co ordonnées, la quan tication des données
+et la génération de CPM conformes au p érimètre ETSI TS 103 324 Release 2 reten u
+dans le pro jet.
+10

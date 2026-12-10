@@ -1,0 +1,42 @@
+Con ten ts
+3 Conception et implémen tation du framew ork ExFMD-CP 20
+3.1 Arc hitecture générale et in teractions . . . . . . . . . . . . . . . . . . . . . 20
+3.1.1 V ue d'ensem ble . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+3.1.2 Scénarios d'in teraction . . . . . . . . . . . . . . . . . . . . . . . . . 21
+3.2 Mise en ÷uvre des comp osan ts . . . . . . . . . . . . . . . . . . . . . . . . . 25
+3.2.1 Reconstruction de la piste Gyro via . . . . . . . . . . . . . . . . . . 26
+3.2.2 Co-sim ulation CARLASUMOArtery . . . . . . . . . . . . . . . . 26
+3.2.3 Chaîne de p erception collectiv e . . . . . . . . . . . . . . . . . . . . 27
+3.2.4 Services de comm unication V2X . . . . . . . . . . . . . . . . . . . . 30
+3.2.5 In terfaçage a v ec le v éhicule Origin DS7 . . . . . . . . . . . . . . . . 32
+3.2.6 Détection de comp ortemen ts malv eillan ts . . . . . . . . . . . . . . . 33
+3.2.7 En vironnemen t de déploiemen t . . . . . . . . . . . . . . . . . . . . 33
+3.3 Syn thèse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+4 V alidation exp érimen tale et résultats 36
+4.1 Proto cole exp érimen tal et métriques . . . . . . . . . . . . . . . . . . . . . . 36
+4.1.1 Métriques de v alidation . . . . . . . . . . . . . . . . . . . . . . . . . 37
+4.2 V alidation de l'en vironnemen t Gyro via . . . . . . . . . . . . . . . . . . . . 38
+4.2.1 Reconstruction du réseau routier . . . . . . . . . . . . . . . . . . . 38
+4.2.2 In tégration dans CARLA . . . . . . . . . . . . . . . . . . . . . . . . 39
+4.2.3 V alidation du géoréférencemen t . . . . . . . . . . . . . . . . . . . . 40
+4.3 V alidation de la co-sim ulation et du canal V2X . . . . . . . . . . . . . . . . 41
+4.3.1 Cohérence CARLASUMO . . . . . . . . . . . . . . . . . . . . . . . 41
+4.3.2 Mesure de p ortée radio . . . . . . . . . . . . . . . . . . . . . . . . . 41
+4.3.3 T est de con trôle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+4.4 V alidation des services V2X et de l'in terfaçage réel . . . . . . . . . . . . . . 44
+4.4.1 Éc hanges CAM en tre v éhicules sim ulés . . . . . . . . . . . . . . . . 44
+4.4.2 Réception des CAM par le DS7 . . . . . . . . . . . . . . . . . . . . 46
+4.4.3 In tégration de la tra jectoire réelle du DS7 . . . . . . . . . . . . . . 46
+4.4.4 Génération des CPM du v éhicule héros . . . . . . . . . . . . . . . . 48
+4.4.5 Génération des CPM de la RSU . . . . . . . . . . . . . . . . . . . . 49
+4.4.6 Réception des CPM par le DS7 . . . . . . . . . . . . . . . . . . . . 51
+4.5 Év aluation des mo des de p erception . . . . . . . . . . . . . . . . . . . . . . 51
+4.5.1 Mo de fondé sur les données brutes . . . . . . . . . . . . . . . . . . 51
+4.5.2 Mo de séman tique de référence . . . . . . . . . . . . . . . . . . . . . 53
+4.5.3 Comparaison des deux mo des . . . . . . . . . . . . . . . . . . . . . 54
+4.6 Év aluation de la détection d'attaques . . . . . . . . . . . . . . . . . . . . . 55
+4.6.1 Proto cole des scénarios A ddOb j et DropOb j . . . . . . . . . . . . . 55
+4.6.2 Discussion des faux p ositifs et limites . . . . . . . . . . . . . . . . . 56
+4.7 Syn thèse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+Conclusion Générale 58
+iii

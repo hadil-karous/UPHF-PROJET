@@ -1,0 +1,1611 @@
+{
+  "results/scenario2-carla/20261104-183231": {
+    "report": {
+      "server": "0.9.16",
+      "map": "uphf_gyrovia/Maps/uphf_gyrovia/uphf_gyrovia",
+      "v2x": "unavailable",
+      "rsu": "camera observation only, no V2X RSU",
+      "initial_position": [
+        73.44999694824219,
+        -47.055419921875,
+        -0.0021553421393036842
+      ],
+      "blueprint": "vehicle.tesla.model3",
+      "displacement_m": 23.699725773239866,
+      "max_speed_m_s": 24.93938603173882,
+      "movement_pass": false,
+      "sensor_callbacks": {
+        "lidar": 60,
+        "imu": 120,
+        "gnss": 120,
+        "rgb": 30
+      },
+      "wall_seconds": 80.91270967199989,
+      "simulation_seconds": 5.950000088661909,
+      "real_time_factor": 0.07353603794486352,
+      "max_height_deviation_m": 30.738923988305032,
+      "validation_note": "Historical straight-line diagnostic: vehicle left track and fell; superseded by 20261104-183524."
+    },
+    "path": "results/scenario2-carla/20261104-183231",
+    "csv_rows": 120,
+    "vehicles": {
+      "hero": {
+        "rows": 120,
+        "displacement_m": 23.69976542675679,
+        "path_length_m": 23.835608941267733,
+        "first_time": 2080.251179523024,
+        "last_time": 2086.201179611686
+      }
+    },
+    "max_speed_m_s": 24.93938603173882,
+    "radio_scalars": [],
+    "file_sha256": {
+      "gyrovia_hero.png": "7c8ddf73c8e7d4405ca5e51f02c7615ae4a324ce9b76f1553c18973e1e9d5ca0",
+      "lidar.ply": "58374f0ea478090b254e94765ef2f813cd57fc30d407ac394d552d382d510e43",
+      "positions.csv": "14c7e179174784c507cef48e2777dca51dff9ffab0cf7ae6b2a0ad2faa96458f",
+      "report.json": "7980b726e3c2e531a27ec2b925d383abe3ec58e930168d0b21cb352a4388691c"
+    }
+  },
+  "results/scenario2-carla/20261104-183524": {
+    "report": {
+      "server": "0.9.16",
+      "map": "uphf_gyrovia/Maps/uphf_gyrovia/uphf_gyrovia",
+      "v2x": "unavailable",
+      "rsu": "camera observation only, no V2X RSU",
+      "initial_position": [
+        73.44999694824219,
+        -47.055419921875,
+        -0.0021553421393036842
+      ],
+      "blueprint": "vehicle.tesla.model3",
+      "displacement_m": 5.792931867183779,
+      "max_speed_m_s": 5.114449821660001,
+      "max_height_deviation_m": 0.004056167555972934,
+      "movement_pass": true,
+      "sensor_callbacks": {
+        "lidar": 25,
+        "gnss": 50,
+        "imu": 50,
+        "rgb": 12
+      },
+      "wall_seconds": 40.51231993200008,
+      "simulation_seconds": 2.450000036507845,
+      "real_time_factor": 0.060475431686464
+    },
+    "path": "results/scenario2-carla/20261104-183524",
+    "csv_rows": 50,
+    "vehicles": {
+      "hero": {
+        "rows": 50,
+        "displacement_m": 5.79297214274623,
+        "path_length_m": 5.793190101389456,
+        "first_time": 2179.9338420287386,
+        "last_time": 2182.3838420652464
+      }
+    },
+    "max_speed_m_s": 5.114449821660001,
+    "radio_scalars": [],
+    "file_sha256": {
+      "gyrovia_hero.png": "442edd78181526ec88f8e95bded0cb034705aab306c8f727e5c3c7571a891735",
+      "lidar.ply": "58374f0ea478090b254e94765ef2f813cd57fc30d407ac394d552d382d510e43",
+      "positions.csv": "aeef1705c4d3c84d56d10acfc35bc8fed0913c0ef15a4bfea09fd835a84bc5fc",
+      "report.json": "2d08d397e78c733c293edfe28ee9bf3a29327ef589286f39ca35784e26b7a13e"
+    }
+  },
+  "results/scenario2-cosimulation": {
+    "report": {
+      "mapped_sumo_ids": [
+        "0"
+      ],
+      "mapped_samples": 60,
+      "displacement_m": {
+        "0": 9.755368397469816
+      },
+      "pass": true,
+      "wall_seconds": 42.095824213000014
+    },
+    "path": "results/scenario2-cosimulation",
+    "csv_rows": 60,
+    "vehicles": {
+      "0": {
+        "rows": 60,
+        "displacement_m": 9.755368397469816,
+        "path_length_m": 9.75536840102115
+      }
+    },
+    "max_speed_m_s": 6.316893510761318,
+    "unique_steps": 60,
+    "radio_scalars": [],
+    "file_sha256": {
+      "positions.csv": "03a58e4d7dec9d54174199b0d15ab5f0aa78dbac48714cef9d71b615ae6c9a30",
+      "report.json": "5b1b70aced139b1da286473539b647540f7ccddc6d485446e27257488eb82029"
+    }
+  },
+  "results/integrated/demo-001": {
+    "report": {
+      "scenario": "explicit Gyrovia diagnostic derivative",
+      "rsu_count": 1,
+      "error": "FatalTraCIError('Connection closed by SUMO.')",
+      "ros_topics": [
+        [
+          "/carla/hero/perceived_objects",
+          [
+            "std_msgs/msg/String"
+          ]
+        ],
+        [
+          "/parameter_events",
+          [
+            "rcl_interfaces/msg/ParameterEvent"
+          ]
+        ],
+        [
+          "/rosout",
+          [
+            "rcl_interfaces/msg/Log"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/vehicle_1/camera/image_raw",
+          [
+            "sensor_msgs/msg/Image"
+          ]
+        ],
+        [
+          "/vehicle_1/gnss/fix",
+          [
+            "sensor_msgs/msg/NavSatFix"
+          ]
+        ],
+        [
+          "/vehicle_1/imu/data",
+          [
+            "sensor_msgs/msg/Imu"
+          ]
+        ],
+        [
+          "/vehicle_1/lidar/points",
+          [
+            "sensor_msgs/msg/PointCloud2"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_status",
+          [
+            "geometry_msgs/msg/TwistStamped"
+          ]
+        ]
+      ],
+      "ros_nodes": [
+        "artery_ros2_bridge",
+        "cpm_ros2_bridge",
+        "exfmd_recorder"
+      ],
+      "topic_counts": {}
+    },
+    "path": "results/integrated/demo-001",
+    "csv_rows": 0,
+    "jsonl_counts": {},
+    "raw_packet_summary": {},
+    "last_fusion_objects": [],
+    "fusion_object_count_histogram": {},
+    "wall_hz_from_jsonl": {},
+    "counter_matches_report": {},
+    "radio_scalars": [],
+    "file_sha256": {
+      "positions.csv": "3c64e4ba6d98aa37be0f4619748e57f9b54f4582b69475952ff524e993713a02",
+      "report.json": "999b60be652a5ca0dfb1af98c406a9ccc68dd680bcd519dd4c94a9d9f8e98639",
+      "ros-messages.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "results/integrated/demo-002": {
+    "report": {
+      "scenario": "explicit Gyrovia diagnostic derivative",
+      "rsu_count": 1,
+      "samples": 75,
+      "displacement_m": 8.539544495845991,
+      "max_sync_position_error_m": 4.76837158203125e-07,
+      "max_speed_m_s": 3.992618420542567,
+      "fusion_objects": [],
+      "wall_seconds": 80.89071972900001,
+      "ros_topics": [
+        [
+          "/carla/hero/perceived_objects",
+          [
+            "std_msgs/msg/String"
+          ]
+        ],
+        [
+          "/its/cam/v88",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/parameter_events",
+          [
+            "rcl_interfaces/msg/ParameterEvent"
+          ]
+        ],
+        [
+          "/rosout",
+          [
+            "rcl_interfaces/msg/Log"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/vehicle_1/camera/image_raw",
+          [
+            "sensor_msgs/msg/Image"
+          ]
+        ],
+        [
+          "/vehicle_1/gnss/fix",
+          [
+            "sensor_msgs/msg/NavSatFix"
+          ]
+        ],
+        [
+          "/vehicle_1/imu/data",
+          [
+            "sensor_msgs/msg/Imu"
+          ]
+        ],
+        [
+          "/vehicle_1/lidar/points",
+          [
+            "sensor_msgs/msg/PointCloud2"
+          ]
+        ],
+        [
+          "/vehicle_1/odometry",
+          [
+            "nav_msgs/msg/Odometry"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_status",
+          [
+            "geometry_msgs/msg/TwistStamped"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_transform",
+          [
+            "geometry_msgs/msg/TransformStamped"
+          ]
+        ]
+      ],
+      "ros_nodes": [
+        "artery_ros2_bridge",
+        "cpm_ros2_bridge",
+        "exfmd_recorder",
+        "vehicle_agent_1"
+      ],
+      "topic_counts": {
+        "/vehicle_1/lidar/points": {
+          "count": 74,
+          "first": 5103.110437235,
+          "last": 5170.887924556,
+          "last_bytes": 5200
+        },
+        "/carla/hero/perceived_objects": {
+          "count": 74,
+          "first": 5103.11105535,
+          "last": 5170.895814016
+        },
+        "/vehicle_1/gnss/fix": {
+          "count": 74,
+          "first": 5103.188516094,
+          "last": 5170.945959849
+        },
+        "/vehicle_1/imu/data": {
+          "count": 74,
+          "first": 5103.198748469,
+          "last": 5170.957587824
+        },
+        "/vehicle_1/vehicle_status": {
+          "count": 1359,
+          "first": 5103.202446989,
+          "last": 5175.879323638
+        },
+        "/simulator/vehicle1/cam": {
+          "count": 39,
+          "first": 5103.20635676,
+          "last": 5174.241363244
+        },
+        "/vehicle_1/camera/image_raw": {
+          "count": 74,
+          "first": 5104.104544,
+          "last": 5172.708523697,
+          "last_bytes": 691200
+        },
+        "/simulator/vehicle2/cam": {
+          "count": 38,
+          "first": 5105.374595343,
+          "last": 5174.239884288
+        },
+        "/its/cam/v88": {
+          "count": 38,
+          "first": 5105.413979596,
+          "last": 5174.244699523
+        }
+      }
+    },
+    "path": "results/integrated/demo-002",
+    "csv_rows": 75,
+    "vehicles": {
+      "hero": {
+        "rows": 75,
+        "displacement_m": 8.539544495845991,
+        "path_length_m": 8.539544504267536,
+        "first_time": 0.05,
+        "last_time": 3.75
+      }
+    },
+    "max_speed_m_s": 3.992618420542567,
+    "max_error_m": 4.76837158203125e-07,
+    "unique_steps": 75,
+    "unique_carla_frames": 75,
+    "jsonl_counts": {
+      "/carla/hero/perceived_objects": 74,
+      "/vehicle_1/gnss/fix": 74,
+      "/vehicle_1/imu/data": 74,
+      "/vehicle_1/vehicle_status": 1361,
+      "/simulator/vehicle1/cam": 39,
+      "/simulator/vehicle2/cam": 38,
+      "/its/cam/v88": 38
+    },
+    "raw_packet_summary": {
+      "/simulator/vehicle1/cam": {
+        "length_70": 39,
+        "btp40_2001": 39
+      },
+      "/simulator/vehicle2/cam": {
+        "length_85": 38,
+        "btp40_2001": 38
+      }
+    },
+    "last_fusion_objects": [],
+    "fusion_object_count_histogram": {
+      "0": 74
+    },
+    "wall_hz_from_jsonl": {
+      "/carla/hero/perceived_objects": 1.076938259228706,
+      "/vehicle_1/gnss/fix": 1.077372403007942,
+      "/vehicle_1/imu/data": 1.0773502128267018,
+      "/vehicle_1/vehicle_status": 18.68728267855718,
+      "/simulator/vehicle1/cam": 0.5349475122319999,
+      "/simulator/vehicle2/cam": 0.5372808357712725,
+      "/its/cam/v88": 0.5375506756175304
+    },
+    "counter_matches_report": {
+      "/carla/hero/perceived_objects": true,
+      "/vehicle_1/gnss/fix": true,
+      "/vehicle_1/imu/data": true,
+      "/vehicle_1/vehicle_status": false,
+      "/simulator/vehicle1/cam": true,
+      "/simulator/vehicle2/cam": true,
+      "/its/cam/v88": true
+    },
+    "radio_scalars": [
+      {
+        "file": "results/integrated/demo-002/omnet-results/General-#0.sca",
+        "line": 520,
+        "text": "scalar World.rsu[0].middleware.RsuCaService transmission:count 39"
+      },
+      {
+        "file": "results/integrated/demo-002/omnet-results/General-#0.sca",
+        "line": 522,
+        "text": "scalar World.rsu[0].middleware.RsuCaService reception:count 38"
+      }
+    ],
+    "file_sha256": {
+      "lidar.ply": "4eebe19ba2e8b876115945f3a632c3560871ce3f35e7f56e841b521cfbd06fef",
+      "lidar.png": "8937d412fab2f42e598da9008efc64f83f3ae1df6f958f7fb10f392225b35856",
+      "measurements.png": "ce75e5b2c2fdad315fe684943bcd85431e8d8816f169346732190c37bef19cc5",
+      "onboard.png": "e7d0e17267cffdc3a747bd0c7a60f5033b3dad2ee49cf7538981bb5aff99ee81",
+      "overview.png": "4061a5fe75147dcecf4c528f2521dc9f14c2aa0d9efe292f24e944861fcab820",
+      "positions.csv": "fb5803a4fc56ef0ccb0865449bec6ccaef7a499ffc267fc0741c334c57bada31",
+      "report.json": "04cf1795ec8c636fb5d5bbe133b36dedb35db02c3f35d778ea7f0fa7f71932d7",
+      "ros-messages.jsonl": "4ed431af51eb7b68d2b486a8eb87cee11b3737e15624c47b4f3d5c7ebef346a1"
+    }
+  },
+  "results/integrated/demo-003": {
+    "report": {
+      "scenario": "explicit Gyrovia diagnostic derivative",
+      "rsu_count": 1,
+      "vehicles": 3,
+      "samples": 225,
+      "displacement_m": 4.718836627879975,
+      "max_sync_position_error_m": 1.9660499219753547e-06,
+      "max_speed_m_s": 3.999959666124778,
+      "fusion_objects": [
+        {
+          "x": 6.999878952689212,
+          "y": -0.007410554052010354,
+          "z": -1.6694371735752696,
+          "vx": 0.4289021746752362,
+          "vy": 0.08912672536248673,
+          "distance": 6.999882875349614,
+          "velocity": 0.43806466259558874,
+          "class": "Car",
+          "class_id": 1,
+          "score": 1.0,
+          "track_id": 0,
+          "hits": 74
+        },
+        {
+          "x": 16.036284631313357,
+          "y": 2.6392126688832183,
+          "z": -1.6717356658762041,
+          "vx": 0.41942576133939874,
+          "vy": 1.0060370306456738,
+          "distance": 16.252011207481083,
+          "velocity": 1.0899671904720338,
+          "class": "Car",
+          "class_id": 1,
+          "score": 1.0,
+          "track_id": 1,
+          "hits": 52
+        }
+      ],
+      "wall_seconds": 86.68864761999976,
+      "ros_topics": [
+        [
+          "/carla/hero/perceived_objects",
+          [
+            "std_msgs/msg/String"
+          ]
+        ],
+        [
+          "/its/cam/v161",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/its/cam/v234",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/its/cam/v88",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/parameter_events",
+          [
+            "rcl_interfaces/msg/ParameterEvent"
+          ]
+        ],
+        [
+          "/rosout",
+          [
+            "rcl_interfaces/msg/Log"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/vehicle_1/camera/image_raw",
+          [
+            "sensor_msgs/msg/Image"
+          ]
+        ],
+        [
+          "/vehicle_1/gnss/fix",
+          [
+            "sensor_msgs/msg/NavSatFix"
+          ]
+        ],
+        [
+          "/vehicle_1/imu/data",
+          [
+            "sensor_msgs/msg/Imu"
+          ]
+        ],
+        [
+          "/vehicle_1/lidar/points",
+          [
+            "sensor_msgs/msg/PointCloud2"
+          ]
+        ],
+        [
+          "/vehicle_1/odometry",
+          [
+            "nav_msgs/msg/Odometry"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_status",
+          [
+            "geometry_msgs/msg/TwistStamped"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_transform",
+          [
+            "geometry_msgs/msg/TransformStamped"
+          ]
+        ]
+      ],
+      "ros_nodes": [
+        "artery_ros2_bridge",
+        "cpm_ros2_bridge",
+        "exfmd_recorder",
+        "vehicle_agent_1"
+      ],
+      "topic_counts": {
+        "/vehicle_1/vehicle_status": {
+          "count": 1483,
+          "first": 5324.515935391,
+          "last": 5405.263986893
+        },
+        "/carla/hero/perceived_objects": {
+          "count": 74,
+          "first": 5324.523670249,
+          "last": 5397.574416375
+        },
+        "/vehicle_1/lidar/points": {
+          "count": 74,
+          "first": 5324.530472911,
+          "last": 5397.574337321,
+          "last_bytes": 5264
+        },
+        "/simulator/vehicle1/cam": {
+          "count": 39,
+          "first": 5324.534599582,
+          "last": 5403.379824399
+        },
+        "/vehicle_1/gnss/fix": {
+          "count": 74,
+          "first": 5324.560120795,
+          "last": 5397.601880129
+        },
+        "/vehicle_1/imu/data": {
+          "count": 74,
+          "first": 5324.562042749,
+          "last": 5397.604942479
+        },
+        "/simulator/vehicle3/cam": {
+          "count": 39,
+          "first": 5324.577013148,
+          "last": 5403.413513441
+        },
+        "/vehicle_1/camera/image_raw": {
+          "count": 74,
+          "first": 5326.156947277,
+          "last": 5399.357098184,
+          "last_bytes": 691200
+        },
+        "/simulator/vehicle2/cam": {
+          "count": 38,
+          "first": 5326.750484015,
+          "last": 5403.373855132
+        },
+        "/simulator/vehicle2/cpm": {
+          "count": 38,
+          "first": 5326.753933723,
+          "last": 5403.382463549
+        },
+        "/its/cam/v161": {
+          "count": 38,
+          "first": 5328.668623623,
+          "last": 5403.420464001
+        },
+        "/its/cam/v234": {
+          "count": 38,
+          "first": 5328.731170566,
+          "last": 5403.453272351
+        },
+        "/its/cam/v88": {
+          "count": 37,
+          "first": 5329.573695926,
+          "last": 5403.37726853
+        }
+      }
+    },
+    "path": "results/integrated/demo-003",
+    "csv_rows": 225,
+    "vehicles": {
+      "hero": {
+        "rows": 75,
+        "displacement_m": 4.718836627879975,
+        "path_length_m": 4.718836642242612,
+        "first_time": 0.05,
+        "last_time": 3.75
+      },
+      "hero1": {
+        "rows": 75,
+        "displacement_m": 6.566714414817321,
+        "path_length_m": 6.566714420534435,
+        "first_time": 0.05,
+        "last_time": 3.75
+      },
+      "hero2": {
+        "rows": 75,
+        "displacement_m": 7.876445117994314,
+        "path_length_m": 8.31558289138359,
+        "first_time": 0.05,
+        "last_time": 3.75
+      }
+    },
+    "max_speed_m_s": 3.999959666124778,
+    "max_error_m": 1.9660499219753547e-06,
+    "unique_steps": 75,
+    "unique_carla_frames": 75,
+    "jsonl_counts": {
+      "/vehicle_1/vehicle_status": 1483,
+      "/carla/hero/perceived_objects": 74,
+      "/simulator/vehicle1/cam": 39,
+      "/vehicle_1/gnss/fix": 74,
+      "/vehicle_1/imu/data": 74,
+      "/simulator/vehicle3/cam": 39,
+      "/simulator/vehicle2/cam": 38,
+      "/simulator/vehicle2/cpm": 38,
+      "/its/cam/v161": 38,
+      "/its/cam/v234": 38,
+      "/its/cam/v88": 37
+    },
+    "raw_packet_summary": {
+      "/simulator/vehicle1/cam": {
+        "length_70": 39,
+        "btp40_2001": 39
+      },
+      "/simulator/vehicle3/cam": {
+        "length_85": 39,
+        "btp40_2001": 39
+      },
+      "/simulator/vehicle2/cam": {
+        "length_85": 38,
+        "btp40_2001": 38
+      },
+      "/simulator/vehicle2/cpm": {
+        "length_138": 38,
+        "btp40_2009": 38
+      }
+    },
+    "last_fusion_objects": [
+      {
+        "x": 6.985570386630582,
+        "y": -0.24030087692259464,
+        "z": -1.696125322891798,
+        "vx": 0.45465926164383047,
+        "vy": -0.11271646430240825,
+        "distance": 6.989702292517179,
+        "velocity": 0.46842293445491023,
+        "class": "Car",
+        "class_id": 1,
+        "score": 1.0,
+        "track_id": 0,
+        "hits": 73
+      },
+      {
+        "x": 16.22097761277009,
+        "y": 2.504596265944743,
+        "z": -1.6671955232174096,
+        "vx": 0.6089890930282807,
+        "vy": 0.977588006695425,
+        "distance": 16.413199479972597,
+        "velocity": 1.1517577984377367,
+        "class": "Car",
+        "class_id": 1,
+        "score": 1.0,
+        "track_id": 1,
+        "hits": 51
+      }
+    ],
+    "fusion_object_count_histogram": {
+      "0": 1,
+      "2": 73
+    },
+    "wall_hz_from_jsonl": {
+      "/vehicle_1/vehicle_status": 18.35338404374127,
+      "/carla/hero/perceived_objects": 0.999305330490233,
+      "/simulator/vehicle1/cam": 0.4819568983181648,
+      "/vehicle_1/gnss/fix": 0.9994282813779323,
+      "/vehicle_1/imu/data": 0.9994126776160562,
+      "/simulator/vehicle3/cam": 0.4820102345838696,
+      "/simulator/vehicle2/cam": 0.4828813906334527,
+      "/simulator/vehicle2/cpm": 0.4828488825769686,
+      "/its/cam/v161": 0.4949710911851896,
+      "/its/cam/v234": 0.49516808435690524,
+      "/its/cam/v88": 0.4877812649146605
+    },
+    "counter_matches_report": {
+      "/vehicle_1/vehicle_status": true,
+      "/carla/hero/perceived_objects": true,
+      "/simulator/vehicle1/cam": true,
+      "/vehicle_1/gnss/fix": true,
+      "/vehicle_1/imu/data": true,
+      "/simulator/vehicle3/cam": true,
+      "/simulator/vehicle2/cam": true,
+      "/simulator/vehicle2/cpm": true,
+      "/its/cam/v161": true,
+      "/its/cam/v234": true,
+      "/its/cam/v88": true
+    },
+    "radio_scalars": [
+      {
+        "file": "results/integrated/demo-003/omnet-results/General-#0.sca",
+        "line": 1001,
+        "text": "scalar World.rsu[0].middleware.RsuCaService transmission:count 39"
+      },
+      {
+        "file": "results/integrated/demo-003/omnet-results/General-#0.sca",
+        "line": 1003,
+        "text": "scalar World.rsu[0].middleware.RsuCaService reception:count 116"
+      }
+    ],
+    "file_sha256": {
+      "lidar.ply": "085ac53832feb48ac7e28608d70807678684c241eb812586113a1c7ceb93b3be",
+      "lidar.png": "4c927433ab24855b69c87d24d177be0ba283472dee13f972b9ffacba238a9a3d",
+      "measurements.png": "d63b15c72353b03c93d8ee866516045c17492b0c2a34e81605dbd1c923bbab20",
+      "onboard.png": "b5eae60beb074ff9d36b93c141b9a7df43c888a7615e1c57336b55796c4a2cc4",
+      "overview.png": "a814fb1b550096343052727f88097cba675a3381a46f41fd2c9324e06aa4655a",
+      "positions.csv": "8ee395571f308e5e7804100bca344445cb001915a9f535947cdaed05e13940ba",
+      "report.json": "a7c5cf63fe62c927999c908410a10148a08a0fd1e8bdf5f4d6ea1e7f68935177",
+      "ros-messages.jsonl": "98b862251e0b711e6fb7a40687c06fdd4ea0329208480dea302f8f0386571482"
+    }
+  },
+  "results/integrated/run-20261104-193341": {
+    "report": {
+      "scenario": "explicit Gyrovia diagnostic derivative",
+      "rsu_count": 1,
+      "vehicles": 3,
+      "samples": 225,
+      "displacement_m": 4.718836627879975,
+      "max_sync_position_error_m": 1.9660499219753547e-06,
+      "max_speed_m_s": 3.999959666124778,
+      "fusion_objects": [
+        {
+          "x": 6.999878952689212,
+          "y": -0.007410554052010354,
+          "z": -1.6694371735752696,
+          "vx": 0.4289021746752362,
+          "vy": 0.08912672536248673,
+          "distance": 6.999882875349614,
+          "velocity": 0.43806466259558874,
+          "class": "Car",
+          "class_id": 1,
+          "score": 1.0,
+          "track_id": 0,
+          "hits": 74
+        },
+        {
+          "x": 16.036284631313357,
+          "y": 2.6392126688832183,
+          "z": -1.6717356658762041,
+          "vx": 0.41942576133939874,
+          "vy": 1.0060370306456738,
+          "distance": 16.252011207481083,
+          "velocity": 1.0899671904720338,
+          "class": "Car",
+          "class_id": 1,
+          "score": 1.0,
+          "track_id": 1,
+          "hits": 52
+        }
+      ],
+      "wall_seconds": 83.41199637299997,
+      "ros_topics": [
+        [
+          "/carla/hero/perceived_objects",
+          [
+            "std_msgs/msg/String"
+          ]
+        ],
+        [
+          "/its/cam/v161",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/its/cam/v234",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/its/cam/v88",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/parameter_events",
+          [
+            "rcl_interfaces/msg/ParameterEvent"
+          ]
+        ],
+        [
+          "/rosout",
+          [
+            "rcl_interfaces/msg/Log"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/vehicle_1/camera/image_raw",
+          [
+            "sensor_msgs/msg/Image"
+          ]
+        ],
+        [
+          "/vehicle_1/gnss/fix",
+          [
+            "sensor_msgs/msg/NavSatFix"
+          ]
+        ],
+        [
+          "/vehicle_1/imu/data",
+          [
+            "sensor_msgs/msg/Imu"
+          ]
+        ],
+        [
+          "/vehicle_1/lidar/points",
+          [
+            "sensor_msgs/msg/PointCloud2"
+          ]
+        ],
+        [
+          "/vehicle_1/odometry",
+          [
+            "nav_msgs/msg/Odometry"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_status",
+          [
+            "geometry_msgs/msg/TwistStamped"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_transform",
+          [
+            "geometry_msgs/msg/TransformStamped"
+          ]
+        ]
+      ],
+      "ros_nodes": [
+        "artery_ros2_bridge",
+        "cpm_ros2_bridge",
+        "exfmd_recorder",
+        "vehicle_agent_1"
+      ],
+      "topic_counts": {
+        "/vehicle_1/lidar/points": {
+          "count": 74,
+          "first": 5990.080696274,
+          "last": 6060.812172704,
+          "last_bytes": 5264
+        },
+        "/carla/hero/perceived_objects": {
+          "count": 74,
+          "first": 5990.085684672,
+          "last": 6060.843622298
+        },
+        "/simulator/vehicle1/cam": {
+          "count": 39,
+          "first": 5990.090112385,
+          "last": 6066.22010545
+        },
+        "/vehicle_1/gnss/fix": {
+          "count": 74,
+          "first": 5990.110831135,
+          "last": 6060.926657016
+        },
+        "/vehicle_1/imu/data": {
+          "count": 74,
+          "first": 5990.120461301,
+          "last": 6060.930028861
+        },
+        "/vehicle_1/vehicle_status": {
+          "count": 1415,
+          "first": 5990.130811579,
+          "last": 6067.866887885
+        },
+        "/simulator/vehicle3/cam": {
+          "count": 39,
+          "first": 5990.134154397,
+          "last": 6066.250409974
+        },
+        "/vehicle_1/camera/image_raw": {
+          "count": 74,
+          "first": 5990.894338782,
+          "last": 6062.706065092,
+          "last_bytes": 691200
+        },
+        "/simulator/vehicle2/cam": {
+          "count": 38,
+          "first": 5991.690898758,
+          "last": 6066.214930608
+        },
+        "/simulator/vehicle2/cpm": {
+          "count": 38,
+          "first": 5991.701928552,
+          "last": 6066.217702948
+        },
+        "/its/cam/v161": {
+          "count": 38,
+          "first": 5993.592375038,
+          "last": 6066.254950014
+        },
+        "/its/cam/v234": {
+          "count": 38,
+          "first": 5993.640522833,
+          "last": 6066.285435555
+        },
+        "/its/cam/v88": {
+          "count": 37,
+          "first": 5994.483049684,
+          "last": 6066.228655933
+        }
+      }
+    },
+    "path": "results/integrated/run-20261104-193341",
+    "csv_rows": 225,
+    "vehicles": {
+      "hero": {
+        "rows": 75,
+        "displacement_m": 4.718836627879975,
+        "path_length_m": 4.718836642242612,
+        "first_time": 0.05,
+        "last_time": 3.75
+      },
+      "hero1": {
+        "rows": 75,
+        "displacement_m": 6.566714414817321,
+        "path_length_m": 6.566714420534435,
+        "first_time": 0.05,
+        "last_time": 3.75
+      },
+      "hero2": {
+        "rows": 75,
+        "displacement_m": 7.876445117994314,
+        "path_length_m": 8.31558289138359,
+        "first_time": 0.05,
+        "last_time": 3.75
+      }
+    },
+    "max_speed_m_s": 3.999959666124778,
+    "max_error_m": 1.9660499219753547e-06,
+    "unique_steps": 75,
+    "unique_carla_frames": 75,
+    "jsonl_counts": {
+      "/carla/hero/perceived_objects": 74,
+      "/simulator/vehicle1/cam": 39,
+      "/vehicle_1/gnss/fix": 74,
+      "/vehicle_1/imu/data": 74,
+      "/vehicle_1/vehicle_status": 1415,
+      "/simulator/vehicle3/cam": 39,
+      "/simulator/vehicle2/cam": 38,
+      "/simulator/vehicle2/cpm": 38,
+      "/its/cam/v161": 38,
+      "/its/cam/v234": 38,
+      "/its/cam/v88": 37
+    },
+    "raw_packet_summary": {
+      "/simulator/vehicle1/cam": {
+        "length_70": 39,
+        "btp40_2001": 39
+      },
+      "/simulator/vehicle3/cam": {
+        "length_85": 39,
+        "btp40_2001": 39
+      },
+      "/simulator/vehicle2/cam": {
+        "length_85": 38,
+        "btp40_2001": 38
+      },
+      "/simulator/vehicle2/cpm": {
+        "length_138": 38,
+        "btp40_2009": 38
+      }
+    },
+    "last_fusion_objects": [
+      {
+        "x": 6.985570386630582,
+        "y": -0.24030087692259464,
+        "z": -1.696125322891798,
+        "vx": 0.45465926164383047,
+        "vy": -0.11271646430240825,
+        "distance": 6.989702292517179,
+        "velocity": 0.46842293445491023,
+        "class": "Car",
+        "class_id": 1,
+        "score": 1.0,
+        "track_id": 0,
+        "hits": 73
+      },
+      {
+        "x": 16.22097761277009,
+        "y": 2.504596265944743,
+        "z": -1.6671955232174096,
+        "vx": 0.6089890930282807,
+        "vy": 0.977588006695425,
+        "distance": 16.413199479972597,
+        "velocity": 1.1517577984377367,
+        "class": "Car",
+        "class_id": 1,
+        "score": 1.0,
+        "track_id": 1,
+        "hits": 51
+      }
+    ],
+    "fusion_object_count_histogram": {
+      "0": 1,
+      "2": 73
+    },
+    "wall_hz_from_jsonl": {
+      "/carla/hero/perceived_objects": 1.0316863725713805,
+      "/simulator/vehicle1/cam": 0.49914624276341885,
+      "/vehicle_1/gnss/fix": 1.0308430226129173,
+      "/vehicle_1/imu/data": 1.0309341310147697,
+      "/vehicle_1/vehicle_status": 18.189752650158542,
+      "/simulator/vehicle3/cam": 0.4992363288490846,
+      "/simulator/vehicle2/cam": 0.49648414184665435,
+      "/simulator/vehicle2/cpm": 0.4965391596599474,
+      "/its/cam/v161": 0.5092029839600454,
+      "/its/cam/v234": 0.5093267871570465,
+      "/its/cam/v88": 0.5017728873188273
+    },
+    "counter_matches_report": {
+      "/carla/hero/perceived_objects": true,
+      "/simulator/vehicle1/cam": true,
+      "/vehicle_1/gnss/fix": true,
+      "/vehicle_1/imu/data": true,
+      "/vehicle_1/vehicle_status": true,
+      "/simulator/vehicle3/cam": true,
+      "/simulator/vehicle2/cam": true,
+      "/simulator/vehicle2/cpm": true,
+      "/its/cam/v161": true,
+      "/its/cam/v234": true,
+      "/its/cam/v88": true
+    },
+    "radio_scalars": [
+      {
+        "file": "results/integrated/run-20261104-193341/omnet-results/General-#0.sca",
+        "line": 1001,
+        "text": "scalar World.rsu[0].middleware.RsuCaService transmission:count 39"
+      },
+      {
+        "file": "results/integrated/run-20261104-193341/omnet-results/General-#0.sca",
+        "line": 1003,
+        "text": "scalar World.rsu[0].middleware.RsuCaService reception:count 116"
+      }
+    ],
+    "file_sha256": {
+      "lidar.ply": "085ac53832feb48ac7e28608d70807678684c241eb812586113a1c7ceb93b3be",
+      "lidar.png": "4c927433ab24855b69c87d24d177be0ba283472dee13f972b9ffacba238a9a3d",
+      "measurements.png": "d63b15c72353b03c93d8ee866516045c17492b0c2a34e81605dbd1c923bbab20",
+      "onboard.png": "d11666cf079a27dfece8370a9b7984dc62e87331920120b318513bd087760f83",
+      "overview.png": "a1cce99963e092b707d23baafa62c0da8f5ae9e0d5bff32c542042f4e543abec",
+      "positions.csv": "daeff39ecc473dc4e79b0127293bcd0b93999b28dbf3aa21e21f856307741c23",
+      "report.json": "220bebc243108616c16c72ba6c870c5d16c72b6d7f743924b99c8a0b818fb8bf",
+      "ros-messages.jsonl": "f953abbf72206c66328d0c34281e2445319e570e6b32750acd979815c24817f1"
+    }
+  },
+  "results/integrated/run-20261105-151425": {
+    "report": {
+      "scenario": "explicit Gyrovia diagnostic derivative",
+      "rsu_count": 1,
+      "vehicles": 3,
+      "samples": 225,
+      "displacement_m": 4.718836627879975,
+      "max_sync_position_error_m": 0.05647250637412071,
+      "max_speed_m_s": 3.999959666124778,
+      "fusion_objects": [
+        {
+          "x": 6.999887035019896,
+          "y": -0.007410057919252422,
+          "z": -1.669439844256455,
+          "vx": 0.4289458322131918,
+          "vy": 0.08912940527445307,
+          "distance": 6.999890957150546,
+          "velocity": 0.438107952287613,
+          "class": "Car",
+          "class_id": 1,
+          "score": 1.0,
+          "track_id": 0,
+          "hits": 74
+        },
+        {
+          "x": 16.036284631313357,
+          "y": 2.6392126688832183,
+          "z": -1.6717356658762041,
+          "vx": 0.41942576133939874,
+          "vy": 1.0060370306456738,
+          "distance": 16.252011207481083,
+          "velocity": 1.0899671904720338,
+          "class": "Car",
+          "class_id": 1,
+          "score": 1.0,
+          "track_id": 1,
+          "hits": 52
+        }
+      ],
+      "wall_seconds": 90.43625661500005,
+      "ros_topics": [
+        [
+          "/carla/hero/perceived_objects",
+          [
+            "std_msgs/msg/String"
+          ]
+        ],
+        [
+          "/its/cam/v161",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/its/cam/v234",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/its/cam/v88",
+          [
+            "etsi_its_cam_msgs/msg/CAM"
+          ]
+        ],
+        [
+          "/parameter_events",
+          [
+            "rcl_interfaces/msg/ParameterEvent"
+          ]
+        ],
+        [
+          "/rosout",
+          [
+            "rcl_interfaces/msg/Log"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle1/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle2/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cam",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/simulator/vehicle3/cpm",
+          [
+            "std_msgs/msg/ByteMultiArray"
+          ]
+        ],
+        [
+          "/vehicle_1/camera/image_raw",
+          [
+            "sensor_msgs/msg/Image"
+          ]
+        ],
+        [
+          "/vehicle_1/gnss/fix",
+          [
+            "sensor_msgs/msg/NavSatFix"
+          ]
+        ],
+        [
+          "/vehicle_1/imu/data",
+          [
+            "sensor_msgs/msg/Imu"
+          ]
+        ],
+        [
+          "/vehicle_1/lidar/points",
+          [
+            "sensor_msgs/msg/PointCloud2"
+          ]
+        ],
+        [
+          "/vehicle_1/odometry",
+          [
+            "nav_msgs/msg/Odometry"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_status",
+          [
+            "geometry_msgs/msg/TwistStamped"
+          ]
+        ],
+        [
+          "/vehicle_1/vehicle_transform",
+          [
+            "geometry_msgs/msg/TransformStamped"
+          ]
+        ]
+      ],
+      "ros_nodes": [
+        "artery_ros2_bridge",
+        "cpm_ros2_bridge",
+        "exfmd_recorder",
+        "vehicle_agent_1"
+      ],
+      "topic_counts": {
+        "/vehicle_1/vehicle_status": {
+          "count": 1605,
+          "first": 546.120907918,
+          "last": 632.525950752
+        },
+        "/carla/hero/perceived_objects": {
+          "count": 74,
+          "first": 546.122555975,
+          "last": 625.87784058
+        },
+        "/vehicle_1/lidar/points": {
+          "count": 74,
+          "first": 546.126363295,
+          "last": 625.862445235,
+          "last_bytes": 5264
+        },
+        "/vehicle_1/gnss/fix": {
+          "count": 74,
+          "first": 546.169469506,
+          "last": 625.88094375
+        },
+        "/vehicle_1/imu/data": {
+          "count": 74,
+          "first": 546.171080291,
+          "last": 625.882915518
+        },
+        "/simulator/vehicle1/cam": {
+          "count": 39,
+          "first": 546.475265693,
+          "last": 630.965134404
+        },
+        "/simulator/vehicle3/cam": {
+          "count": 39,
+          "first": 546.513552212,
+          "last": 630.996713016
+        },
+        "/its/cam/v161": {
+          "count": 39,
+          "first": 546.865683967,
+          "last": 631.000846195
+        },
+        "/its/cam/v234": {
+          "count": 39,
+          "first": 546.956609612,
+          "last": 631.031099324
+        },
+        "/vehicle_1/camera/image_raw": {
+          "count": 74,
+          "first": 554.156984372,
+          "last": 627.758077444,
+          "last_bytes": 691200
+        },
+        "/simulator/vehicle2/cam": {
+          "count": 38,
+          "first": 555.36376431,
+          "last": 630.961750404
+        },
+        "/simulator/vehicle2/cpm": {
+          "count": 38,
+          "first": 555.396043432,
+          "last": 630.963470572
+        },
+        "/its/cam/v88": {
+          "count": 37,
+          "first": 558.731468932,
+          "last": 630.971884911
+        }
+      }
+    },
+    "path": "results/integrated/run-20261105-151425",
+    "csv_rows": 225,
+    "vehicles": {
+      "hero": {
+        "rows": 75,
+        "displacement_m": 4.718836627879975,
+        "path_length_m": 4.718836642242612,
+        "first_time": 0.05,
+        "last_time": 3.75
+      },
+      "hero1": {
+        "rows": 75,
+        "displacement_m": 6.566714414817321,
+        "path_length_m": 6.5667144204632395,
+        "first_time": 0.05,
+        "last_time": 3.75
+      },
+      "hero2": {
+        "rows": 75,
+        "displacement_m": 7.876445117994314,
+        "path_length_m": 8.31558289138359,
+        "first_time": 0.05,
+        "last_time": 3.75
+      }
+    },
+    "max_speed_m_s": 3.999959666124778,
+    "max_error_m": 0.05647250637412071,
+    "unique_steps": 75,
+    "unique_carla_frames": 75,
+    "jsonl_counts": {
+      "/vehicle_1/vehicle_status": 1605,
+      "/carla/hero/perceived_objects": 74,
+      "/vehicle_1/gnss/fix": 74,
+      "/vehicle_1/imu/data": 74,
+      "/simulator/vehicle1/cam": 39,
+      "/simulator/vehicle3/cam": 39,
+      "/its/cam/v161": 39,
+      "/its/cam/v234": 39,
+      "/simulator/vehicle2/cam": 38,
+      "/simulator/vehicle2/cpm": 38,
+      "/its/cam/v88": 37
+    },
+    "raw_packet_summary": {
+      "/simulator/vehicle1/cam": {
+        "length_70": 39,
+        "btp40_2001": 39
+      },
+      "/simulator/vehicle3/cam": {
+        "length_85": 39,
+        "btp40_2001": 39
+      },
+      "/simulator/vehicle2/cam": {
+        "length_85": 38,
+        "btp40_2001": 38
+      },
+      "/simulator/vehicle2/cpm": {
+        "length_138": 38,
+        "btp40_2009": 38
+      }
+    },
+    "last_fusion_objects": [
+      {
+        "x": 6.985579343161274,
+        "y": -0.2403003271271893,
+        "z": -1.6961282824388573,
+        "vx": 0.45470764130027325,
+        "vy": -0.11271349452384768,
+        "distance": 6.989711224851778,
+        "velocity": 0.46846917817999023,
+        "class": "Car",
+        "class_id": 1,
+        "score": 1.0,
+        "track_id": 0,
+        "hits": 73
+      },
+      {
+        "x": 16.22097761277009,
+        "y": 2.504596265944743,
+        "z": -1.6671955232174096,
+        "vx": 0.6089890930282807,
+        "vy": 0.977588006695425,
+        "distance": 16.413199479972597,
+        "velocity": 1.1517577984377367,
+        "class": "Car",
+        "class_id": 1,
+        "score": 1.0,
+        "track_id": 1,
+        "hits": 51
+      }
+    ],
+    "fusion_object_count_histogram": {
+      "0": 1,
+      "2": 73
+    },
+    "wall_hz_from_jsonl": {
+      "/vehicle_1/vehicle_status": 18.56373132158014,
+      "/carla/hero/perceived_objects": 0.915299849552834,
+      "/vehicle_1/gnss/fix": 0.9158029090836296,
+      "/vehicle_1/imu/data": 0.9157987617787702,
+      "/simulator/vehicle1/cam": 0.449758066614828,
+      "/simulator/vehicle3/cam": 0.4497937771073649,
+      "/its/cam/v161": 0.4516542072745143,
+      "/its/cam/v234": 0.4519801443954076,
+      "/simulator/vehicle2/cam": 0.4894310273555895,
+      "/simulator/vehicle2/cpm": 0.48962894993701417,
+      "/its/cam/v88": 0.49833600086778385
+    },
+    "counter_matches_report": {
+      "/vehicle_1/vehicle_status": true,
+      "/carla/hero/perceived_objects": true,
+      "/vehicle_1/gnss/fix": true,
+      "/vehicle_1/imu/data": true,
+      "/simulator/vehicle1/cam": true,
+      "/simulator/vehicle3/cam": true,
+      "/its/cam/v161": true,
+      "/its/cam/v234": true,
+      "/simulator/vehicle2/cam": true,
+      "/simulator/vehicle2/cpm": true,
+      "/its/cam/v88": true
+    },
+    "radio_scalars": [
+      {
+        "file": "results/integrated/run-20261105-151425/omnet-results/General-#0.sca",
+        "line": 1001,
+        "text": "scalar World.rsu[0].middleware.RsuCaService transmission:count 39"
+      },
+      {
+        "file": "results/integrated/run-20261105-151425/omnet-results/General-#0.sca",
+        "line": 1003,
+        "text": "scalar World.rsu[0].middleware.RsuCaService reception:count 116"
+      }
+    ],
+    "file_sha256": {
+      "lidar.ply": "085ac53832feb48ac7e28608d70807678684c241eb812586113a1c7ceb93b3be",
+      "lidar.png": "4c927433ab24855b69c87d24d177be0ba283472dee13f972b9ffacba238a9a3d",
+      "measurements.png": "5fe28edf6ad01bb19b84300c84a0b36663137f4836e94f51b71d3d515c6f3620",
+      "onboard.png": "4f6e1584c246d181edbdef17795660ce283445abeadca48ef317dee16f0e61c2",
+      "overview.png": "3a3319e67de863a25832c2fdd61edee1403c5052cbc9e34c39434261d07e9e26",
+      "positions.csv": "ef64dbb52ae2272bacca90876b050af6377942288881ac641bf6f5f0eee398fd",
+      "report.json": "e0cc34990d5ab1e90f396c04379a693b60e9fc202e183ab9166b23cd6b145342",
+      "ros-messages.jsonl": "20bbd05f11a8a939b54145af85f4a1c66e0f2f6bca00ac0d8ece458502f0181e"
+    }
+  }
+}

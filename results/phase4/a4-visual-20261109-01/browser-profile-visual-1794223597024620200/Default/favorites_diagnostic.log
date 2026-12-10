@@ -1,0 +1,22 @@
+2026-11-09 11:26:37.625: [INFO] CurrentProfilePath: D:\ExFMD-CP\results\phase4\a4-visual-20261109-01\browser-profile-visual-1794223597024620200\Default
+2026-11-09 11:26:37.625: [INFO] Profiles total count: 1
+2026-11-09 11:26:37.625: [INFO] Profile: name=Profil 1 path=D:\ExFMD-CP\results\phase4\a4-visual-20261109-01\browser-profile-visual-1794223597024620200\Default lastActive=null
+2026-11-09 11:26:37.625: [INFO] LastUsedProfileDir: D:\ExFMD-CP\results\phase4\a4-visual-20261109-01\browser-profile-visual-1794223597024620200\Default
+2026-11-09 11:26:37.625: [INFO] VisibilityChanged: 0
+2026-11-09 11:26:37.650: [INFO] OnDoneLoading sync enabled: 0
+2026-11-09 11:26:37.650: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-09 11:26:37.650: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-09 11:26:37.650: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-09 11:26:39.091: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-09 11:26:39.737: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-09 11:26:39.739: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-09 11:26:39.740: [INFO] Primary account changed.
+2026-11-09 11:26:39.740: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-11-09 11:26:39.746: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-09 11:26:39.805: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-09 11:26:46.626: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-09 11:26:47.474: [INFO] Sync initialization duration: 7613ms
+2026-11-09 11:26:54.993: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-09 11:26:54.994: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-09 11:26:54.994: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-09 11:28:17.607: [INFO] BookmarksSnapshot Shutdown total=3 bar=2 other=0 mobile=0 showBar=0 showBarNTP=1

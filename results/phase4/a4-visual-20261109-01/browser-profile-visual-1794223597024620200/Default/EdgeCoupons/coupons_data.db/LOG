@@ -1,0 +1,5 @@
+2026/11/09-12:26:43.575 b398 Creating DB D:\ExFMD-CP\results\phase4\a4-visual-20261109-01\browser-profile-visual-1794223597024620200\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/11/09-12:26:44.990 b398 Reusing MANIFEST D:\ExFMD-CP\results\phase4\a4-visual-20261109-01\browser-profile-visual-1794223597024620200\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/11/09-12:27:01.842 5bdc Level-0 table #5: started
+2026/11/09-12:27:01.932 5bdc Level-0 table #5: 683284 bytes OK
+2026/11/09-12:27:02.022 5bdc Delete type=0 #3

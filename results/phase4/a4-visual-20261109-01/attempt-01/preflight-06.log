@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/repo/scripts/cpm/live_probe.py", line 7, in <module>
+    world=client.get_world()
+RuntimeError: time-out of 10000ms while waiting for the simulator, make sure the simulator is ready and connected to exfmd-carla:2000

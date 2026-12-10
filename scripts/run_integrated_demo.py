@@ -16,6 +16,10 @@ from run_synchronization import SimulationSynchronization
 from carla_multi_agent.vehicle_agent import VehicleAgent
 from carla_multi_agent.perception_contract import FrameAlignedWriter
 out=pathlib.Path(os.environ.get('EXFMD_OUTPUT_DIR',str(pathlib.Path('/repo/results/integrated')/os.environ.get('EXFMD_RUN','demo-002')))); out.mkdir(parents=True,exist_ok=True)
+visual=None
+if os.environ.get('EXFMD_VISUAL')=='1':
+    from visual_capture import VisualCapture
+    visual=VisualCapture(out)
 (out/'running.json').write_text(json.dumps({'pid':__import__('os').getpid(),'started_utc':__import__('datetime').datetime.now(__import__('datetime').timezone.utc).isoformat()}))
 def load(name,path):
     spec=importlib.util.spec_from_file_location(name,path); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
@@ -56,7 +60,7 @@ rec=Recorder()
 for n in [cam,cpm,rec]:executor.add_node(n)
 thread=threading.Thread(target=executor.spin,daemon=True); thread.start()
 c=carla.Client('exfmd-carla',2000);c.set_timeout(60);w=c.get_world();original=w.get_settings()
-rows=[];agent=None;sync=None;sumo=None;extras=[];report={'scenario':'explicit Gyrovia diagnostic derivative','rsu_count':1};start=time.monotonic()
+rows=[];agent=None;sync=None;sumo=None;extras=[];overview=None;report={'scenario':'explicit Gyrovia diagnostic derivative','rsu_count':1};start=time.monotonic()
 def stop(signum,frame):raise KeyboardInterrupt('Stop requested')
 signal.signal(signal.SIGTERM,stop)
 try:
@@ -64,34 +68,59 @@ try:
     sumo=SumoSimulation(str(out/'gyrovia.sumocfg'),0.05,'127.0.0.1',8813,False,2)
     cs=CarlaSimulation('exfmd-carla',2000,0.05);cs.client.set_timeout(60);sync=SimulationSynchronization(sumo,cs)
     cfg=yaml.safe_load(pathlib.Path('/repo/cosimulation/configs/gyrovia.yaml').read_text(encoding='utf-8-sig'))
-    for i in range(75):
+    weather=w.get_weather()
+    report.update({'carla_map':w.get_map().name,'carla_version':c.get_server_version(),
+                   'weather':{key:getattr(weather,key) for key in
+                              ('cloudiness','precipitation','precipitation_deposits','wind_intensity',
+                               'sun_azimuth_angle','sun_altitude_angle','fog_density','wetness')},
+                   'sumo_version':traci.getVersion()[1],'step_length_s':0.05})
+    for i in range(int(os.environ.get('EXFMD_STEPS','75'))):
         sync.tick()
         frame_snapshot=w.get_snapshot()
         rec.perception_writer.register(frame_snapshot.frame,traci.simulation.getTime())
         with (out/'frame-times.jsonl').open('a') as timing:
             timing.write(json.dumps({'frame_id':frame_snapshot.frame,'carla_time_s':frame_snapshot.timestamp.elapsed_seconds,'sumo_time_s':traci.simulation.getTime()})+'\n')
+        visual_actors=[]
         for sid,cid in sync.sumo2carla_ids.items():
             v=w.get_actor(cid)
             if agent is None and sid=='hero':
                 v.attributes.get('role_name');agent=VehicleAgent(v,0,w,cfg);executor.add_node(agent)
                 def save_rgb(image):
+                    if visual:visual.camera('onboard',image)
                     if not (out/'onboard.png').exists():image.save_to_disk(str(out/'onboard.png'))
                 b=w.get_blueprint_library().find('sensor.camera.rgb');b.set_attribute('image_size_x','640');b.set_attribute('image_size_y','360');b.set_attribute('sensor_tick','0.5')
+                if visual:
+                    b.set_attribute('image_size_x','960');b.set_attribute('image_size_y','540');b.set_attribute('sensor_tick','0.1');b.set_attribute('fov','75')
                 camera=w.spawn_actor(b,carla.Transform(carla.Location(x=1.5,z=2.0)),attach_to=v);camera.listen(save_rgb);extras.append(camera)
                 loc=v.get_location(); b2=w.get_blueprint_library().find('sensor.camera.rgb');b2.set_attribute('image_size_x','640');b2.set_attribute('image_size_y','360');b2.set_attribute('sensor_tick','0.5')
+                if visual:
+                    b2.set_attribute('image_size_x','960');b2.set_attribute('image_size_y','540');b2.set_attribute('sensor_tick','0.1');b2.set_attribute('fov','75')
                 overview=w.spawn_actor(b2,carla.Transform(carla.Location(x=loc.x,y=loc.y,z=25),carla.Rotation(pitch=-90)))
-                overview.listen(lambda image:image.save_to_disk(str(out/'overview.png')) if not (out/'overview.png').exists() else None);extras.append(overview)
+                def save_overview(image):
+                    if visual:visual.camera('overview',image)
+                    if not (out/'overview.png').exists():image.save_to_disk(str(out/'overview.png'))
+                overview.listen(save_overview);extras.append(overview)
                 b3=w.get_blueprint_library().find('sensor.lidar.ray_cast');b3.set_attribute('channels','16');b3.set_attribute('points_per_second','16000');b3.set_attribute('sensor_tick','0.5')
                 lidar=w.spawn_actor(b3,carla.Transform(carla.Location(z=2.5)),attach_to=v)
                 lidar.listen(lambda d:d.save_to_disk(str(out/'lidar.ply')) if not (out/'lidar.ply').exists() else None);extras.append(lidar)
             pos=v.get_location();sa=sumo.get_actor(sid);expected=BridgeHelper.get_carla_transform(sa.transform,sa.extent)
             speed=traci.vehicle.getSpeed(sid);heading=math.radians(v.get_transform().rotation.yaw)
+            if visual:visual_actors.append((sid,v,speed))
             gps=w.get_map().transform_to_geolocation(pos)
             if sid=='hero' and agent:
                 agent.update_state(v.get_transform(),carla.Vector3D(x=speed*math.cos(heading),y=speed*math.sin(heading)),v.get_angular_velocity(),v.get_control())
             idx={'hero':0,'hero1':1,'hero2':2}[sid]
             pathlib.Path('/dev/shm/agent_'+str(idx)).write_bytes(struct.pack('7d',gps.latitude,gps.longitude,(90+v.get_transform().rotation.yaw)%360,speed,0.,0.,w.get_snapshot().timestamp.elapsed_seconds))
             rows.append([i,w.get_snapshot().frame,traci.simulation.getTime(),sid,pos.x,pos.y,pos.z,speed,pos.distance(expected.location)])
+        if visual:
+            visual.state(frame_snapshot.frame,frame_snapshot.timestamp.elapsed_seconds,traci.simulation.getTime(),visual_actors)
+            if overview and visual_actors:
+                center=carla.Location(x=sum(v.get_location().x for _,v,_ in visual_actors)/len(visual_actors),
+                    y=sum(v.get_location().y for _,v,_ in visual_actors)/len(visual_actors),z=25)
+                pose=carla.Transform(center,carla.Rotation(pitch=-70,yaw=90))
+                # Offset gives a perspective view of the real rendered vehicles.
+                pose.location.y-=8
+                overview.set_transform(pose);w.get_spectator().set_transform(pose)
         if i%10==0:print('step',i,'vehicles',len(sync.sumo2carla_ids),flush=True)
     time.sleep(1)
     report.update({'vehicles':len({r[3] for r in rows}),'samples':len(rows),'displacement_m':math.hypot([r for r in rows if r[3]=='hero'][-1][4]-[r for r in rows if r[3]=='hero'][0][4],[r for r in rows if r[3]=='hero'][-1][5]-[r for r in rows if r[3]=='hero'][0][5]),'max_sync_position_error_m':max(r[8] for r in rows),'max_speed_m_s':max(r[7] for r in rows),'fusion_objects':agent._semantic_det.detect(),'wall_seconds':time.monotonic()-start})
@@ -106,6 +135,7 @@ finally:
     for s in extras:
         try:s.stop();s.destroy()
         except Exception:pass
+    if visual:visual.finish()
     if sync:sync.close()
     elif sumo:sumo.close()
     w.apply_settings(original);c.get_trafficmanager().set_synchronous_mode(False)

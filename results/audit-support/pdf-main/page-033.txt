@@ -1,0 +1,16 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.5: Diagramme de séquence : génération CPM par la RSU.
+La diérence tien t à la géométrie de la p erception. Placée en hauteur sur un supp ort
+xe, la RSU surplom b e la scène et b énécie d'un c hamp de vision dégagé sur l'ensem ble de
+la zone couv erte. Elle ne subit ni les o ccultations dues au mouv emen t propre du p orteur,
+ni les v ariations de densité de p oin ts liées aux c hangemen ts de cap. La p osition élev ée de
+la RSU p eut lui pro curer un c hamp de vision plus dégagé et une zone de couv erture plus
+étendue que celle du v éhicule héros. Cette conguration est particulièremen t adaptée à
+l'étude des ob jets masqués ou des situations dans lesquelles la p erception em barquée est
+limitée par les o cclusions.
+3.2 Mise en ÷uvre des comp osan ts
+Cette section détaille l'implémen tation de c haque comp osan t du framew ork ExFMD-CP ,
+dans l'ordre où ils on t été mis en place : l'en vironnemen t de sim ulation d'ab ord, puis
+la co-sim ulation, la p erception, la comm unication V2X, l'in tégration du v éhicule réel et
+enn la détection.
+25

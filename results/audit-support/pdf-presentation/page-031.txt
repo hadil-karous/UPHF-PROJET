@@ -1,0 +1,7 @@
+Objectif initial Réalisé
+Co-simulation V2X haute fidélité
+Perception collective conforme ETSI
+Interaction avec un véhicule réel
+Détection d'attaques CPM
+ReproductibilitéRésultats
+31

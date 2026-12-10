@@ -1,0 +1,132 @@
+CPM ::= {
+    header: ItsPduHeader ::= {
+        protocolVersion: 2
+        messageID: 14
+        stationID: 88
+    }
+    cpm: CollectivePerceptionMessage ::= {
+        generationDeltaTime: 57662
+        cpmParameters: CpmParameters ::= {
+            managementContainer: CpmManagementContainer ::= {
+                stationType: 0
+                referencePosition: ReferencePosition ::= {
+                    latitude: 503184048
+                    longitude: 35104246
+                    positionConfidenceEllipse: PosConfidenceEllipse ::= {
+                        semiMajorConfidence: 4095
+                        semiMinorConfidence: 4095
+                        semiMajorOrientation: 3601
+                    }
+                    altitude: Altitude ::= {
+                        altitudeValue: 800001
+                        altitudeConfidence: 15 (unavailable)
+                    }
+                }
+            }
+            stationDataContainer: OriginatingVehicleContainer ::= {
+                heading: Heading ::= {
+                    headingValue: 3601
+                    headingConfidence: 127
+                }
+                speed: Speed ::= {
+                    speedValue: 16383
+                    speedConfidence: 127
+                }
+                vehicleOrientationAngle: WGS84Angle ::= {
+                    value: 3432
+                    confidence: 127
+                }
+                driveDirection: 0 (forward)
+            }
+            perceivedObjectContainer: PerceivedObjectContainer ::= {
+                PerceivedObject ::= {
+                    objectID: 1
+                    timeOfMeasurement: 0
+                    objectConfidence: 0
+                    xDistance: ObjectDistanceWithConfidence ::= {
+                        value: 623
+                        confidence: 102
+                    }
+                    yDistance: ObjectDistanceWithConfidence ::= {
+                        value: -22
+                        confidence: 102
+                    }
+                    zDistance: ObjectDistanceWithConfidence ::= {
+                        value: -165
+                        confidence: 102
+                    }
+                    xSpeed: SpeedExtended ::= {
+                        value: 34
+                        confidence: 127
+                    }
+                    ySpeed: SpeedExtended ::= {
+                        value: 0
+                        confidence: 127
+                    }
+                    xAcceleration: LongitudinalAcceleration ::= {
+                        longitudinalAccelerationValue: 0
+                        longitudinalAccelerationConfidence: 102
+                    }
+                    yAcceleration: LateralAcceleration ::= {
+                        lateralAccelerationValue: 0
+                        lateralAccelerationConfidence: 102
+                    }
+                    objectRefPoint: 0
+                    classification: ObjectClassDescription ::= {
+                        ObjectClass ::= {
+                            confidence: 101
+                            class: VehicleSubclass ::= {
+                                type: 3
+                                confidence: 101
+                            }
+                        }
+                    }
+                }
+                PerceivedObject ::= {
+                    objectID: 2
+                    timeOfMeasurement: 0
+                    objectConfidence: 0
+                    xDistance: ObjectDistanceWithConfidence ::= {
+                        value: 1528
+                        confidence: 102
+                    }
+                    yDistance: ObjectDistanceWithConfidence ::= {
+                        value: 82
+                        confidence: 102
+                    }
+                    zDistance: ObjectDistanceWithConfidence ::= {
+                        value: -171
+                        confidence: 102
+                    }
+                    xSpeed: SpeedExtended ::= {
+                        value: 87
+                        confidence: 127
+                    }
+                    ySpeed: SpeedExtended ::= {
+                        value: 0
+                        confidence: 127
+                    }
+                    xAcceleration: LongitudinalAcceleration ::= {
+                        longitudinalAccelerationValue: 0
+                        longitudinalAccelerationConfidence: 102
+                    }
+                    yAcceleration: LateralAcceleration ::= {
+                        lateralAccelerationValue: 0
+                        lateralAccelerationConfidence: 102
+                    }
+                    objectRefPoint: 0
+                    classification: ObjectClassDescription ::= {
+                        ObjectClass ::= {
+                            confidence: 101
+                            class: VehicleSubclass ::= {
+                                type: 3
+                                confidence: 101
+                            }
+                        }
+                    }
+                }
+            }
+            numberOfPerceivedObjects: 2
+        }
+    }
+}

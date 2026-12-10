@@ -1,0 +1,22 @@
+{
+  "exit_code": 0,
+  "transmitted": 10,
+  "receiver_count": 2,
+  "stages": {
+    "receive": 20,
+    "decode": 20,
+    "convert": 20,
+    "control": 20,
+    "non_evaluable": 20
+  },
+  "technical_errors": [],
+  "rejected_conversions": [],
+  "evaluated_speed_checks": 36,
+  "messages_non_evaluable": 2,
+  "anomalies": 0.0,
+  "input_payloads_exact": true,
+  "local_attacker_logged": false,
+  "alert_files": 0,
+  "patched_f2md_loaded": true,
+  "original_f2md_loaded": false
+}

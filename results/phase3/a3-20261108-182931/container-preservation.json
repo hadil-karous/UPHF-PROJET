@@ -1,0 +1,56 @@
+[
+    {
+        "name":  "exfmd-cpm-a1",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "exfmd-carla",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "exfmd-ros",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "exfmd-artery",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "pgadmin_ingestion",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "postgres_db_ingestion",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "redis-redis-1",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "rabbit-rabbitmq-1",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    },
+    {
+        "name":  "minio-minio-1",
+        "id_unchanged":  true,
+        "state_unchanged":  true,
+        "image_unchanged":  true
+    }
+]

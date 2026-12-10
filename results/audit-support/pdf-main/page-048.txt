@@ -1,0 +1,20 @@
+Chapter 4. V alidation exp érimen tale et résultats
+du .xodr enric hi a été correctemen t in terprétée par CARLA. Les 104 p oin ts de spa wn
+son t répartis sur les diéren tes zones de la piste, p ermettan t de placer les v éhicules à des
+p ositions v ariées en début de sim ulation.
+Figure 4.4: Comparaison en tre la piste Gyro via réelle à gauc he et sa reconstruction dans
+CARLA à droite.
+La comparaison en tre la piste réelle et sa reconstruction dans CARLA mon tre une
+cohérence géométrique qualitativ e satisfaisan te p our les b esoins de la co-sim ulation. Le
+tracé général, les virages et les zones droites son t correctemen t repro duits. Les diérences
+visuelles observ ées, notammen t sur les textures et la v égétation en vironnan te, son t inhéren tes
+au pro cessus de reconstruction automatique depuis les données OSM et ne remetten t pas
+en cause l'utilisation de la carte p our les scénarios de mobilité et de comm unication
+étudiés.
+4.2.3 V alidation du géoréférencemen t
+Figure 4.5: V alidation de la géoréférence : p oin t v ert dans CARLA (gauc he) et p osition
+corresp ondan te sur Op enStreetMap (droite)
+La gure 4.5 v alide la cohérence en tre le rep ère cartésien de CARLA et les co ordonnées
+géographiques réelles. Un p oin t de référence p ositionné dans la scène CARLA est con v erti
+en co ordonnées W GS84 via la pro jection lo calemen t plane de la carte, puis lo calisé sur
+40

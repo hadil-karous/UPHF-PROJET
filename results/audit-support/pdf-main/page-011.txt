@@ -1,0 +1,31 @@
+Chapter 1. Con texte et Dénition du Pro jet
+1.1.2 L'Institut d'Électronique, de Micro électronique et de Nanotec hnologie
+(IEMN)
+L'IEMN est une unité mixte de rec herc he asso ciée au CNRS (UMR 8520) et à plusieurs
+univ ersités, don t l'Univ ersité P olytec hnique Hauts-de-F rance (UPHF). Il s'agit d'un cen tre
+de rec herc he ma jeur dans le domaine des micro- et nanotec hnologies, couvran t un large
+sp ectre scien tique allan t des nanosciences à l'instrumen tation.
+L'IEMN vise à fa v oriser la collab oration en tre c herc heurs de cultures et disciplines
+diéren tes, en assuran t une con tin uité de connaissances allan t des problématiques fondamen tales
+aux applications pratiques. Près de 500 p ersonnes, don t une cen taine de c herc heurs
+in ternationaux, tra v aillen t sur les diéren ts sites de l'IEMN situés à Villeneuv e-d'Ascq,
+Lille et V alenciennes.
+Le site de V alenciennes, sur le Campus Mon t Houy , disp ose de plusieurs plateformes
+exp érimen tales, telles que :
+ une plateforme de réalisation de capteurs par tec hnique de rep ort et pulv érisation
+catho dique ;
+ une plateforme de caractérisation in terférométrique ;
+ de nom breux mo y ens exp érimen taux p our la rec herc he appliquée.
+Les activités de rec herc he à V alenciennes son t organisées en trois group es et une équip e
+de rec herc he, traitan t notammen t :
+ des comm unications n umériques ;
+ des matériaux et acoustiques p our les micro- et nanosystèmes in tégrés ;
+ des systèmes acousto-optiques et optroniques ;
+ des in teractions des ondes ultrasonores a v ec la matière.
+Figure 1.2: Site de V alenciennes de l'Institut d'Électronique, de Micro électronique et de
+Nanotec hnologie.
+1.1.3 Le group e COMNUM
+Le stage s'est déroulé au sein du group e de rec herc he COMNUM (Comm unications Numériques)
+de l'IEMN, sous la sup ervision de M. Marw ane A y aida. Le group e COMNUM est sp écialisé
+dans les tec hniques de traitemen t du signal appliquées aux systèmes de comm unications
+3

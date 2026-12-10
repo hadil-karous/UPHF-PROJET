@@ -1,0 +1,8 @@
+{
+  "scripts/cpm/calibration_analyze.py": "67e342106bad414bf13da482b06305ad2a1bda8a0b8530984aa5b2ab049c502f",
+  "scripts/cpm/calibration_preserve.py": "b1cfa61f5c1eef101537a54547543ba2f443b703e23f7ace5c115f8c08326689",
+  "scripts/cpm/calibration_summary.py": "8d1837ccef0f90bf50ba462e4339b5ac7e7d579a7cef8f910d8c6605a17bd9c5",
+  "scripts/cpm/calibration_sweep.py": "a81d7dc0647fcea0c0241f44654148d45ea3526105f5282c24c65be8809a3dfa",
+  "scripts/cpm/run-calibration-validation.ps1": "19e6f9a5ddf323363e5280701cd4b5772deb532cce3f10515836f132cc458d38",
+  "tests/cpm/test_calibration.cpp": "a2a0dd3dcec1262cf24062d0e5160a4a0c24ee08c3c8f0bfbd17ab4246ff5c54"
+}

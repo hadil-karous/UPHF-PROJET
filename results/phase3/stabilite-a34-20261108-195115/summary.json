@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "production_source_unchanged": {
+    "cosimulation/carla_multi_agent/fusion_detector.py": true,
+    "cosimulation/carla_multi_agent/estimation_quality.py": true,
+    "cosimulation/carla_multi_agent/perception_contract.py": true
+  },
+  "f2md_sources_unchanged": true,
+  "python_tests": {
+    "passed": true,
+    "tests": 28,
+    "failures": 0,
+    "errors": 0
+  },
+  "settings_compared": 16,
+  "map_validation": {
+    "offline_only": true,
+    "map_source": "/repo/map-uphf/uphf_piste_aligned.xodr",
+    "map_sha256": "7ed794d644bb71f2a2a28d1e5d2810e9cfaefc3e486a72b4743f857f8a7f8411",
+    "samples_checked": 370,
+    "max_errors": {
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "altitude": 0.0
+    },
+    "matches_archived_projection": true
+  },
+  "baseline_exact_cpm": 38,
+  "experimental_valid_cpm": 38,
+  "experimental_changed_cpm": 37,
+  "production_promoted": false,
+  "geometric_point_changed": false,
+  "new_sensor_simulation_run": false,
+  "f2md_thresholds_or_controls_changed": false
+}

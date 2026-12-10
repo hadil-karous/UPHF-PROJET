@@ -1,0 +1,5 @@
+Résultat Gyrovia
+938
+waypoints220
+routes de navigationRepère GPS
+WGS8413

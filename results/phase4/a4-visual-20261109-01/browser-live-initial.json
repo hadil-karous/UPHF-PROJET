@@ -1,0 +1,45 @@
+{
+  "live_camera_advances": true,
+  "before": {
+    "mode": "live",
+    "frame": "146",
+    "pixels": 960,
+    "camera_frames": 6,
+    "metrics": {
+      "vehicles": 3,
+      "fusion_frames": 8,
+      "cpm_tx": 4,
+      "ros_cpm_copies": 4,
+      "radio_rx": 6,
+      "decoded": 6,
+      "controlled": 6,
+      "conversion_rejections": 0,
+      "technical_errors": 0,
+      "non_evaluable_checks": 40
+    },
+    "errors": "",
+    "overflow": false
+  },
+  "after": {
+    "mode": "live",
+    "frame": "150",
+    "pixels": 960,
+    "camera_frames": 10,
+    "metrics": {
+      "vehicles": 3,
+      "fusion_frames": 12,
+      "cpm_tx": 6,
+      "ros_cpm_copies": 6,
+      "radio_rx": 8,
+      "decoded": 8,
+      "controlled": 8,
+      "conversion_rejections": 0,
+      "technical_errors": 0,
+      "non_evaluable_checks": 44
+    },
+    "errors": "",
+    "overflow": false
+  },
+  "passed": true,
+  "runtime_errors": []
+}

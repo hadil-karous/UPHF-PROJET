@@ -1,0 +1,35 @@
+ M artery-services/F2MD/F2MD_CPService.cc
+ M artery-services/F2MD/mdFiles/mdChecks/CpmChecks.cc
+ M artery-services/cpm/R2ToLegacy.h
+ M results/current-run.txt
+ M results/dashboard/server.pid
+ M results/integrated/demo-002/measurements.svg
+ M results/integrated/demo-003/measurements.svg
+ M results/integrated/run-20261104-193341/measurements.svg
+?? artery-services/F2MD/A3ReplayService.cc
+?? artery-services/F2MD/A3ReplayService.ned
+?? artery-services/F2MD/F2MD_CPFacility.cc
+?? artery-services/F2MD/F2MD_CPService.h
+?? artery-services/cpm/R2Temporal.h
+?? artery-services/cpm/TemporalPlausibility.h
+?? results/RAPPORT_AUDIT_PEDAGOGIQUE_COMPLET.md
+?? results/audit-support/
+?? results/dashboard/server-20261105-150558-error.log
+?? results/dashboard/server-20261105-150558.log
+?? results/integrated/run-20261105-151425/
+?? results/phase1/
+?? results/phase3/
+?? scripts/cpm/a3_build.py
+?? scripts/cpm/a3_finalize.py
+?? scripts/cpm/a3_native.py
+?? scripts/cpm/a3_preserve.py
+?? scripts/cpm/a3_recorded.py
+?? scripts/cpm/a3_verify_native.py
+?? scripts/cpm/calibration_analyze.py
+?? scripts/cpm/calibration_preserve.py
+?? scripts/cpm/calibration_summary.py
+?? scripts/cpm/calibration_sweep.py
+?? scripts/cpm/run-a3-validation.ps1
+?? scripts/cpm/run-calibration-validation.ps1
+?? tests/cpm/test_a3.cpp
+?? tests/cpm/test_calibration.cpp

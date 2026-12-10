@@ -1,0 +1,11 @@
+test_core_archive_allows_only_verified_line_endings (test_a4_data.A4DataTests) ... ok
+test_partial_tail_is_ignored_but_bad_record_is_not (test_a4_data.A4DataTests) ... ok
+test_ros_copies_do_not_count_as_native_rx (test_a4_data.A4DataTests) ... ok
+test_watch_becomes_replay_at_end (test_a4_data.A4DataTests) ... ok
+test_absent_rgb_is_not_a_fabricated_video (test_visual_data.VisualDataTests) ... ok
+test_camera_frame_and_actor_ids_are_kept (test_visual_data.VisualDataTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.033s
+
+OK

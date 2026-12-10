@@ -1,0 +1,6 @@
+Modèle sortie 3D Vitesse Mémoire GPU Pré-entrainé
+PointNet++ <5 Hz Faible
+VoxelNet ~4 Hz élevée Limité
+CenterPoint ~10 Hz moyenne
+PointPillars 62 Hz Faible Oui (KITTI)Modèles de détection
+17

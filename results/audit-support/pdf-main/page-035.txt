@@ -1,0 +1,44 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Le couplage en tre CARLA et SUMO est de t yp e lo ck-step : à c haque tic k CARLA, les
+p ositions des v éhicules son t mises à jour dans SUMO a v an t que le pas suiv an t ne démarre.
+Le déclenc hemen t v ers Artery est év énemen tiel, au momen t où les règles de génération
+ETSI son t satisfaites.
+P on t de mobilité CARLA v ers SUMO
+Sans in terv en tion, les n÷uds réseau d'Artery hériten t de la mobilité SUMO : ils suiv en t les
+tra jectoires dénies dans le c hier de routes, indép endammen t des p ositions des v éhicules
+dans CARLA. Les deux géométries div ergen t dès que les v éhicules CARLA s'écarten t de
+leurs routes SUMO nominales, ce qui fausse les distances radio calculées par le mo dèle de
+propagation.
+P our corriger cela, CarlaCaService p ousse la p osition CARLA de c haque v éhicule
+v ers SUMO à c haque tic k, via l'app el T raCI moveToXY a v ec le paramètre keepRoute=2 .
+Ce paramètre force SUMO à accepter la p osition imp osée sans con traindre le v éhicule à
+rester sur une v oie déclarée, ce qui est indisp ensable p our les v éhicules qui circulen t hors
+réseau ou don t la tra jectoire ne corresp ond pas exactemen t au graphe routier.
+La v alidation de ce p on t rep ose sur un test de p ortée : sans le p on t, un v éhicule qui
+s'éloigne de son p oin t de départ SUMO nit par décro c her du réseau (la station disparaît
+des réceptions), indép endammen t de sa p osition réelle dans CARLA. A v ec le p on t actif, la
+con tin uité des réceptions suit dèlemen t la distance géométrique réelle en tre les v éhicules.
+Mécanismes d'éc hange in ter-pro cessus
+Deux mécanismes co existen t, c hoisis selon le prol de c haque ux.
+La mémoire partagée ( /dev/shm ) est utilisée p our les ux à haute fréquence en tre
+CARLA et Artery . T rois zones son t allouées : agent_N reçoit les p ositions GPS des
+v éhicules, perceived_hero et perceived_rsu_0 reçoiv en t les ob jets détectés par le FusionDetector .
+Le proto cole est iden tique p our les trois : une taille enco dée sur 4 o ctets en little-endian,
+suivie d'un tableau JSON. Ce mécanisme évite un transp ort réseau en tre les pro cessus
+lo caux. La c harge utile reste toutefois sérialisée en JSON ; la latence dép end donc de
+la taille des messages, de la fréquence des lectures et de la c harge du système. Elle est
+év aluée dans les exp érimen tations présen tées ultérieuremen t.
+R OS 2 Hum ble prend le relais en a v al de la pile Artery , p our les ux structurés et
+moins fréquen ts. Le CamUdpExportService exp orte les messages reçus sur UDP 9201 v ers
+le cam_bridge , qui les publie sur les topics R OS 2 corresp ondan ts. Les alertes pro duites
+par F2MD transiten t par le v2x_alert_bridge jusqu'au decision_node .
+3.2.3 Chaîne de p erception collectiv e
+La c haîne de p erception transforme les données fournies par les capteurs virtuels de
+CARLA en une liste d'ob jets structurés exploitable p our la génération de messages CPM.
+An de distinguer les eets propres à la comm unication V2X des erreurs in tro duites par la
+p erception, ExFMD-CP implémen te deux mo des complémen taires : un mo de de référence
+fondé sur les capteurs séman tiques de CARLA et un mo de de p erception fondé sur les
+données brutes, asso cian t LiD AR, détection 3D et détection d'images.
+Le premier mo de fournit une p erception con trôlée, fondée sur les métadonnées séman tiques
+du sim ulateur. Il est utilisé p our v alider la c haîne de génération des CPM, les éc hanges
+27

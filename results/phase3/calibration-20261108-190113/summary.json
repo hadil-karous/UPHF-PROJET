@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "build_sources_current": true,
+  "original_f2md_unchanged": true,
+  "a2_units": {
+    "actual_f2md_speed_check": true,
+    "assertions": 26,
+    "passed": true
+  },
+  "a3_units": {
+    "actual_f2md": true,
+    "assertions": 103,
+    "numeric_examples": {
+      "100ms_after_s": 0.1,
+      "100ms_before_s": 0,
+      "1ms_after_s": 0.001,
+      "1ms_before_s": 0,
+      "wrap_after_s": 0.1,
+      "wrap_before_s": -65
+    },
+    "passed": true,
+    "real_vanetza_roundtrips": true
+  },
+  "recorded_directory": "recorded",
+  "native_directory": "native-20261108-181019-177625",
+  "native_verification": {
+    "passed": true,
+    "exact_control_comparisons": 76,
+    "exact_payloads_and_provenance": 76,
+    "independent_source_frame_and_history_checks": 152,
+    "anomaly_observations": 24,
+    "previous_a2_native_receptions_compared": 20,
+    "previous_a2_native_speed_checks_identical": 36,
+    "receivers": [
+      158,
+      229
+    ],
+    "speed_limit_by_receiver": {
+      "158": 4.1,
+      "229": 4.1
+    }
+  }
+}

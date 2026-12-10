@@ -1,0 +1,6 @@
+CAM à 10 Hz
+Architecture3 véhiculesUDP
+9201   ITS-G5
+85 octets ASN.1
+ ITS-G5 5,9 GHz
+21

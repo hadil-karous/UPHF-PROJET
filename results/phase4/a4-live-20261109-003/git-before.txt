@@ -1,0 +1,24 @@
+## a4-live-integration
+ M results/current-run.txt
+ M results/dashboard/server.pid
+ M results/integrated/demo-002/measurements.svg
+ M results/integrated/demo-003/measurements.svg
+ M results/integrated/run-20261104-193341/measurements.svg
+ M scripts/cpm/live_ros.sh
+ M scripts/cpm/live_run.py
+ M scripts/cpm/validate_live.py
+ M scripts/run_artery_diagnostic.py
+?? .gitattributes
+?? dashboards/a4/
+?? results/audit-support/
+?? results/dashboard/server-20261105-150558-error.log
+?? results/dashboard/server-20261105-150558.log
+?? results/integrated/run-20261105-151425/
+?? results/phase1/
+?? results/phase3/
+?? results/phase4/
+?? scripts/a4_dashboard.py
+?? scripts/a4_data.py
+?? scripts/a4_demo.py
+?? scripts/a4_validate.py
+?? scripts/run-a4-demo.ps1

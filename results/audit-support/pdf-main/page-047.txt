@@ -1,0 +1,13 @@
+Chapter 4. V alidation exp érimen tale et résultats
+Figure 4.2: Imp ort du réseau routier de la piste Gyro via dans RoadRunner R2026a.
+La gure 4.2 mon tre le réseau routier de la piste Gyro via tel qu'imp orté dans RoadRunner.
+Le tracé présen te une cohérence géométrique satisfaisan te : les v oies, les jonctions et les
+sens de circulation son t correctemen t repro duits. Les corrections man uelles app ortées
+dans RoadRunner (jonctions anées, discon tin uités supprimées) on t pro duit un c hier
+.xodr enric hi con tenan t 220 routes, 938 w a yp oin ts et 104 p oin ts de spa wn, prêt p our
+l'exp ort v ers UE4.
+4.2.2 In tégration dans CARLA
+Figure 4.3: Piste UPHF Gyro via dans CARLA 0.9.16 a v ec visualisation des w a yp oin ts.
+La gure 4.3 mon tre la piste reconstruite dans CARLA a v ec les 938 w a yp oin ts visualisés.
+Leur distribution couvre l'ensem ble du tracé, conrman t que la logique routière issue
+39

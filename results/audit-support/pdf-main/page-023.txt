@@ -1,0 +1,36 @@
+Chapter 2
+F ondemen ts théoriques
+Ce c hapitre rassem ble les notions nécessaires à la compréhension du framew ork ExFMD-
+CP . Il commence par l'arc hitecture normativ e de l'ETSI et la structure des messages
+co op ératifs, p oursuit a v ec la c haîne de p erception qui alimen te ces messages, puis ab orde
+les dicultés propres au couplage de plusieurs sim ulateurs. Le mo dèle de menaces reten u
+ferme le c hapitre.
+2.1 Arc hitecture de référence ETSI ITS et services de
+messagerie
+L'in terop érabilité en tre v éhicules et infrastructures de constructeurs diéren ts supp ose
+un cadre comm un. L'ETSI ( Eur op e an T ele c ommunic ations Standar ds Institute ) l'a déni
+dans la norme EN 302 665, qui décrit l'organisation d'une station ITS.
+2.1.1 P érimètre normatif et gestion des v ersions
+L'arc hitecture de référence présen tée dans cette section rep ose sur l'ETSI EN 302 665 V1.1.1,
+qui dénit l'organisation fonctionnelle générique d'une station ITS. Cette arc hitecture 
+comp osée des couc hes A c c ess , T r ansp ort & Network , F acilities et Applic ations , ainsi que
+des fonctions transv ersales de gestion et de sécurité  constitue le so cle comm un des
+services C-ITS, indép endammen t de leur v ersion de r ele ase .
+Il con vien t toutefois de distinguer la v ersion d'un do cumen t ETSI de la notion de
+r ele ase . Une v ersion telle que ETSI TS 103 324 V2.1.1 iden tie une édition précise d'une
+sp écication. La notion de R ele ase 1 ou de R ele ase 2 désigne quan t à elle un ensem ble
+cohéren t de sp écications C-ITS, publié p our assurer l'in terop érabilité des services et de
+leurs in terfaces. Dans ce tra v ail, les mécanismes CAM s'appuien t sur les sp écications
+ETSI historiquemen t asso ciées au so cle C-ITS R ele ase 1 . En rev anc he, le service de
+p erception collectiv e ( Col le ctive Per c eption Servic e , CPS) et les messages CPM son t
+traités selon l'ETSI TS 103 324 V2.1.1. La terminologie Release 2 est utilisée conformémen t
+au p érimètre do cumen taire considéré, mais elle ne doit pas être confondue a v ec le n uméro
+de v ersion du do cumen t. Le supp ort du format CPM de cette sp écication constitue
+donc le p érimètre normatif principal du framew ork ExFMD-CP . Cette distinction est
+imp ortan te p our l'implémen tation : le format CPM Release 2 in tro duit une organisation
+en con teneurs en v elopp és ( W r app e dCpmContainer ) et des informations de p erception plus
+ric hes que les formats an térieurs manipulés par certains mo dules de détection. Lorsqu'un
+comp osan t existan t, tel que F2MD, rep ose sur une représen tation an térieure des CPM,
+un adaptateur de compatibilité est nécessaire an de con v ertir les informations utiles sans
+prétendre que les deux formats son t strictemen t iden tiques.
+15

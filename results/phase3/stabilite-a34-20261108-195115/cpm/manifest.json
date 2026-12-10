@@ -1,0 +1,119 @@
+{
+  "command": [
+    "g++-10",
+    "-std=c++17",
+    "-I/repo",
+    "-I/artery/extern/vanetza",
+    "-I/artery/extern/vanetza/vanetza/asn1/support",
+    "/repo/scripts/cpm/a34_encode.cpp",
+    "-L/artery/build/extern/vanetza/lib",
+    "-Wl,-rpath,/artery/build/extern/vanetza/lib",
+    "-lvanetza_asn1",
+    "-lvanetza_asn1_its_r2",
+    "-lvanetza_asn1_its",
+    "-lvanetza_asn1_support",
+    "-o",
+    "/evidence/stabilite-a34-20261108-195115/cpm/a34_encode"
+  ],
+  "source_sha256": "257ee7644ceaca1bc5f6eacdaf455a8762b553c91fac008bcee98bb21d9a139f",
+  "f2md_sha256_unchanged": "1d18655c07c943b0514d2453d139eb1b004329edcefe09a3bd05193d5557e229",
+  "regressions": {
+    "test_a2": {
+      "actual_f2md_speed_check": true,
+      "assertions": 26,
+      "passed": true
+    },
+    "test_a3": {
+      "actual_f2md": true,
+      "assertions": 103,
+      "numeric_examples": {
+        "100ms_after_s": 0.1,
+        "100ms_before_s": 0,
+        "1ms_after_s": 0.001,
+        "1ms_before_s": 0,
+        "wrap_after_s": 0.1,
+        "wrap_before_s": -65
+      },
+      "passed": true,
+      "real_vanetza_roundtrips": true
+    },
+    "test_calibration": {
+      "actual_f2md": true,
+      "assertions": 132,
+      "candidate_sensitivity": [
+        {
+          "acceleration": 1.6,
+          "deceleration": 4.6,
+          "direction": 90.0,
+          "large_acceleration_detected": true,
+          "large_deceleration_detected": true,
+          "large_jump_detected": true,
+          "large_turn_detected": true,
+          "position_tolerance": 3.0
+        },
+        {
+          "acceleration": 3.0,
+          "deceleration": 4.5,
+          "direction": 90.0,
+          "large_acceleration_detected": true,
+          "large_deceleration_detected": true,
+          "large_jump_detected": true,
+          "large_turn_detected": true,
+          "position_tolerance": 3.0
+        },
+        {
+          "acceleration": 3.0,
+          "deceleration": 4.5,
+          "direction": 90.0,
+          "large_acceleration_detected": true,
+          "large_deceleration_detected": true,
+          "large_jump_detected": true,
+          "large_turn_detected": true,
+          "position_tolerance": 4.0
+        },
+        {
+          "acceleration": 3.0,
+          "deceleration": 4.5,
+          "direction": 120.0,
+          "large_acceleration_detected": true,
+          "large_deceleration_detected": true,
+          "large_jump_detected": true,
+          "large_turn_detected": true,
+          "position_tolerance": 4.0
+        },
+        {
+          "acceleration": 3.0,
+          "deceleration": 4.5,
+          "direction": 180.0,
+          "large_acceleration_detected": true,
+          "large_deceleration_detected": true,
+          "large_jump_detected": true,
+          "large_turn_detected": true,
+          "position_tolerance": 4.0
+        },
+        {
+          "acceleration": 6.0,
+          "deceleration": 6.0,
+          "direction": 120.0,
+          "large_acceleration_detected": true,
+          "large_deceleration_detected": true,
+          "large_jump_detected": true,
+          "large_turn_detected": true,
+          "position_tolerance": 4.0
+        },
+        {
+          "acceleration": 10.0,
+          "deceleration": 10.0,
+          "direction": 360.0,
+          "large_acceleration_detected": true,
+          "large_deceleration_detected": true,
+          "large_jump_detected": true,
+          "large_turn_detected": true,
+          "position_tolerance": 10.0
+        }
+      ],
+      "passed": true
+    }
+  },
+  "f2md_rebuilt": false
+}

@@ -1,0 +1,24 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+in ter-pro cessus) et le réseau in terne en tre les services.
+3.3 Syn thèse
+Ce c hapitre a présen té la conception et l'implémen tation du framew ork ExFMD-CP . Le
+framew ork asso cie une scène 3D et des capteurs virtuels dans CARLA, la mobilité routière
+et les p ositions radio dans SUMO, ainsi que la sim ulation des comm unications V2X dans
+Artery/OMNeT++.
+La reconstruction de la piste UPHF Gyro via fournit un en vironnemen t comm un aux
+comp osan ts de sim ulation. Le p on t CARLASUMO p ermet de main tenir la cohérence
+géométrique en tre la p osition des v éhicules dans la scène 3D et celle utilisée par le mo dèle
+de propagation radio.
+Le pip eline de p erception reten u exploite les données séman tiques de CARLA an de
+construire une liste d'ob jets structurés, suivis dans le temps et transmis aux services de
+p erception dév elopp és dans Artery . Ces services génèren t des messages CPM selon le
+p érimètre ETSI TS 103 324 Release 2. Les CAM assuren t p our leur part l'éc hange d'états
+cinématiques en tre les en tités du framew ork et le v éhicule Origin DS7 équip é d'un cub e
+C-ITS.
+Enn, un adaptateur p ermet d'exploiter les informations CPM Release 2 au sein du
+mo dule F2MD. Les mécanismes A ddOb j et DropOb j constituen t des scénarios d'attaque
+con trôlés p ermettan t d'utiliser le framew ork p our l'étude de la détection de comp ortemen ts
+malv eillan ts.
+Le c hapitre suiv an t présen te le proto cole exp érimen tal, les v alidations fonctionnelles
+et les résultats obten us p our les diéren ts scénarios étudiés.
+35

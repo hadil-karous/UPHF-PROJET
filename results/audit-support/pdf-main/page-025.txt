@@ -1,0 +1,26 @@
+Chapter 2. F ondemen ts théoriques
+2.1.2 Organisation en couc hes
+Figure 2.1: Arc hitecture de référence d'une station ETSI ITS (d'après
+ETSI EN 302 665).
+La gure 2.1 se lit du bas v ers le haut. On y trouv e successiv emen t les tec hnologies d'accès
+radio, la couc he réseau et transp ort, la couc he F acilities , et les applications au sommet.
+La couc he T r ansp ort & Network présen te une particularité : elle est représen tée en
+deux colonnes. La colonne de gauc he corresp ond à la pile v éhiculaire ( ITS T r ansp ort , ITS
+Network , Ge o-R outing ), tandis que celle de droite corresp ond à la pile In ternet classique
+(TCP/UDP , IPv6). Deux mondes proto colaires cohabiten t donc dans la même station :
+l'un est p ensé p our la diusion géolo calisée en réseau ad-ho c, l'autre p our les éc hanges
+con v en tionnels. Cette dualité explique qu'une station ITS puisse à la fois diuser une
+alerte à ses v oisins immédiats et dialoguer a v ec un serv eur distan t.
+Les deux bandes v erticales situées de part et d'autre du sc héma, Management et
+Se curity , tra v ersen t l'empilemen t et in teragissen t a v ec c haque niv eau séparémen t, par
+l'in termédiaire de p oin ts d'accès aux services (SAP) nommés individuellemen t sur la
+gure : F A-SAP en tre F acilities et Applic ations , MF-SAP et SF-SAP en tre les en tités
+transv ersales et la couc he F acilities . Autremen t dit, la sécurité ne s'applique pas en blo c
+à la station, mais couc he par couc he.
+2.1.3 Messages d'a v ertissemen t co op ératif (CAM)
+Au sein de la couc he F acilities , le service de sensibilisation co op érativ e ( Co op er ative
+A war eness Servic e ), normalisé par la sp écication ETSI EN 302 637-2 , constitue le
+so cle historique des comm unications V2X. Il p ermet à c haque station ITS connectée de
+diuser quasi-p ério diquemen t son propre état cinématique aux usagers en vironnan ts, selon
+le princip e de l'auto-p erception :  je suis ici  .
+17

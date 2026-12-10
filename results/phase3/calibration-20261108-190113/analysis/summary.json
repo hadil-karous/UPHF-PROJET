@@ -1,0 +1,32 @@
+{
+  "observations": 40,
+  "unique_source_comparisons": 20,
+  "unique_frame_track_checks": 19,
+  "tracker_replay_max_component_error": 0.0,
+  "sensor_step_s_range": [
+    0.05000000074505806,
+    0.05000000074505806
+  ],
+  "geometric_identity_mapping": {
+    "14": {
+      "sumo_id": "hero1",
+      "method": "inferred minimum median centroid-to-pose distance; not archived explicit identity",
+      "median_distance_m": 1.9554480026539507,
+      "next_median_distance_m": 9.932681687939255
+    },
+    "15": {
+      "sumo_id": "hero2",
+      "method": "inferred minimum median centroid-to-pose distance; not archived explicit identity",
+      "median_distance_m": 1.3847233038382414,
+      "next_median_distance_m": 6.376506634731331
+    }
+  },
+  "with_prediction_in_interval": 30,
+  "with_position_update_over_10cm": 40,
+  "maximum_sensor_yaw_change_deg": 0.000641782064456087,
+  "counts": {
+    "speed_consistency": 22,
+    "direction_consistency": 12,
+    "position_speed_consistency": 6
+  }
+}

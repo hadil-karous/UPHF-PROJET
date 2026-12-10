@@ -1,0 +1,13 @@
+Chapter 4. V alidation exp érimen tale et résultats
+4.2 V alidation de l'en vironnemen t Gyro via
+Cette section présen te les résultats de la reconstruction de la piste UPHF Gyro via dans
+CARLA, depuis la v alidation du réseau routier jusqu'à l'in tégration nale dans le sim ulateur.
+4.2.1 Reconstruction du réseau routier
+Figure 4.1: T racé de la piste UPHF Gyro via sur Op enStreetMap.
+La gure 4.1 mon tre le tracé de la piste Gyro via tel qu'il apparaît dans Op enStreetMap.
+Ce tracé constitue la donnée d'en trée du pip eline de reconstruction : il dénit la top ologie
+du réseau routier (axes, jonctions, sens de circulation) que netconvert con v ertira en
+réseau SUMO et en c hier Op enDRIVE.
+Le c hier uphf_piste_v7.xodr pro duit par le pip eline OSM → netcon v ert a été
+imp orté dans RoadRunner R2026a p our anage et v alidation géométrique.
+38

@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "frames": 74,
+  "tracked_states": 148,
+  "max_state_difference_to_archive": 0.0,
+  "max_covariance_difference_to_before": 0.0,
+  "physical_contracts_identical": 74,
+  "max_geographic_recompute_difference_to_archive": 1.799409687919251e-08,
+  "source_exceedances_joined": 24,
+  "distinct_flagged_source_states": 9,
+  "all_state_phases": {
+    "initializing": 2,
+    "measurement_updated": 124,
+    "prediction_only": 22
+  },
+  "exceedance_phases": {
+    "measurement_updated": 6,
+    "prediction_only": 18
+  },
+  "state_qualifications": {
+    "insufficient_observation": 24,
+    "uncalibrated_estimate": 124
+  },
+  "physical_covariance_calibrated": false,
+  "model_sigma_xy_range_m_s": [
+    2.107695437183449,
+    4.489202817704907
+  ],
+  "numpy_version": "1.24.3",
+  "packet_fixtures": 38,
+  "thresholds_changed": false,
+  "f2md_quality_gating_enabled": false
+}

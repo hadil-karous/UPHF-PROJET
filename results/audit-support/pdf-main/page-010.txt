@@ -1,0 +1,30 @@
+Chapter 1
+Con texte et Dénition du Pro jet
+Ce c hapitre présen te le con texte, la problématique et les ob jectifs du pro jet, ainsi que
+l'en vironnemen t logiciel et matériel mobilisé p our mettre en place le framew ork ExFMD-
+CP , un en vironnemen t de co-sim ulation haute délité p our les Systèmes de T ransp ort
+In telligen ts (STI), in tégran t la mobilité routière, la comm unication V2X et une p erception
+virtuelle fondée sur des capteurs sim ulés.
+1.1 Présen tation de l'organisme d'accueil
+La présen te section in tro duit l'organisme d'accueil, en mettan t particulièremen t l'accen t
+sur l'institution où le stage s'est déroulé.
+1.1.1 L'Univ ersité P olytec hnique Hauts-de-F rance (UPHF)
+L'Univ ersité P olytec hnique Hauts-de-F rance (UPHF) est une univ ersité publique située à
+V alenciennes, dans le nord de la F rance. Elle a été p érennisée par un décret publié au
+Journal ociel le 9 septem bre 2025, faisan t de l'UPHF le premier grand établissemen t des
+Hauts-de-F rance.
+L'univ ersité adopte un mo dèle  p olytec hnique  unique en F rance, structuré autour de
+deux p ôles principaux : les sciences et tec hnologies, et les h umanités. Cette organisation
+vise à orir à c haque étudian t un parcours p ersonnalisé et in terdisciplinaire.
+L'UPHF compte en viron 14 500 étudian ts, répartis sur 5 campus : V alenciennes Mon t
+Houy , V alenciennes Les T ertiales-Ronzier, Aren b erg, Cam brai et Maub euge. L'univ ersité
+prop ose 160 formations couvran t tous les niv eaux de Licence, Master et Do ctorat, tout
+en fa v orisan t l'in terdisciplinarité et l'inno v ation p édagogique.
+La rec herc he à l'UPHF est structurée autour de 4 grands lab oratoires, don t 2 unités
+mixtes de rec herc he (UMR) asso ciées au CNRS. Les pro jets de rec herc he s'organisen t en
+3 h ubs stratégiques, ciblan t de grands dés so ciétaux et promouv an t l'in terdisciplinarité et
+la transdisciplinarité. L'univ ersité en tretien t égalemen t des collab orations in ternationales,
+notammen t au sein de l'alliance EUNICE, qui regroup e dix établissemen ts europ éens p our
+la mise en ÷uvre d'une nouv elle univ ersité europ éenne.
+Figure 1.1: Logo de l'UPHF.
+2

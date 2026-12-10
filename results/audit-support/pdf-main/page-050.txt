@@ -1,0 +1,10 @@
+Chapter 4. V alidation exp érimen tale et résultats
+figures/portee_courbe.png
+Figure 4.6: T aux de réception des messages CAM en fonction de la distance en tre les
+deux v éhicules.
+La gure 4.6 mon tre le taux de réception en fonction de la distance. Le plateau est
+stable de 0 à en viron 1050 m, a v ec un taux légèremen t sup érieur à 1,0 sur les premières
+tranc hes en raison d'une calibration eectuée p endan t le démarrage d'Artery . La coupure
+in tervien t en tre 1050 et 1075 m, sur une seule tranc he de 25 m, et les réceptions tom b en t
+à zéro au-delà.
+42

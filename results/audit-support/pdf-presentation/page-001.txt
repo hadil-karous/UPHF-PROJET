@@ -1,0 +1,9 @@
+E n c a d r a n t s  p r o f e s s i o n n e l s  :  M r .  M a r w a n e  A y a i d a
+                                                   M r .  E l  H i l a l i  Y e s s i n
+E n c a d r a n t e  a c a d é m i q u e :  M m e .  S a m e h  N a j e hCycle d’ingénieurs en Télécommunications 
+Option SysTIC
+ Présentation du Projet de Fin d’Etudes
+Développement d'un framework de Simulation
+pour les Systèmes de Transport Intelligents (STI) 
+R é a l i s é  p a r :  B a a t i  S a r r a  
+A n n é e  u n i v e r s i t a i r e  2 0 2 5 - 2 0 2 6

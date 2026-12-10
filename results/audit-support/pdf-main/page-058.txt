@@ -1,0 +1,13 @@
+Chapter 4. V alidation exp érimen tale et résultats
+figures/rsu_shm.png
+Figure 4.14: Con ten u de /dev/shm/perceived_rsu_0 : ob jets détectés par la RSU et
+transmis au RsuPerceptionService .
+La gure 4.14 mon tre le con ten u de la mémoire partagée de la RSU. Chaque en trée
+corresp ond à un ob jet détecté par le FusionDetector depuis la p osition élev ée de la
+RSU : p osition relativ e, dimensions et iden tian t de l'ob jet. Ces données son t lues par
+le RsuPerceptionService . La p osition de la RSU est con v ertie v ers les co ordonnées
+géographiques utilisées dans les informations de référence du message, tandis que les
+ob jets détectés son t exprimés dans le rep ère lo cal de la station et enco dés dans les c hamps
+relatifs du PerceivedObjectContainer . Le message est ensuite encapsulé dans un CPM
+r2 comp ortan t un OriginatingRSUContainer .
+50

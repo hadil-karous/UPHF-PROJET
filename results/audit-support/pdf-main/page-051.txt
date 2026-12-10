@@ -1,0 +1,32 @@
+Chapter 4. V alidation exp érimen tale et résultats
+T able 4.2: Résultats autour de la zone de coupure.
+Distance (m) Reçus A ttendus T aux
+950  975 36 26,1 1,379
+975  1000 36 26,9 1,336
+1000  1025 35 26,5 1,320
+1025  1050 33 26,5 1,245
+1050  1075 4 26,5 0,151
+1075  1100 0 27,0 0,000
+1100  1500 0  0,000
+La coupure est franc he et se pro duit sur une seule tranc he de 25 m, ce qui est la
+signature d'un seuil de sensibilité du récepteur plutôt que d'une dégradation progressiv e
+du signal.
+La p ortée mesurée de 1050 m est cohéren te a v ec les sp écications ITS-G5 en espace
+dégagé (p ortée théorique jusqu'à 1000 m). Elle caractérise la conguration radio reten ue
+dans ExFMD-CP : puissance d'émission par défaut d'Artery , sensibilité du récepteur à
+−85 dBm, sans mo dèle d'en vironnemen t ph ysique ( withPhysicalEnvironment=false ).
+F aire v arier ces paramètres et observ er le déplacemen t du seuil constituerait une étude de
+sensibilité naturelle p our des tra v aux futurs.
+4.3.3 T est de con trôle
+Une ob jection dev ait être lev ée : si Artery s'arrête a v an t la n de l'éloignemen t, la c h ute
+des réceptions traduirait la n de la sim ulation et non une limite de p ortée. L'exp érience
+a été rép étée a v ec une sonde deux fois plus len te (2 m/s au lieu de 4 m/s), doublan t la
+durée de l'éloignemen t.
+T able 4.3: Comparaison des deux runs : sonde rapide et sonde len te.
+Sonde rapide Sonde len te
+Vitesse 8 m/s 4 m/s
+Durée 195 s 385 s
+Distance de coupure 1200 m 1060 m
+La durée a doublé, la coupure est restée au même endroit. Elle dép end donc de la
+distance, non de la durée de sim ulation. L'h yp othèse d'un artefact est écartée.
+43

@@ -1,0 +1,1 @@
+{"figure": "D:\\ExFMD-CP\\results\\phase4\\a4-visual-20261109-01\\presentation-a4.png", "metrics": {"vehicles": 3, "fusion_frames": 74, "cpm_tx": 38, "ros_cpm_copies": 38, "radio_rx": 52, "decoded": 52, "controlled": 52, "conversion_rejections": 0, "technical_errors": 0, "non_evaluable_checks": 132}}

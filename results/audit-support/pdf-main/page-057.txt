@@ -1,0 +1,10 @@
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.5 Génération des CPM de la RSU
+La RSU constitue un p oin t de p erception xe sur la piste Gyro via, complémen taire au
+v éhicule héros.
+figures/rsu_logs.png
+Figure 4.13: Logs d'initialisation du RsuPerceptionService dans Artery .
+La gure 4.13 conrme l'initialisation correcte du RsuPerceptionService . La ligne
+[RSU-NATIF] initialisé, position=(0, 0) indique que la RSU est correctemen t enregistrée
+dans Artery a v ec sa mémoire partagée /dev/shm/perceived_rsu_0 .
+49

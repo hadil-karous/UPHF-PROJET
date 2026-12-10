@@ -1,0 +1,20 @@
+{
+  "mode": "live",
+  "session": {
+    "state": "running",
+    "source": "live_acquisition",
+    "created_utc": "2026-11-09T10:54:47.863540+00:00"
+  },
+  "metrics": {
+    "vehicles": null,
+    "fusion_frames": 74,
+    "cpm_tx": 38,
+    "ros_cpm_copies": 38,
+    "radio_rx": 52,
+    "decoded": 52,
+    "controlled": 52,
+    "conversion_rejections": 0,
+    "technical_errors": 0,
+    "non_evaluable_checks": 132
+  }
+}

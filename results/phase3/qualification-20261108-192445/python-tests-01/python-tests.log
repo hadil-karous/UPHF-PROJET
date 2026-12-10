@@ -1,0 +1,25 @@
+test_actual_kalman_uses_elapsed_time (test_perception_contract.ContractTests) ... ok
+test_actual_lidar_callback_compensates_translation_and_rotation (test_perception_contract.ContractTests) ... ok
+test_archive_callback_observes_exact_frame_join (test_perception_contract.ContractTests) ... ok
+test_ego_translation_does_not_change_ground_velocity (test_perception_contract.ContractTests) ... ok
+test_enu_ground_signed_velocity_and_id (test_perception_contract.ContractTests) ... ok
+test_first_hit_velocity_unknown (test_perception_contract.ContractTests) ... ok
+test_frame_join_both_arrival_orders_and_atomic_write (test_perception_contract.ContractTests) ... ok
+test_heading_rotation_does_not_rotate_enu_velocity (test_perception_contract.ContractTests) ... ok
+test_reject_unversioned (test_perception_contract.ContractTests) ... ok
+test_runtime_rejects_missing_or_stale_component (test_perception_contract.ContractTests) ... ok
+test_tracker_records_actual_source_assignment (test_perception_contract.ContractTests) ... ok
+test_complete_empty_frames_expire_track (test_estimation_quality.EstimationQualityTests) ... ok
+test_initialization_never_claims_calibrated_velocity (test_estimation_quality.EstimationQualityTests) ... ok
+test_large_update_is_visible_without_smoothing_or_normal_verdict (test_estimation_quality.EstimationQualityTests) ... ok
+test_metadata_is_detached_and_survives_contract_without_confidence (test_estimation_quality.EstimationQualityTests) ... ok
+test_nonfinite_covariance_is_technical_not_normal (test_estimation_quality.EstimationQualityTests) ... ok
+test_prediction_does_not_relabel_last_update_as_current (test_estimation_quality.EstimationQualityTests) ... ok
+test_quality_does_not_change_the_original_kalman_equations (test_estimation_quality.EstimationQualityTests) ... ok
+test_reacquisition_preserves_id_and_resets_measurement_age (test_estimation_quality.EstimationQualityTests) ... ok
+test_update_records_actual_innovation_and_correction (test_estimation_quality.EstimationQualityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.174s
+
+OK

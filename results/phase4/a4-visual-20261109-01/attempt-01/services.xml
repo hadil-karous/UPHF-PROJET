@@ -1,0 +1,5 @@
+<services>
+<service type="artery.application.CarlaCaService"><listener port="2001"/></service>
+<service type="artery.application.CamUdpExportService"><listener port="2001"/></service>
+<service type="artery.application.CarlaPerceptionService"><listener port="2009"/></service>
+</services>

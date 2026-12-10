@@ -1,0 +1,8 @@
+{
+  "ros_exit_code": 0,
+  "artery_exit_code": 0,
+  "core": "/repo/results/phase1/a1-e2e-20261106-161848/build/libartery_core.so",
+  "f2md_loaded": true,
+  "nominal_steps": 75,
+  "nominal_sumo_time_s": 3.75
+}

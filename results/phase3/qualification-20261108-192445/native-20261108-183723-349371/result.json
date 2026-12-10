@@ -1,0 +1,125 @@
+{
+  "exit_code": 0,
+  "wall_seconds": 3.4113217099993562,
+  "simulation_seconds": 4.5,
+  "transmitted": 38,
+  "wall_timeout_seconds": 120.0,
+  "requested_temporal_policy": {
+    "acceleration_m_s2": 3,
+    "deceleration_m_s2": 4.5,
+    "angular_rate_deg_s": 90,
+    "excess_speed_m_s": 3
+  },
+  "receiver_count": 2,
+  "received": 76,
+  "decoded": 76,
+  "converted": 76,
+  "controlled": 76,
+  "facility_calls": 76,
+  "temporal_calls": 76,
+  "technical_errors": [],
+  "rejected_conversions": [],
+  "input_payloads_exact": true,
+  "checks": [
+    {
+      "check": "direction_consistency",
+      "status": "anomaly",
+      "count": 12
+    },
+    {
+      "check": "direction_consistency",
+      "status": "non_evaluable",
+      "count": 12
+    },
+    {
+      "check": "direction_consistency",
+      "status": "passed",
+      "count": 128
+    },
+    {
+      "check": "distance_plausibility",
+      "status": "non_evaluable",
+      "count": 76
+    },
+    {
+      "check": "kalman_consistency",
+      "status": "non_evaluable",
+      "count": 76
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "anomaly",
+      "count": 6
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "non_evaluable",
+      "count": 12
+    },
+    {
+      "check": "position_speed_consistency",
+      "status": "passed",
+      "count": 134
+    },
+    {
+      "check": "speed_consistency",
+      "status": "anomaly",
+      "count": 6
+    },
+    {
+      "check": "speed_consistency",
+      "status": "non_evaluable",
+      "count": 12
+    },
+    {
+      "check": "speed_consistency",
+      "status": "passed",
+      "count": 134
+    },
+    {
+      "check": "speed_plausibility",
+      "status": "non_evaluable",
+      "count": 4
+    },
+    {
+      "check": "speed_plausibility",
+      "status": "passed",
+      "count": 148
+    },
+    {
+      "check": "temporal_order",
+      "status": "non_evaluable",
+      "count": 4
+    },
+    {
+      "check": "temporal_order",
+      "status": "passed",
+      "count": 148
+    }
+  ],
+  "history_actions": {
+    "initialized": 4,
+    "updated": 126,
+    "rejected": 22
+  },
+  "patched_f2md_loaded": true,
+  "original_f2md_loaded": false,
+  "local_attacker_logged": false,
+  "genuine_prob0_roles": 2,
+  "command": [
+    "/omnetpp/bin/opp_run",
+    "-u",
+    "Cmdenv",
+    "-n",
+    "/evidence/qualification-20261108-192445/native-20261108-183723-349371/ned:/artery/src:/artery/extern/veins/src/veins:/artery/extern/inet/src",
+    "-l/repo/results/phase3/calibration-20261108-190113/build/libartery_F2MD.so",
+    "-l/artery/build/src/artery/envmod/libartery_envmod.so",
+    "-l/repo/results/phase1/a1-e2e-20261106-161848/build/libartery_core.so",
+    "-l/artery/build/src/traci/libtraci.so",
+    "-l/artery/build/extern/libveins.so",
+    "-l/artery/extern/inet/out/gcc-release/src/libINET.so",
+    "-f",
+    "diagnostic.ini"
+  ],
+  "patched_f2md_sha256": "1d18655c07c943b0514d2453d139eb1b004329edcefe09a3bd05193d5557e229"
+}

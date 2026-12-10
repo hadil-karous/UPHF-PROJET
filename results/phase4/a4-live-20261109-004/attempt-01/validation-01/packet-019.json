@@ -1,0 +1,51 @@
+{
+  "consumed_bytes": 86,
+  "containers": [
+    1,
+    5
+  ],
+  "decode_code": 0,
+  "decoded": true,
+  "format": "r2",
+  "input_bytes": 86,
+  "objects": [
+    {
+      "acceleration_present": false,
+      "class_choice": 1,
+      "id": 0,
+      "length_present": false,
+      "measurement_delta_ms": -110,
+      "sensor_ids_present": false,
+      "vehicle_class": 5,
+      "vx_m_s": 0.13,
+      "vy_m_s": -1.23,
+      "width_present": false,
+      "x_m": -2.87,
+      "y_m": -11.01,
+      "z_m": 0.96
+    },
+    {
+      "acceleration_present": false,
+      "class_choice": 1,
+      "id": 1,
+      "length_present": false,
+      "measurement_delta_ms": -110,
+      "sensor_ids_present": false,
+      "vehicle_class": 5,
+      "vx_m_s": -0.35,
+      "vy_m_s": -0.76,
+      "width_present": false,
+      "x_m": -1.05,
+      "y_m": -2.81,
+      "z_m": 0.92
+    }
+  ],
+  "reference": {
+    "latitude": 50.3183985,
+    "longitude": 3.5104216
+  },
+  "reference_time_ms": 448538402110,
+  "station_id": 88,
+  "valid": true,
+  "validation_error": ""
+}

@@ -1,0 +1,7 @@
+{
+  "state": "failed",
+  "source": "live_acquisition",
+  "created_utc": "2026-11-09T10:48:54.303206+00:00",
+  "passed": false,
+  "error": "AssertionError('artery-services/cpm/R2Temporal.h')"
+}

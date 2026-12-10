@@ -41,7 +41,7 @@ def visualize(root):
                            for k, v in quality["feature_availability"].items())
     # Escape script terminators: identifiers and categories may be arbitrary strings.
     data = json.dumps(graphs, ensure_ascii=True).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
-    document = r'''<!doctype html><html lang="en"><meta charset="utf-8"><title>ExFMD-CP offline pilot</title>
+    document = r'''<!doctype html><html lang="en"><meta charset="utf-8"><title>ExFMD-CP observation graphs</title>
 <style>body{font:16px system-ui;margin:30px;background:#f4f7fc;color:#172844}svg{background:white;border:1px solid #aab9d0;border-radius:10px}input{width:70%}table{border-collapse:collapse}td,th{padding:7px;border:1px solid #aab9d0}p{max-width:1100px}pre{white-space:pre-wrap}button{padding:7px 14px}</style>
 <h1>ExFMD-CP observation graphs</h1><p>Directed station → observer-scoped track relationships. Layout is topological; positions below are native measurements, and no global coordinate alignment is implied. All individual edges are retained. Use the slider to inspect successive recorded frames.</p>
 <p id="summary"></p><button id="prev">Previous</button> <input id="frame" type="range" min="0" value="0" step="1"> <button id="next">Next</button><p id="label"></p>

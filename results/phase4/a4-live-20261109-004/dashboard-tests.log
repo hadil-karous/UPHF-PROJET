@@ -1,0 +1,8 @@
+test_partial_tail_is_ignored_but_bad_record_is_not (test_a4_data.A4DataTests) ... ok
+test_ros_copies_do_not_count_as_native_rx (test_a4_data.A4DataTests) ... ok
+test_watch_becomes_replay_at_end (test_a4_data.A4DataTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.013s
+
+OK

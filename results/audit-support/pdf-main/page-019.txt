@@ -1,0 +1,40 @@
+Chapter 1. Con texte et Dénition du Pro jet
+3. L'in terfaçage a v ec l'infrastructure exp érimen tale réelle. L'en vironnemen t
+de sim ulation doit p ouv oir exploiter les tra jectoires issues du v éhicule Origin DS7
+et in teragir a v ec son cub e C-ITS. Cela imp ose de recev oir les CAM émis par le
+v éhicule réel, de con v ertir ses informations cinématiques p our sync hroniser son
+v éhicule fan tôme dans CARLA, puis d'exp orter les CAM générés par les v éhicules
+sim ulés v ers l'équip emen t ITS-G5 ph ysique.
+1.4.2 Ob jectif général
+L'ob jectif principal du pro jet est de concev oir, implémen ter et v alider ExFMD-CP
+( Extende d F r amework for Misb ehavior Dete ction in Col le ctive Per c eption ), un en vironnemen t
+de co-sim ulation réaliste p our les systèmes de transp ort in telligen ts co op ératifs. Le
+framew ork vise à in tégrer de manière cohéren te la mobilité routière, la p erception virtuelle
+par capteurs sim ulés, les comm unications V2X ITS-G5 et l'in terfaçage a v ec un v éhicule
+réel équip é d'une station C-ITS.
+Cet en vironnemen t constitue une plateforme exp érimen tale réutilisable p our l'étude
+et l'év aluation de services co op ératifs, notammen t la génération de messages de p erception
+collectiv e (CPM), l'injection con trôlée d'attaques et l'év aluation de mécanismes de détection
+de comp ortemen ts malv eillan ts.
+1.4.3 Ob jectifs sp éciques
+P our atteindre cet ob jectif général, le pro jet se xe les ob jectifs sp éciques suiv an ts :
+ Mettre en place une co-sim ulation sync hronisée asso cian t SUMO p our la mobilité
+routière, CARLA p our la scène 3D et la p erception virtuelle, et Artery/OMNeT++
+p our les comm unications V2X ITS-G5.
+ Assurer la cohérence géométrique et temp orelle en tre CARLA, SUMO et Artery ,
+notammen t par la sync hronisation de la p osition des v éhicules et par la con v ersion
+en tre les rep ères lo caux et les co ordonnées géographiques utilisées dans les messages
+V2X.
+ Dév elopp er une c haîne de p erception virtuelle fondée sur les capteurs séman tiques
+de CARLA, p ermettan t d'extraire, suivre et transmettre les ob jets p erçus depuis
+les v éhicules et les RSU.
+ Générer des messages CPM suiv an t le p érimètre de la sp écication ETSI TS 103 324
+Release 2 à partir des ob jets pro duits par le pip eline de p erception.
+ In tégrer le v éhicule Origin DS7 et son cub e C-ITS dans une b oucle de comm unication
+bidirectionnelle, en recev an t les CAM émis par le v éhicule réel et en transmettan t
+les CAM des v éhicules sim ulés v ers son équip emen t ITS-G5.
+ Exploiter les tra jectoires enregistrées sur la piste UPHF Gyro via an de rejouer des
+prols de conduite réels dans l'en vironnemen t de sim ulation.
+ Dév elopp er un adaptateur r2 → r1 an de p ermettre l'exploitation des CPM pro duits
+par le framew ork par le mo dule de détection F2MD.
+11

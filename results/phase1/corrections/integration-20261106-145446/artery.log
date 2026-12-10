@@ -1,0 +1,8 @@
+OMNeT++ Discrete Event Simulation  (C) 1992-2019 Andras Varga, OpenSim Ltd.
+Version: 5.6.2, build: internal, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+
+<!> Error: Cannot load library '/evidence/corrections/libartery_core.so': /evidence/corrections/libartery_core.so: undefined symbol: _ZTIN6artery27TraCIEnvironmentModelObjectE
+
+End.

@@ -1,0 +1,18 @@
+{
+  "pid": 38,
+  "command": [
+    "/omnetpp/bin/opp_run",
+    "-u",
+    "Cmdenv",
+    "-n",
+    "/artery/src:/artery/extern/veins/src/veins:/artery/extern/inet/src",
+    "-l/artery/build/extern/libveins.so",
+    "-l/artery/extern/inet/out/gcc-release/src/libINET.so",
+    "-l/artery/build/src/traci/libtraci.so",
+    "-l/artery/build/src/artery/envmod/libartery_envmod.so",
+    "-l/repo/results/phase1/a1-e2e-20261106-161848/build/libartery_core.so",
+    "-f",
+    "diagnostic.ini"
+  ],
+  "core": "/repo/results/phase1/a1-e2e-20261106-161848/build/libartery_core.so"
+}

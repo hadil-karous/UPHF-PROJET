@@ -1,0 +1,17 @@
+List of Figures
+4.10 T ra jectoire réelle du DS7 extraite des c hiers .trj (13 c hiers, 75 187
+p oin ts, 2,22 km). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+4.11 Ghost T esla dans CARLA suiv an t la tra jectoire réelle du DS7. . . . . . . . 47
+4.12 Capture Wireshark d'une trame CPM r2 émise par le v éhicule héros. . . . 48
+4.13 Logs d'initialisation du RsuPerceptionService dans Artery . . . . . . . . . 49
+4.14 Con ten u de /dev/shm/perceived_rsu_0 : ob jets détectés par la RSU et
+transmis au RsuPerceptionService . . . . . . . . . . . . . . . . . . . . . . 50
+4.15 Réception des CPM sim ulés par le cub e C-ITS du DS7 sur la piste Gyro via. 51
+4.16 Distribution des scores de conance pro duits par P oin tPillars sur des données
+CARLA. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+4.17 Courb e de loss lors du ne-tuning de P oin tPillars sur 431 exemples CARLA. 52
+4.18 Boîtes engloban tes pro duites par le FusionDetector autour des v éhicules
+détectés dans la scène CARLA. . . . . . . . . . . . . . . . . . . . . . . . . 53
+4.19 Con ten u de /dev/shm/perceived_hero : ob jets détectés par le FusionDetector
+et transmis au CarlaPerceptionService . . . . . . . . . . . . . . . . . . . 54
+v

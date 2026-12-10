@@ -1,0 +1,40 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Gyro via. Cette seconde étap e v alide l'in terop érabilité de l'in terface en tre le framew ork
+et le v éhicule réel ; elle ne constitue pas, à elle seule, une v alidation complète du mo dèle
+radio OMNeT++/INET.
+De la même manière, la c haîne CPM a été v alidée à deux niv eaux. Wireshark, déplo y é
+sur l'in terface réseau du serv eur syfra-lab, a p ermis de capturer et déco der les trames
+ITS-G5 émises par Artery , conrman t la conformité des messages CPM au format ASN.1
+Release 2. P ar ailleurs, le cub e C-ITS em barqué sur le DS7 a réceptionné les CPM
+sim ulés en conditions réelles sur la piste Gyro via, v alidan t ainsi l'in terop érabilité en tre le
+framew ork et un équip emen t V2X ph ysique.
+3.2.6 Détection de comp ortemen ts malv eillan ts
+F2MD ( F r amework for Misb ehavior Dete ction ) est un mo dule de détection de comp ortemen ts
+malv eillan ts in tégré à Artery . Il reçoit les messages CPM via la couc he GeoNet w orking et
+applique un ensem ble de v érications de plausibilité et de cohérence sur les ob jets p erçus
+annoncés.
+A daptateur CPM r2 v ers r1
+F2MD a été conçu p our traiter les messages CPM au format Release 1. Les services
+de p erception dév elopp és dans ce pro jet génèren t des messages au format Release 2
+(ETSI TS 103 324 V2.1.1), don t la structure dière : le WrappedCpmContainer et la
+cardinalité des con teneurs son t propres à r2 et inconn us de F2MD.
+Un adaptateur a été dév elopp é p our con v ertir les CPM r2 en CPM r1 a v an t leur
+transmission au mo dule de détection. Il extrait les c hamps du PerceivedObjectContainer
+comm uns aux deux formats (iden tian t, p osition, vitesse, dimensions, classication) et les
+réencapsule dans la structure r1 attendue par F2MD, sans mo dier le détecteur lui-même.
+P oin t d'injection des attaques
+Scénarios A ddOb j et DropOb j
+Deux t yp es d'attaques on t été implémen tés et injectés dans le pip eline.
+A ddOb j : l'attaquan t insère dans le PerceivedObjectContainer des en trées corresp ondan t
+à des ob jets inexistan ts dans la scène. Les p ositions et dimensions de ces ob jets fan tômes
+son t générées de façon à rester dans les limites de plausibilité ph ysique, an de tester la
+robustesse du détecteur face à des injections vraisem blables.
+DropOb j : l'attaquan t omet délib érémen t de rapp orter un ob jet réellemen t détecté
+par ses capteurs. Ce t yp e d'attaque est plus dicile à détecter que l'injection, puisque
+l'absence d'information ne se distingue pas aisémen t d'une limitation légitime du c hamp
+de p erception de l'émetteur.
+3.2.7 En vironnemen t de déploiemen t
+Le déploiemen t du framew ork sur le serv eur syfra-lab rep ose sur la con teneurisation
+Do c k er, qui isole les dép endances de c haque comp osan t et garan tit la repro ductibilité
+de l'en vironnemen t d'exécution.
+33

@@ -1,0 +1,9 @@
+/repo/scripts/cpm/live_ros.sh: line 2: set: -
+: invalid option
+set: usage: set [-abefhkmnptuvxBCHP] [-o option-name] [--] [arg ...]
+/repo/scripts/cpm/live_ros.sh: line 3: /opt/ros/humble/setup.bash
+: No such file or directory
+/repo/scripts/cpm/live_ros.sh: line 4: set: -
+: invalid option
+set: usage: set [-abefhkmnptuvxBCHP] [-o option-name] [--] [arg ...]
+python3: can't open file '/repo/scripts/cpm/live_probe.py\r': [Errno 2] No such file or directory

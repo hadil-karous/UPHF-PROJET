@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "overview": 36,
+    "onboard": 37
+  },
+  "errors": [],
+  "source": "sensor.camera.rgb CARLA; PNG saved by the CARLA API",
+  "synthetic_images": false
+}

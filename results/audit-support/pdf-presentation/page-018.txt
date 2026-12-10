@@ -1,0 +1,4 @@
+Score max < 0,35P o i n t P i l l a r s
+0 détection au
+seuil 0,5
+domain gap 1 8

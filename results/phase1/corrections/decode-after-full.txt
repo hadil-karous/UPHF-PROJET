@@ -1,0 +1,104 @@
+CollectivePerceptionMessage ::= {
+    header: ItsPduHeader ::= {
+        protocolVersion: 2
+        messageId: 14
+        stationId: 88
+    }
+    payload: CpmPayload ::= {
+        managementContainer: ManagementContainer ::= {
+            referenceTime: 448538400500
+            referencePosition: ReferencePosition ::= {
+                latitude: 503184295
+                longitude: 35104363
+                positionConfidenceEllipse: PosConfidenceEllipse ::= {
+                    semiMajorConfidence: 4095
+                    semiMinorConfidence: 4095
+                    semiMajorOrientation: 3601
+                }
+                altitude: Altitude ::= {
+                    altitudeValue: 800001
+                    altitudeConfidence: 15 (unavailable)
+                }
+            }
+        }
+        cpmContainers: ConstraintWrappedCpmContainers ::= {
+            WrappedCpmContainer ::= {
+                containerId: 1
+                containerData: OriginatingVehicleContainer ::= {
+                    orientationAngle: Wgs84Angle ::= {
+                        value: 900
+                        confidence: 127
+                    }
+                }
+            }
+            WrappedCpmContainer ::= {
+                containerId: 5
+                containerData: PerceivedObjectContainer ::= {
+                    numberOfPerceivedObjects: 2
+                    perceivedObjects: PerceivedObjects ::= {
+                        PerceivedObject ::= {
+                            objectId: 71
+                            measurementDeltaTime: -100
+                            position: CartesianPosition3dWithConfidence ::= {
+                                xCoordinate: CartesianCoordinateWithConfidence ::= {
+                                    value: 123
+                                    confidence: 4096
+                                }
+                                yCoordinate: CartesianCoordinateWithConfidence ::= {
+                                    value: -235
+                                    confidence: 4096
+                                }
+                            }
+                            velocity: VelocityCartesian ::= {
+                                xVelocity: VelocityComponent ::= {
+                                    value: -300
+                                    confidence: 127
+                                }
+                                yVelocity: VelocityComponent ::= {
+                                    value: 400
+                                    confidence: 127
+                                }
+                            }
+                            classification: ObjectClassDescription ::= {
+                                ObjectClassWithConfidence ::= {
+                                    objectClass: 0
+                                    confidence: 101
+                                }
+                            }
+                        }
+                        PerceivedObject ::= {
+                            objectId: 9
+                            measurementDeltaTime: -100
+                            position: CartesianPosition3dWithConfidence ::= {
+                                xCoordinate: CartesianCoordinateWithConfidence ::= {
+                                    value: 0
+                                    confidence: 4096
+                                }
+                                yCoordinate: CartesianCoordinateWithConfidence ::= {
+                                    value: 0
+                                    confidence: 4096
+                                }
+                            }
+                            velocity: VelocityCartesian ::= {
+                                xVelocity: VelocityComponent ::= {
+                                    value: 0
+                                    confidence: 127
+                                }
+                                yVelocity: VelocityComponent ::= {
+                                    value: 0
+                                    confidence: 127
+                                }
+                            }
+                            classification: ObjectClassDescription ::= {
+                                ObjectClassWithConfidence ::= {
+                                    objectClass: 0
+                                    confidence: 101
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

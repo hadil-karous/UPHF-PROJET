@@ -1,0 +1,20 @@
+{
+  ".gitattributes": "f3b4089db33e84bf861a407d8037ece4734cddeee868941a971af40463c80921",
+  "scripts/a4_browser_check.py": "ea8ac0b0c6eacb172f92b85cfdfe14b4b69ce95ebfab7116fd98ca28dc19e750",
+  "scripts/a4_dashboard.py": "648208759d97bc8ef7e4ae79a284ddf8dbcfbe1a30449c744526eeddbf824007",
+  "scripts/a4_data.py": "565e5114a3071962327149974f21ec978082b15d1ca597f58d88e4978bdfa350",
+  "scripts/a4_demo.py": "74eab7bfb61e0036e73df989dd3bbdd6b344df5959c297db545b3e33b35230ac",
+  "scripts/a4_figures.py": "08ae7e08905d9eb5a20c187c4b8931e0af1e54c7dfd9969d3dc13fda3524e875",
+  "scripts/a4_finalize.py": "80d6315b17e5ef98832d59b3d09118a8cef7e36609f2534bbbed0e0204c13b44",
+  "scripts/a4_regressions.py": "09f27fdaac7762d26c8d2520f6882cb7312eb347c4c87ec70343ecf16ad1f741",
+  "scripts/a4_validate.py": "dda81266b78d942e55180fd6b8f84ad11c9f2970c052aaa22c1c3148a93e4701",
+  "scripts/run-a4-demo.ps1": "40cdfc3c85e0164b2bd6dc67810a77b009b5f662ddf4bdceea9a036c4a8d5c5a",
+  "tests/cpm/test_a4_data.py": "d512e55a4c8533d4157a1f60b0dc91438101ba3d2861791288e932208af3f941",
+  "dashboards/a4/app.js": "0f51c0977e0ddf15aa4b0f9b28b6d1f063695093af0ba3e4d3018ff092836ea0",
+  "dashboards/a4/index.html": "23c5b6d85045a79bdb426f10b4360ffd16276f24d93df4ebe54dff4d5022b215",
+  "scripts/cpm/live_run.py": "42f51acafd14196673200e205b7c986ba442cc2a89b1edafd15d426d7c94a143",
+  "scripts/cpm/live_ros.sh": "0df08b9c5aa2f9e69aaf9cba2889a7c1cc37b770618f99871a96046b6f878714",
+  "scripts/cpm/runtime.py": "03dee8cee5217ee30270a092bcdd3543ceac7c69d43c03d5dbd6d550a8c64b8f",
+  "scripts/cpm/validate_live.py": "78a16e2912fa33c36cd90c94a104b517cbd12c6f6fd9e46f7ff39d4fa5e5d106",
+  "scripts/run_artery_diagnostic.py": "a8c27f146fed23b30ae275b70e4f1e0d093a82a039c35f6d250d86786e0007fe"
+}

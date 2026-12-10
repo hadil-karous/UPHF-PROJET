@@ -1,0 +1,17 @@
+Chapter 4. V alidation exp érimen tale et résultats
+détection sur de nouv eaux exemples CARLA, conrman t qu'il a mémorisé le jeu d'en traînemen t
+sans généraliser.
+Ces résultats on t conduit à privilégier le mo de séman tique comme référence p our les
+v alidations fonctionnelles nécessitan t une p erception stable et une v érité terrain maîtrisée.
+Le mo de fondé sur P oin tPillars et la détection d'images est conserv é dans le framew ork an
+d'étudier les dicultés de transfert de domaine et l'impact des incertitudes de p erception
+sur les messages CPM.
+4.5.2 Mo de séman tique de référence
+Figure 4.18: Boîtes engloban tes pro duites par le FusionDetector autour des v éhicules
+détectés dans la scène CARLA.
+La gure 4.18 mon tre les b oîtes engloban tes 3D pro duites par le FusionDetector sur la
+piste Gyro via. Con trairemen t à P oin tPillars, la fusion séman tique détecte correctemen t
+tous les v éhicules présen ts dans la scène, a v ec un score de conance de 1,0 p our c haque
+ob jet. Ce score traduit l'utilisation des métadonnées du moteur de rendu plutôt qu'une
+inférence probabiliste.
+53

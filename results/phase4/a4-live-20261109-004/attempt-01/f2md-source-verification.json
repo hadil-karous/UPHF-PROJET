@@ -1,0 +1,80 @@
+{
+  "artery-services/cpm/PerceptionCpm.h": {
+    "expected_sha256": "993e10a18148061f6bc109524b726f9a168f8ed165f8ea262da33ee068e3bf35",
+    "actual_sha256": "993e10a18148061f6bc109524b726f9a168f8ed165f8ea262da33ee068e3bf35",
+    "exact": true,
+    "only_crlf_conversion": false
+  },
+  "artery-services/cpm/R2Temporal.h": {
+    "expected_sha256": "d97b4243e02bce4a75c4056296778a2a0a196fe62cfb0115d8070befc5b48722",
+    "actual_sha256": "6a069c79b327fbd37016be88a607642bd4b6082dc36eeec49611d7d09fc38196",
+    "exact": false,
+    "only_crlf_conversion": true
+  },
+  "artery-services/cpm/R2ToLegacy.h": {
+    "expected_sha256": "8e9a01333a1cf304d1de9e4bfafac2183199f65d613d14a92278ac157f6382ce",
+    "actual_sha256": "8e9a01333a1cf304d1de9e4bfafac2183199f65d613d14a92278ac157f6382ce",
+    "exact": true,
+    "only_crlf_conversion": false
+  },
+  "artery-services/cpm/TemporalPlausibility.h": {
+    "expected_sha256": "14c9dd168c156f5ce1a67774d8875eac034a5aae1466764e65ed94e7a9a2551d",
+    "actual_sha256": "e6218d4564c45f53566d59e3daa8ad1f756eb74a3ce2b92823d93830387debf0",
+    "exact": false,
+    "only_crlf_conversion": true
+  },
+  "artery-services/F2MD/F2MD_CPService.h": {
+    "expected_sha256": "3b987d7a2a7d87af60e69ea69d0d5bda33cbc1a377de343e5d02ff2f21d52f97",
+    "actual_sha256": "d8db10e2ddac037a41b4b625b290410318e4b790f34de7f24a975c4e0279dc80",
+    "exact": false,
+    "only_crlf_conversion": true
+  },
+  "artery-services/F2MD/F2MD_CPService.cc": {
+    "expected_sha256": "f9d9ebba14c575590c9d543b049bd33190e5ce96b92f4b554bbe9bac2baebeec",
+    "actual_sha256": "f9d9ebba14c575590c9d543b049bd33190e5ce96b92f4b554bbe9bac2baebeec",
+    "exact": true,
+    "only_crlf_conversion": false
+  },
+  "artery-services/F2MD/F2MD_CPFacility.cc": {
+    "expected_sha256": "7151d72ca4b6bead112fc40df4d1282576af19de7cae5063f492fd2915485c99",
+    "actual_sha256": "556d65d1319e25d4fbf31288579ece907e09f277350c95312e2e6e961965067b",
+    "exact": false,
+    "only_crlf_conversion": true
+  },
+  "artery-services/F2MD/mdFiles/mdChecks/CpmChecks.cc": {
+    "expected_sha256": "933ae4a45b02e00a8f7b70d0d0a14e4254ef215b74081686d2c4eaf2168b95a4",
+    "actual_sha256": "933ae4a45b02e00a8f7b70d0d0a14e4254ef215b74081686d2c4eaf2168b95a4",
+    "exact": true,
+    "only_crlf_conversion": false
+  },
+  "artery-services/F2MD/A3ReplayService.cc": {
+    "expected_sha256": "3dcf84b31be18cc76a6a65d7053e91c6c10fd0c9e70dc44615d4b444268d4f7c",
+    "actual_sha256": "9500ffc18152feeca37359628bc42e8c559459c86c5da0efca1c1ebd38afa660",
+    "exact": false,
+    "only_crlf_conversion": true
+  },
+  "tests/cpm/test_a2.cpp": {
+    "expected_sha256": "eac6980dc10ac1abab559bfa18b2ce2522e080c0d700951f1f33b19736831968",
+    "actual_sha256": "eac6980dc10ac1abab559bfa18b2ce2522e080c0d700951f1f33b19736831968",
+    "exact": true,
+    "only_crlf_conversion": false
+  },
+  "tests/cpm/test_a3.cpp": {
+    "expected_sha256": "4963257c6dfaa7e16f6d5f7e9b3831fce6f99614adbf5210ec1d063c397f6a23",
+    "actual_sha256": "22924fc2dc17bb97aa09ae8e341767ff68fa567ad9ca7a56bfce6f9ecf94b091",
+    "exact": false,
+    "only_crlf_conversion": true
+  },
+  "tests/cpm/test_calibration.cpp": {
+    "expected_sha256": "a2a0dd3dcec1262cf24062d0e5160a4a0c24ee08c3c8f0bfbd17ab4246ff5c54",
+    "actual_sha256": "c496310b4ceb110050d89404d3c0ede4519c3f5eb1cfc30c86d8ef13fdd1bb1d",
+    "exact": false,
+    "only_crlf_conversion": true
+  },
+  "scripts/cpm/a3_build.py": {
+    "expected_sha256": "17887450cceaebbf3052f293300fbab0943576ec93ced47ba0f27146ca747d57",
+    "actual_sha256": "4081d54f61eca3ad32e637542cc50f475d1bbc554fd91f60ce7341b9f363dc08",
+    "exact": false,
+    "only_crlf_conversion": true
+  }
+}

@@ -8,6 +8,7 @@ from pathlib import Path
 
 CHANNELS = ("perception", "cpm", "f2md", "reference")
 FOLDERS = ("raw", "tabular", "graphs", "reference", "annotations", "metadata", "reports")
+FINALIZED = "finalized"
 
 
 def write_json(path, value):
@@ -34,6 +35,11 @@ def json_lines(path):
                         raise ValueError(f"Invalid JSON at {path}:{line_number}: {error}") from error
 
 
+def channel_events(run_dir, channel):
+    yield from json_lines(run_dir / f"{channel}.jsonl")
+    yield from json_lines(run_dir / FINALIZED / f"{channel}.jsonl")
+
+
 def digest(path):
     hasher = hashlib.sha256()
     with Path(path).open("rb") as stream:
@@ -56,9 +62,10 @@ class Recorder:
     No resume: use a new run ID after interruption. Unfinished JSON is an error.
     """
 
-    def __init__(self, root, run_id, metadata=None):
+    def __init__(self, root, run_id, metadata=None, *, segment=None):
         self.root = Path(root)
         self.run_id = safe_id(run_id)
+        self.record_prefix = f"{self.run_id}:{safe_id(segment)}" if segment else self.run_id
         self.lock = threading.RLock()
         self.counts = dict.fromkeys(CHANNELS, 0)
         for folder in FOLDERS:
@@ -77,7 +84,7 @@ class Recorder:
             raise ValueError(f"Unknown capture channel {channel}")
         with self.lock:
             number = self.counts[channel]
-            event = {"record_id": f"{self.run_id}:{channel}:{number:09d}",
+            event = {"record_id": f"{self.record_prefix}:{channel}:{number:09d}",
                      "run_id": self.run_id, "channel": channel, "observer_id": observer_id,
                      "acquisition_monotonic_s": acquisition_monotonic_s,
                      "capture_unix_ns": time.time_ns(), "source": source, "payload": payload}

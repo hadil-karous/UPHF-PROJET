@@ -1,0 +1,834 @@
+[
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-000.uper",
+    "sha256": "02fcd08bea990d48bc2369d12271a344a3b2d62925d1f479e60426f6a3d3e0d6",
+    "receiver": 161,
+    "receive_time_ms": 448538400270,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-001.uper",
+    "sha256": "6bf14a2a3a4bd357bc07ec9cd9b793c3f974422c99fb0e011ad29154373ed01d",
+    "receiver": 161,
+    "receive_time_ms": 448538400390,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-002.uper",
+    "sha256": "d24f380fcf7c7f6821d82cc40a944ef88a3b3607b3c1a0be14c64a7f9861b75a",
+    "receiver": 161,
+    "receive_time_ms": 448538400510,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-004.uper",
+    "sha256": "eec8e502f6c492bf141d6adc47ebadebc3fbf26ef2ab6f17477f69a55e0f81a0",
+    "receiver": 161,
+    "receive_time_ms": 448538400690,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-005.uper",
+    "sha256": "5d7d8f8d6226e7b3306021bb9ba08a3699d97060db76f2ff558c4a8e1184e372",
+    "receiver": 161,
+    "receive_time_ms": 448538400810,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-007.uper",
+    "sha256": "f2e2f0a3a02800f5691f091f1f0b23b72b0eae8a336086206b86c37c49f718c0",
+    "receiver": 161,
+    "receive_time_ms": 448538400990,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-008.uper",
+    "sha256": "623a0aa54070f2e1f3d65d14d1b7725ad80d716c1eeb6d990c47904996088013",
+    "receiver": 161,
+    "receive_time_ms": 448538401110,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-010.uper",
+    "sha256": "a8a91719d124f888d409415f50d0e5b2b1ed61361936ccfdd6607a1bf5b6fb51",
+    "receiver": 161,
+    "receive_time_ms": 448538401290,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-011.uper",
+    "sha256": "01272df20dd195db20b15975abf687abeca1b6dadd20ae4715b27b17658bdfbe",
+    "receiver": 161,
+    "receive_time_ms": 448538401410,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-013.uper",
+    "sha256": "af58cc53cf9f0dc6c80021daba5eaa770f45159885e673c0cbea2c85bb380a88",
+    "receiver": 161,
+    "receive_time_ms": 448538401590,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-014.uper",
+    "sha256": "ecd92828c02c6627f620d4456cf73b2f97c06f198338b97e26892a19823b965a",
+    "receiver": 161,
+    "receive_time_ms": 448538401710,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-016.uper",
+    "sha256": "567251058ca3b37fbcfc4eefd21174990a69db67844542ffaf6351450b5d59cb",
+    "receiver": 161,
+    "receive_time_ms": 448538401890,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-017.uper",
+    "sha256": "881c2609c8e5f4e95650a559b47d37d7eaeec9bcb812f6f3750a53b1a68d015a",
+    "receiver": 161,
+    "receive_time_ms": 448538402010,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-019.uper",
+    "sha256": "db2a9089ff7dcddd44cf2ef59f68b4f94d837e4cd227c193208a5c293e9e2ccc",
+    "receiver": 161,
+    "receive_time_ms": 448538402190,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-020.uper",
+    "sha256": "2bac0043fa9584f4dfb9a59c1bf28be3af9a8cd4483200ee40d585fbfa200e74",
+    "receiver": 161,
+    "receive_time_ms": 448538402310,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-022.uper",
+    "sha256": "086921c88cfcbc39cbcc95da17f5f75a00bb00aa2f5de639e67cee1a56fa835e",
+    "receiver": 161,
+    "receive_time_ms": 448538402490,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-023.uper",
+    "sha256": "1cabc764e631f4004863b47c4f00c5a8021d6a7cf14bd1ae77ab1078fe48631d",
+    "receiver": 161,
+    "receive_time_ms": 448538402610,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-025.uper",
+    "sha256": "e7da7affd2f75dace98eb00a6e9ed6784637904a3950b0bd5ba7b5264f7be7ef",
+    "receiver": 161,
+    "receive_time_ms": 448538402790,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-026.uper",
+    "sha256": "514c1f85f3307fc94f608c22e8687830f682ac98864c600643914b1f215c7226",
+    "receiver": 161,
+    "receive_time_ms": 448538402910,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-028.uper",
+    "sha256": "2ceb40a00d2cdfe9b7248eabe5c74d17260f6c613a6eabec67b0618cb0895d73",
+    "receiver": 161,
+    "receive_time_ms": 448538403090,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-029.uper",
+    "sha256": "26cedb67f5daf219ffea9feaa43fc1a65fb1e83f2ba935de10fac549634a656b",
+    "receiver": 161,
+    "receive_time_ms": 448538403210,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-031.uper",
+    "sha256": "3f7ce4c1463094f1f7dfb55775574c691f4881122dd6128c64d236e38a32ecd1",
+    "receiver": 161,
+    "receive_time_ms": 448538403390,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-032.uper",
+    "sha256": "1ea62757f0dda34c1dc07d389d744a72521a608412185604a1ad4e0c13354eda",
+    "receiver": 161,
+    "receive_time_ms": 448538403510,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-034.uper",
+    "sha256": "8f3451706a71d1108f82e85051ac3b7d48abc68f7d3306a42fc6a1131da4917b",
+    "receiver": 161,
+    "receive_time_ms": 448538403690,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-035.uper",
+    "sha256": "13b8259e4e5ea50f801a79e013f2463230c1706e52e4d0b50d1a78c113b6f6ce",
+    "receiver": 161,
+    "receive_time_ms": 448538403810,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-037.uper",
+    "sha256": "686e85f2e777ebf61df45001021835a9e7074e00dcf43bf8bfa3cb7565f876c4",
+    "receiver": 161,
+    "receive_time_ms": 448538403990,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-000.uper",
+    "sha256": "02fcd08bea990d48bc2369d12271a344a3b2d62925d1f479e60426f6a3d3e0d6",
+    "receiver": 233,
+    "receive_time_ms": 448538400270,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-001.uper",
+    "sha256": "6bf14a2a3a4bd357bc07ec9cd9b793c3f974422c99fb0e011ad29154373ed01d",
+    "receiver": 233,
+    "receive_time_ms": 448538400390,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-002.uper",
+    "sha256": "d24f380fcf7c7f6821d82cc40a944ef88a3b3607b3c1a0be14c64a7f9861b75a",
+    "receiver": 233,
+    "receive_time_ms": 448538400510,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-004.uper",
+    "sha256": "eec8e502f6c492bf141d6adc47ebadebc3fbf26ef2ab6f17477f69a55e0f81a0",
+    "receiver": 233,
+    "receive_time_ms": 448538400690,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-005.uper",
+    "sha256": "5d7d8f8d6226e7b3306021bb9ba08a3699d97060db76f2ff558c4a8e1184e372",
+    "receiver": 233,
+    "receive_time_ms": 448538400810,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-007.uper",
+    "sha256": "f2e2f0a3a02800f5691f091f1f0b23b72b0eae8a336086206b86c37c49f718c0",
+    "receiver": 233,
+    "receive_time_ms": 448538400990,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-008.uper",
+    "sha256": "623a0aa54070f2e1f3d65d14d1b7725ad80d716c1eeb6d990c47904996088013",
+    "receiver": 233,
+    "receive_time_ms": 448538401110,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-010.uper",
+    "sha256": "a8a91719d124f888d409415f50d0e5b2b1ed61361936ccfdd6607a1bf5b6fb51",
+    "receiver": 233,
+    "receive_time_ms": 448538401290,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-011.uper",
+    "sha256": "01272df20dd195db20b15975abf687abeca1b6dadd20ae4715b27b17658bdfbe",
+    "receiver": 233,
+    "receive_time_ms": 448538401410,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-013.uper",
+    "sha256": "af58cc53cf9f0dc6c80021daba5eaa770f45159885e673c0cbea2c85bb380a88",
+    "receiver": 233,
+    "receive_time_ms": 448538401590,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-014.uper",
+    "sha256": "ecd92828c02c6627f620d4456cf73b2f97c06f198338b97e26892a19823b965a",
+    "receiver": 233,
+    "receive_time_ms": 448538401710,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-016.uper",
+    "sha256": "567251058ca3b37fbcfc4eefd21174990a69db67844542ffaf6351450b5d59cb",
+    "receiver": 233,
+    "receive_time_ms": 448538401890,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-017.uper",
+    "sha256": "881c2609c8e5f4e95650a559b47d37d7eaeec9bcb812f6f3750a53b1a68d015a",
+    "receiver": 233,
+    "receive_time_ms": 448538402010,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-019.uper",
+    "sha256": "db2a9089ff7dcddd44cf2ef59f68b4f94d837e4cd227c193208a5c293e9e2ccc",
+    "receiver": 233,
+    "receive_time_ms": 448538402190,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-020.uper",
+    "sha256": "2bac0043fa9584f4dfb9a59c1bf28be3af9a8cd4483200ee40d585fbfa200e74",
+    "receiver": 233,
+    "receive_time_ms": 448538402310,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-022.uper",
+    "sha256": "086921c88cfcbc39cbcc95da17f5f75a00bb00aa2f5de639e67cee1a56fa835e",
+    "receiver": 233,
+    "receive_time_ms": 448538402490,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-023.uper",
+    "sha256": "1cabc764e631f4004863b47c4f00c5a8021d6a7cf14bd1ae77ab1078fe48631d",
+    "receiver": 233,
+    "receive_time_ms": 448538402610,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-025.uper",
+    "sha256": "e7da7affd2f75dace98eb00a6e9ed6784637904a3950b0bd5ba7b5264f7be7ef",
+    "receiver": 233,
+    "receive_time_ms": 448538402790,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-026.uper",
+    "sha256": "514c1f85f3307fc94f608c22e8687830f682ac98864c600643914b1f215c7226",
+    "receiver": 233,
+    "receive_time_ms": 448538402910,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-028.uper",
+    "sha256": "2ceb40a00d2cdfe9b7248eabe5c74d17260f6c613a6eabec67b0618cb0895d73",
+    "receiver": 233,
+    "receive_time_ms": 448538403090,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-029.uper",
+    "sha256": "26cedb67f5daf219ffea9feaa43fc1a65fb1e83f2ba935de10fac549634a656b",
+    "receiver": 233,
+    "receive_time_ms": 448538403210,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-031.uper",
+    "sha256": "3f7ce4c1463094f1f7dfb55775574c691f4881122dd6128c64d236e38a32ecd1",
+    "receiver": 233,
+    "receive_time_ms": 448538403390,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-032.uper",
+    "sha256": "1ea62757f0dda34c1dc07d389d744a72521a608412185604a1ad4e0c13354eda",
+    "receiver": 233,
+    "receive_time_ms": 448538403510,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-034.uper",
+    "sha256": "8f3451706a71d1108f82e85051ac3b7d48abc68f7d3306a42fc6a1131da4917b",
+    "receiver": 233,
+    "receive_time_ms": 448538403690,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-035.uper",
+    "sha256": "13b8259e4e5ea50f801a79e013f2463230c1706e52e4d0b50d1a78c113b6f6ce",
+    "receiver": 233,
+    "receive_time_ms": 448538403810,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  },
+  {
+    "path": "/repo/results/phase4/a4-visual-20261109-01/attempt-01/validation-01/packet-037.uper",
+    "sha256": "686e85f2e777ebf61df45001021835a9e7074e00dcf43bf8bfa3cb7565f876c4",
+    "receiver": 233,
+    "receive_time_ms": 448538403990,
+    "parameters": {
+      "acceleration_m_s2": 3.0,
+      "angular_rate_deg_s": 90.0,
+      "deceleration_m_s2": 4.5,
+      "excess_speed_m_s": 3.0,
+      "expiration_ms": 15000,
+      "maximum_age_ms": 5000,
+      "maximum_interval_ms": 5000,
+      "speed_limit_m_s": 4.1
+    }
+  }
+]

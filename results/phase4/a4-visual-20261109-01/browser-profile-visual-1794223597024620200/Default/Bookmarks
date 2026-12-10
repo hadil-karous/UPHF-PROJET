@@ -1,0 +1,94 @@
+{
+   "checksum": "ef6a5a1d214d4bc4240e88df001b3c78",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13433595755324760",
+            "date_last_used": "13434541015418318",
+            "guid": "8bf5fae3-4242-4c4a-8489-4f17584dcc3d",
+            "id": "7",
+            "name": "Chrome Web Store",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://chromewebstore.google.com/",
+            "visit_count": 2
+         }, {
+            "children": [ {
+               "date_added": "13345811831106735",
+               "date_last_used": "0",
+               "guid": "7d50afee-75d2-4aba-bbbd-63d5947c3a53",
+               "id": "9",
+               "name": "Dell",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www1.euro.dell.com/content/default.aspx?c=eu&l=en&s=gen",
+               "visit_count": 0
+            }, {
+               "date_added": "13345811831106735",
+               "date_last_used": "0",
+               "guid": "415d9a7d-2f6b-41bc-aba5-c105a266d5e1",
+               "id": "10",
+               "name": "Support.Dell.Com",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www.dell.com/support/home",
+               "visit_count": 0
+            } ],
+            "date_added": "13438697214993563",
+            "date_last_used": "0",
+            "date_modified": "0",
+            "guid": "0c082612-7d24-4fb9-894c-584252d4e308",
+            "id": "8",
+            "name": "Dell",
+            "source": "import_fre",
+            "type": "folder"
+         } ],
+         "date_added": "13438697197362006",
+         "date_last_used": "0",
+         "date_modified": "13433595755324760",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Barre des favoris",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13438697197362006",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Autres favoris",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13438697197362006",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Favoris de l’appareil mobile",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13438697197362006",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Espaces de travail",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCPn6CsChAQAAKg4QABgBIAAoBDAAOABAABIAKhhVdXlaUXZUNWwyc1pNWThzd2lLT01BPT1IA6AGDBKsAQgJEqcBChxaemJsUzZDbmwzNkhFU2h1cCtYbzRTSm1QVE09EiQ3ZDUwYWZlZS03NWQyLTRhYmEtYmJiZC02M2Q1OTQ3YzNhNTMYACABKAEw2ui+gJw0OJLYvoCcNECS2L6AnDRKHFQvWitHdzlncTVuemg0QkUrS0RKUjVkTkt0RT1aHiIcWWtibWpPcGo1TTZtT05PN3d3anoxS045aXdRPWUAAAAAwj4CYAISrQEICBKoAQocYW5PWHNGUXFJMG42TmN5MWRyVlNpV0hNU2VNPRIkMGMwODI2MTItN2QyNC00ZmI5LTg5NGMtNTg0MjUyZDRlMzA4GAAgASgBMNnovoCcNDiR2L6AnDRAkdi+gJw0ShxnaVkxWDhLOUZkdkg1bGN5bHVUWHprdHh4ckE9Wh8iHbcvQW1lUEl1V0xKUHRwRVRXZHRWMGJzZEJxd289ZQAAAADCPgJgAhKtAQgKEqgBChxUT1pYR2ZPMXRlOStsSFBueGFhTktnaGtzcFE9EiQ0MTVkOWE3ZC0yZjZiLTQxYmMtYWJhNS1jMTA1YTI2NmQ1ZTEYACABKAEw2+i+gJw0OJLYvoCcNECS2L6AnDRKHG9DQm04SHhXU21ZRk9XQzdzRTUvV3BpSktyaz1aHyIdrE90TXRJUFU1U1Z4R1M5K2x3Qm1iQ1I1cE1DTT1lAAAAAMI+AmACEowBCAMShwEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SJDM1MzI3YTg3LThjZmItNTY4ZC1iNGFiLTUyMDFhNDg3MzAzYRgAIAAoADD8kImCnzM40JSJgp8zQNCUiYKfM0oceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPWUAAAAAwj4CYAASjAEIAhKHAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkNGFiN2M1ZjUtNDJlNy01MWJkLTkyMGEtMjdiNjljNWZlODVkGAAgACgAMPaQiYKfMzjxk4mCnzNA8ZOJgp8zShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9ZQAAAADCPgJgABKsAQgHEqcBChxMM3RjZHlzSUFPaG03bVUxNnJ4ZVV1VjhYUVU9EiQ4YmY1ZmFlMy00MjQyLTRjNGEtODQ4OS00ZjE3NTg0ZGNjM2QYACAAKAAwvJfTwow0OOSp9f+INEDkqfX/iDRKHHplc05ndlRNZFUvdDdUWm9PTGF6OTRKSzNkaz1aHiIcbkp2b1M1VGZxaGV2Z3BGcEh4c2tRcjhxRU5NPWUS0pWUwj4CYAUSjAEIARKHAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkNzM4MDA1MmMtNWZiNy01MWY5LTllNmUtNDk4NTZiYThmYTkzGAAgACgAMPWQiYKfMzjXk4mCnzNA15OJgp8zShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9ZQAAAADCPgJgABKMAQgFEocBChx3UkJyWkwrNlBBOWF2S2dqTlA3SlhETGNmdnM9EiQ5MTg3ZDIyMC0xODU5LTVhZjctYjAwYy02MzQzZjE4MjEzNTYYACAAKAAw+5CJgp8zOKOUiYKfM0CjlImCnzNKHG5teDY1c1FEdnhJOFRnRWV2K0ErbnR0b1NuND1lAAAAAMI+AmAAMAA4AA==",
+   "version": 1
+}

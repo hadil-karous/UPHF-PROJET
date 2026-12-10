@@ -1,0 +1,17 @@
+Chapter 4. V alidation exp érimen tale et résultats
+figures/shm_perceived.png
+Figure 4.19: Con ten u de /dev/shm/perceived_hero : ob jets détectés par le
+FusionDetector et transmis au CarlaPerceptionService .
+La gure 4.19 mon tre le con ten u de la mémoire partagée après traitemen t par le
+FusionDetector . Chaque en trée corresp ond à un v éhicule détecté, a v ec sa p osition
+relativ e en mètres, ses dimensions et son iden tian t. Ces données son t ensuite quan tiées
+en cen timètres et encapsulées dans le PerceivedObjectContainer des messages CPM r2.
+4.5.3 Comparaison des deux mo des
+Les deux mo des de p erception rép onden t à des ob jectifs diéren ts. Le mo de séman tique
+fournit une référence con trôlée, dans laquelle les classes et les iden tian ts d'ob jets pro viennen t
+des métadonnées du sim ulateur. Il est donc adapté à la v alidation de la c haîne CPM, à
+l'étude de la comm unication V2X et à l'év aluation des mécanismes de détection sans
+confondre leurs résultats a v ec des erreurs de p erception.
+Le mo de fondé sur les données brutes s'appuie sur P oin tPillars et sur un détecteur
+d'ob jets appliqué aux images R GB. Il p ermet d'étudier une p erception plus pro c he d'un
+54

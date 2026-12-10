@@ -1,0 +1,54 @@
+{
+  "files_checked": 3249,
+  "changed": [],
+  "containers": {
+    "exfmd-a34-map-03": true,
+    "exfmd-a34-map-02": true,
+    "exfmd-a34-map": true,
+    "exfmd-cpm-a3": true,
+    "exfmd-cpm-a1": true,
+    "exfmd-carla": true,
+    "exfmd-ros": true,
+    "exfmd-artery": true,
+    "pgadmin_ingestion": true,
+    "postgres_db_ingestion": true,
+    "redis-redis-1": true,
+    "rabbit-rabbitmq-1": true,
+    "minio-minio-1": true
+  },
+  "images": {
+    "exfmd-cpm-a3": true,
+    "exfmd-cpm-a1": true,
+    "exfmd-artery": true,
+    "exfmd-ros": true,
+    "exfmd-carla": true
+  },
+  "cleanup": [
+    {
+      "container": "exfmd-carla",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "container": "exfmd-ros",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "container": "exfmd-artery",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "container": "exfmd-cpm-a1",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "container": "exfmd-cpm-a3",
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ],
+  "passed": true
+}

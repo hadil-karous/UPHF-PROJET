@@ -1,0 +1,150 @@
+OMNeT++ Discrete Event Simulation  (C) 1992-2019 Andras Varga, OpenSim Ltd.
+Version: 5.6.2, build: internal, edition: Academic Public License -- NOT FOR COMMERCIAL USE
+See the license for distribution terms and warranty disclaimer
+
+Setting up Cmdenv...
+
+Loading NED files from /artery/src:  153
+Loading NED files from /artery/extern/veins/src/veins:  43
+Loading NED files from /artery/extern/inet/src:  670
+
+Preparing for running configuration General, run #0...
+Assigned runID=General-0-20261106-14:57:01-369
+Setting up network "artery.envmod.World"...
+Initializing...
+
+Running simulation...
+** Event #0   t=0   Elapsed: 1.3e-05s (0m 00s)  0% completed  (0% total)
+     Speed:     ev/sec=0   simsec/sec=0   ev/simsec=0
+     Messages:  created: 24   present: 24   in FES: 6
+CarlaCaService initialized, shm=/dev/shm/agent_0
+CamUdpExportService initialized
+CarlaCaService initialized, shm=/dev/shm/agent_1
+CamUdpExportService initialized
+CarlaCaService initialized, shm=/dev/shm/agent_2
+CamUdpExportService initialized
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476490274
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476512824
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.159476535867
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476490354
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476512908
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.259476535953
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.359476490478
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.359476513038
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.35947653609
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+CarlaCaService: failed to read shm
+CPM_A1_REJECT value outside supported physical range
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9602
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.459476490632
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.4594765132
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.459476536276
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9603
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=161
+CPM_A1_RX station=161
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9604
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=234
+CPM_A1_RX station=234
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9602
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476490787
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476513371
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.559476536511
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9603
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=161
+CPM_A1_RX station=161
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9604
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=234
+CPM_A1_RX station=234
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9602
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=88
+CPM_A1_RX station=88
+PacketCapture: CAM 70 bytes -> UDP 9301
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476490944
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476513553
+CamUdpExportService: exported 26 bytes ASN.1
+CarlaCaService: received CAM from another vehicle at 0.659476536796
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9603
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=161
+CPM_A1_RX station=161
+CarlaCaService: failed to read shm
+PacketCapture: CPM 123 bytes -> UDP 9604
+CPM_A1_TX frame=42 objects=2
+CPM_A1_RX station=234
+CPM_A1_RX station=234
+** Event #502   t=0.7   Elapsed: 2.16886s (0m 02s)  100% completed  (100% total)
+     Speed:     ev/sec=231.459   simsec/sec=0.322752   ev/simsec=717.143
+     Messages:  created: 462   present: 86   in FES: 14
+
+<!> Simulation time limit reached -- at t=0.7s, event #502
+
+Calling finish() at end of Run #0...
+[INFO]	Radio signal arrival computation count = 45
+[INFO]	Transmission count = 15
+[INFO]	Radio frame send count = 45
+[INFO]	Reception computation count = 45
+[INFO]	Interference computation count = 154
+[INFO]	Reception decision computation count = 45
+[INFO]	Listening decision computation count = 64
+[INFO]	Reception cache hit = 85.7143 %
+[INFO]	Interference cache hit = 66.6667 %
+[INFO]	Noise cache hit = 0 %
+[INFO]	SNIR cache hit = 50 %
+[INFO]	Reception decision cache hit = 50 %
+[INFO]	Reception result cache hit = 0 %
+
+End.

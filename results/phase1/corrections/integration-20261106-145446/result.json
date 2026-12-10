@@ -1,0 +1,8 @@
+{
+  "exit_code": 1,
+  "captured_packets": 0,
+  "decoded": [],
+  "r2_rx_logged": false,
+  "tx_logged": false,
+  "scope": "Actual patched Artery service; frozen fixture; 0.7s SUMO; no CARLA/ROS/F2MD"
+}

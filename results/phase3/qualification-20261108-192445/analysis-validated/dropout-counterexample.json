@@ -1,0 +1,66 @@
+{
+  "before": [
+    {
+      "empty_frame": 1,
+      "tracks": 1,
+      "misses": 0
+    },
+    {
+      "empty_frame": 2,
+      "tracks": 1,
+      "misses": 0
+    },
+    {
+      "empty_frame": 3,
+      "tracks": 1,
+      "misses": 0
+    },
+    {
+      "empty_frame": 4,
+      "tracks": 1,
+      "misses": 0
+    },
+    {
+      "empty_frame": 5,
+      "tracks": 1,
+      "misses": 0
+    },
+    {
+      "empty_frame": 6,
+      "tracks": 1,
+      "misses": 0
+    }
+  ],
+  "after": [
+    {
+      "empty_frame": 1,
+      "tracks": 1,
+      "misses": 1
+    },
+    {
+      "empty_frame": 2,
+      "tracks": 1,
+      "misses": 2
+    },
+    {
+      "empty_frame": 3,
+      "tracks": 1,
+      "misses": 3
+    },
+    {
+      "empty_frame": 4,
+      "tracks": 0,
+      "misses": null
+    },
+    {
+      "empty_frame": 5,
+      "tracks": 0,
+      "misses": null
+    },
+    {
+      "empty_frame": 6,
+      "tracks": 0,
+      "misses": null
+    }
+  ]
+}

@@ -1,0 +1,1875 @@
+=== PAGE PDF 1 ===
+École Supérieure des communica tions de
+Tunis - SUP'COM
+Rappor t Pr ojet de fin d'études
+Dév elopp emen t d'un framew ork de
+Sim ulation p our les Systèmes de
+T ransp ort In telligen ts (STI)
+Elab oré par:
+Baati Sarra
+Encadran t :
+Mr A y aida Mar ouane
+Année univ ersitaire: 2025-2026
+
+=== PAGE PDF 2 ===
+Remerciemen ts
+Je tiens à exprimer mes sincères remerciemen ts à mes encadran ts p our leur accompagnemen t
+tout au long de ce pro jet de n d'études. Je remercie tout particulièremen t Mme. Sameh
+Na jeh, mon encadran te académique à l'École Sup érieure des Comm unications de T unis
+(SUPCOM), p our son suivi p édagogique, ses conseils a visés et sa disp onibilité, qui on t
+grandemen t facilité l'organisation et la réussite de ce tra v ail. Je remercie égalemen t
+M. Marw ane A y aida, mon encadran t au lab oratoire, p our son exp ertise tec hnique, son
+accompagnemen t dans la conception et le dév elopp emen t du pro jet, ainsi que p our le
+temps qu'il m'a consacré. Sa guidance a été précieuse p our mener à bien l'asp ect pratique
+et scien tique du pro jet. Je tiens aussi à remercier l'ensem ble des do ctoran ts et mem bres
+de l'équip e du lab oratoire SYFRA p our leur accueil c haleureux, leur disp onibilité et les
+éc hanges enric hissan ts qui on t con tribué à créer un en vironnemen t de tra v ail stim ulan t et
+bien v eillan t. Enn, je remercie mes paren ts p our leur soutien moral et leur encouragemen t
+tout au long de mes études, qui m'on t p ermis de mener à bien ce pro jet dans les meilleures
+conditions. Je remercie égalemen t l'École Sup érieure des Comm unications de T unis
+(SUPCOM) et le lab oratoire p our l'encadremen t académique et les ressources mises à
+ma disp osition.
+i
+
+=== PAGE PDF 3 ===
+Con ten ts
+T able des gures iii
+Liste des T ableaux iv
+Liste des Abréviations v
+In tro duction générale 1
+1 Con texte et Dénition du Pro jet 2
+1.1 Présen tation de l'organisme d'accueil . . . . . . . . . . . . . . . . . . . . . 2
+1.1.1 L'Univ ersité P olytec hnique Hauts-de-F rance (UPHF) . . . . . . . . 2
+1.1.2 L'Institut d'Électronique, de Micro électronique et de Nanotec hnologie
+(IEMN) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.1.3 Le group e COMNUM . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.2 Con texte tec hnique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+1.2.1 Comm unications v éhiculaires V2X . . . . . . . . . . . . . . . . . . . 4
+1.2.2 Messages co op ératifs normalisés par l'ETSI . . . . . . . . . . . . . . 5
+1.2.3 V ulnérabilité des réseaux V2X et b esoin de sim ulation . . . . . . . . 6
+1.3 État de l'art : framew orks de sim ulation p our les STI . . . . . . . . . . . . 7
+1.3.1 F ramew orks couplan t mobilité et comm unication . . . . . . . . . . . 7
+1.3.2 F ramew orks in tégran t la p erception 3D . . . . . . . . . . . . . . . . 8
+1.3.3 P ositionnemen t du pro jet . . . . . . . . . . . . . . . . . . . . . . . 9
+1.4 Problématique et ob jectifs . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1.4.1 Problématique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1.4.2 Ob jectif général . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.4.3 Ob jectifs sp éciques . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.5 Outils et en vironnemen ts utilisés . . . . . . . . . . . . . . . . . . . . . . . . 12
+1.6 En vironnemen t matériel . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+1.6.1 Serv eur de calcul  syfra-lab . . . . . . . . . . . . . . . . . . . . . 13
+1.6.2 Infrastructure réelle  piste UPHF Gyro via et v éhicule Origin DS7 13
+1.7 Syn thèse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+2 F ondemen ts théoriques 15
+2.1 Arc hitecture de référence ETSI ITS et services de messagerie . . . . . . . . 15
+2.1.1 P érimètre normatif et gestion des v ersions . . . . . . . . . . . . . . 15
+2.1.2 Organisation en couc hes . . . . . . . . . . . . . . . . . . . . . . . . 17
+2.1.3 Messages d'a v ertissemen t co op ératif (CAM) . . . . . . . . . . . . . 17
+2.1.4 Service de p erception collectiv e et messages CPM . . . . . . . . . . 18
+ii
+
+=== PAGE PDF 4 ===
+Con ten ts
+3 Conception et implémen tation du framew ork ExFMD-CP 20
+3.1 Arc hitecture générale et in teractions . . . . . . . . . . . . . . . . . . . . . 20
+3.1.1 V ue d'ensem ble . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+3.1.2 Scénarios d'in teraction . . . . . . . . . . . . . . . . . . . . . . . . . 21
+3.2 Mise en ÷uvre des comp osan ts . . . . . . . . . . . . . . . . . . . . . . . . . 25
+3.2.1 Reconstruction de la piste Gyro via . . . . . . . . . . . . . . . . . . 26
+3.2.2 Co-sim ulation CARLASUMOArtery . . . . . . . . . . . . . . . . 26
+3.2.3 Chaîne de p erception collectiv e . . . . . . . . . . . . . . . . . . . . 27
+3.2.4 Services de comm unication V2X . . . . . . . . . . . . . . . . . . . . 30
+3.2.5 In terfaçage a v ec le v éhicule Origin DS7 . . . . . . . . . . . . . . . . 32
+3.2.6 Détection de comp ortemen ts malv eillan ts . . . . . . . . . . . . . . . 33
+3.2.7 En vironnemen t de déploiemen t . . . . . . . . . . . . . . . . . . . . 33
+3.3 Syn thèse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+4 V alidation exp érimen tale et résultats 36
+4.1 Proto cole exp érimen tal et métriques . . . . . . . . . . . . . . . . . . . . . . 36
+4.1.1 Métriques de v alidation . . . . . . . . . . . . . . . . . . . . . . . . . 37
+4.2 V alidation de l'en vironnemen t Gyro via . . . . . . . . . . . . . . . . . . . . 38
+4.2.1 Reconstruction du réseau routier . . . . . . . . . . . . . . . . . . . 38
+4.2.2 In tégration dans CARLA . . . . . . . . . . . . . . . . . . . . . . . . 39
+4.2.3 V alidation du géoréférencemen t . . . . . . . . . . . . . . . . . . . . 40
+4.3 V alidation de la co-sim ulation et du canal V2X . . . . . . . . . . . . . . . . 41
+4.3.1 Cohérence CARLASUMO . . . . . . . . . . . . . . . . . . . . . . . 41
+4.3.2 Mesure de p ortée radio . . . . . . . . . . . . . . . . . . . . . . . . . 41
+4.3.3 T est de con trôle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+4.4 V alidation des services V2X et de l'in terfaçage réel . . . . . . . . . . . . . . 44
+4.4.1 Éc hanges CAM en tre v éhicules sim ulés . . . . . . . . . . . . . . . . 44
+4.4.2 Réception des CAM par le DS7 . . . . . . . . . . . . . . . . . . . . 46
+4.4.3 In tégration de la tra jectoire réelle du DS7 . . . . . . . . . . . . . . 46
+4.4.4 Génération des CPM du v éhicule héros . . . . . . . . . . . . . . . . 48
+4.4.5 Génération des CPM de la RSU . . . . . . . . . . . . . . . . . . . . 49
+4.4.6 Réception des CPM par le DS7 . . . . . . . . . . . . . . . . . . . . 51
+4.5 Év aluation des mo des de p erception . . . . . . . . . . . . . . . . . . . . . . 51
+4.5.1 Mo de fondé sur les données brutes . . . . . . . . . . . . . . . . . . 51
+4.5.2 Mo de séman tique de référence . . . . . . . . . . . . . . . . . . . . . 53
+4.5.3 Comparaison des deux mo des . . . . . . . . . . . . . . . . . . . . . 54
+4.6 Év aluation de la détection d'attaques . . . . . . . . . . . . . . . . . . . . . 55
+4.6.1 Proto cole des scénarios A ddOb j et DropOb j . . . . . . . . . . . . . 55
+4.6.2 Discussion des faux p ositifs et limites . . . . . . . . . . . . . . . . . 56
+4.7 Syn thèse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+Conclusion Générale 58
+iii
+
+=== PAGE PDF 5 ===
+List of Figures
+1.1 Logo de l'UPHF. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+1.2 Site de V alenciennes de l'Institut d'Électronique, de Micro électronique et
+de Nanotec hnologie. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.3 Illustration des mo des de comm unication V2X : V2V et V2I a v ec unités
+RSU. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+1.4 Cas d'usage des CAM : a v ertissemen t de danger dans un virage masqué. . 5
+1.5 Cas d'usage des CPM : détection an ticip ée d'un piéton masqué. . . . . . . 6
+2.1 Arc hitecture de référence d'une station ETSI ITS (d'après ETSI EN 302 665). 17
+2.2 Structure générale de la PDU d'un message CAM (d'après ETSI EN 302 637-
+2). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+2.3 Structure hiérarc hique de la PDU d'un message CPM (d'après ETSI TS 103 324 V2.1.1). 19
+3.1 Arc hitecture globale du framew ork ExFMD-CP . . . . . . . . . . . . . . . . 20
+3.2 Diagramme de séquence : CAM du DS7 réel v ers le ghost T esla. . . . . . . 22
+3.3 Diagramme de séquence : CAM des v éhicules sim ulés v ers le dash b oard DS7. 23
+3.4 Diagramme de séquence : génération CPM par le v éhicule héros. . . . . . . 24
+3.5 Diagramme de séquence : génération CPM par la RSU. . . . . . . . . . . . 25
+3.6 Pip eline de reconstruction de la piste Gyro via dans CARLA. . . . . . . . . 26
+3.7 Arc hitecture du pip eline P oin tPillars. . . . . . . . . . . . . . . . . . . . . . 28
+3.8 Arc hitecture du pip eline de fusion séman tique. . . . . . . . . . . . . . . . . 29
+3.9 Pip eline de génération des messages CAM. . . . . . . . . . . . . . . . . . . 30
+3.10 Pip eline de génération des messages CPM ETSI Release 2. . . . . . . . . . 31
+3.11 Orc hestration des con teneurs Do c k er du framew ork ExFMD-CP . . . . . . . 34
+4.1 T racé de la piste UPHF Gyro via sur Op enStreetMap. . . . . . . . . . . . . 38
+4.2 Imp ort du réseau routier de la piste Gyro via dans RoadRunner R2026a. . . 39
+4.3 Piste UPHF Gyro via dans CARLA 0.9.16 a v ec visualisation des w a yp oin ts. 39
+4.4 Comparaison en tre la piste Gyro via réelle à gauc he et sa reconstruction
+dans CARLA à droite. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+4.5 V alidation de la géoréférence : p oin t v ert dans CARLA (gauc he) et p osition
+corresp ondan te sur Op enStreetMap (droite) . . . . . . . . . . . . . . . . . 40
+4.6 T aux de réception des messages CAM en fonction de la distance en tre les
+deux v éhicules. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+4.7 Réception des messages CAM en tre les v éhicules sim ulés dans Artery/OMNeT++. 44
+4.8 Capture Wireshark des trames ITS-G5 con tenan t les messages CAM émis
+par Artery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45
+4.9 Dash b oard du DS7 ac han t les v éhicules sim ulés reçus via les messages
+CAM. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+iv
+
+=== PAGE PDF 6 ===
+List of Figures
+4.10 T ra jectoire réelle du DS7 extraite des c hiers .trj (13 c hiers, 75 187
+p oin ts, 2,22 km). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+4.11 Ghost T esla dans CARLA suiv an t la tra jectoire réelle du DS7. . . . . . . . 47
+4.12 Capture Wireshark d'une trame CPM r2 émise par le v éhicule héros. . . . 48
+4.13 Logs d'initialisation du RsuPerceptionService dans Artery . . . . . . . . . 49
+4.14 Con ten u de /dev/shm/perceived_rsu_0 : ob jets détectés par la RSU et
+transmis au RsuPerceptionService . . . . . . . . . . . . . . . . . . . . . . 50
+4.15 Réception des CPM sim ulés par le cub e C-ITS du DS7 sur la piste Gyro via. 51
+4.16 Distribution des scores de conance pro duits par P oin tPillars sur des données
+CARLA. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+4.17 Courb e de loss lors du ne-tuning de P oin tPillars sur 431 exemples CARLA. 52
+4.18 Boîtes engloban tes pro duites par le FusionDetector autour des v éhicules
+détectés dans la scène CARLA. . . . . . . . . . . . . . . . . . . . . . . . . 53
+4.19 Con ten u de /dev/shm/perceived_hero : ob jets détectés par le FusionDetector
+et transmis au CarlaPerceptionService . . . . . . . . . . . . . . . . . . . 54
+v
+
+=== PAGE PDF 7 ===
+List of T ables
+1.1 Comparaison des framew orks orien tés mobilité et comm unication V2X. . . 8
+1.2 Comparaison des framew orks selon la p erception, les CPM et la détection
+de comp ortemen ts malv eillan ts. . . . . . . . . . . . . . . . . . . . . . . . . 9
+1.3 Caractéristiques du serv eur de sim ulation syfra-lab. . . . . . . . . . . . . . 13
+2.1 P érimètre normatif ETSI reten u dans le framew ork ExFMD-CP . . . . . . . 16
+4.1 Axes de v alidation et métriques asso ciées. . . . . . . . . . . . . . . . . . . . 37
+4.2 Résultats autour de la zone de coupure. . . . . . . . . . . . . . . . . . . . . 43
+4.3 Comparaison des deux runs : sonde rapide et sonde len te. . . . . . . . . . . 43
+4.4 Comparaison des deux mo des de p erception d'ExFMD-CP . . . . . . . . . . 55
+4.5 P aramètres des scénarios d'attaque CPM. . . . . . . . . . . . . . . . . . . 56
+4.6 Résultats de détection des attaques CPM (v aleurs préliminaires). . . . . . 56
+vi
+
+=== PAGE PDF 8 ===
+Liste des Abréviations
+ASN.1 Abstract Syn tax Notation One
+BTP Basic T ransp ort Proto col
+CAM Co op erativ e A w areness Message
+C-ITS Co op erativ e In telligen t T ransp ort Systems
+CPM Collectiv e P erception Message
+C-V2X Cellular V ehicle-to-Ev erything
+DCC Decen tralized Congestion Con trol
+DDS Data Distribution Service
+DENM Decen tralized En vironmen tal Notication Message
+ETSI Europ ean T elecomm unications Standards Institute
+F2MD F ramew ork for Misb eha vior Detection
+FPR F alse P ositiv e Rate
+GNSS Global Na vigation Satellite System
+ITS In telligen t T ransp ort Systems
+ITS-G5 ITS op erating in the 5 GHz frequency band
+JSON Ja v aScript Ob ject Notation
+LDM Lo cal Dynamic Map
+LiD AR Ligh t Detection And Ranging
+OBU On-Board Unit
+OSM Op enStreetMap
+PKI Public Key Infrastructure
+QoS Qualit y of Service
+R OS 2 Rob ot Op erating System 2
+RSU Road-Side Unit
+SHM Shared Memory
+SUMO Sim ulation of Urban Mobilit y
+TPR T rue P ositiv e Rate
+T raCI T rac Con trol In terface
+UE4 Unreal Engine 4
+UML Unied Mo deling Language
+UPER Unaligned P ac k ed Enco ding Rules
+V2X V ehicle-to-Ev erything
+W GS84 W orld Geo detic System 1984
+vii
+
+=== PAGE PDF 9 ===
+In tro duction générale
+Les systèmes de transp ort in telligen ts co op ératifs rep osen t sur l'éc hange d'informations
+en tre les v éhicules, les infrastructures routières et les autres usagers de la route. Ces
+éc hanges p ermetten t d'améliorer la sécurité, la uidité du trac et la connaissance de
+l'en vironnemen t routier. Grâce aux comm unications en tre v éhicules et infrastructures,
+un v éhicule p eut notammen t être informé d'un danger ou d'un obstacle qu'il ne p eut pas
+détecter directemen t a v ec ses propres capteurs.
+T outefois, ces systèmes soulèv en t de nouv eaux dés. Les informations éc hangées
+doiv en t être ables, car une donnée erronée ou falsiée p eut aecter la prise de décision
+d'un v éhicule connecté. L'étude de ces situations en conditions réelles reste dicile : elle
+demande des mo y ens matériels imp ortan ts et p eut présen ter des risques p our les usagers.
+La sim ulation constitue donc une solution adaptée p our repro duire des scénarios v ariés
+dans un en vironnemen t con trôlé, rép étable et sécurisé.
+Dans ce con texte, ce pro jet consiste à dév elopp er ExFMD-CP , un en vironnemen t
+de sim ulation destiné aux systèmes de transp ort in telligen ts co op ératifs. Son ob jectif
+principal est de réunir, dans un même framew ork, les élémen ts nécessaires p our représen ter
+le déplacemen t des v éhicules, leurs comm unications, leur p erception de l'en vironnemen t
+et leurs in teractions a v ec l'infrastructure routière. Le framew ork in tègre égalemen t des
+données et des équip emen ts issus d'un en vironnemen t réel an de rappro c her les scénarios
+sim ulés des conditions exp érimen tales.
+Cet en vironnemen t p ermet ensuite d'étudier diéren ts cas d'usage liés à la p erception
+collectiv e et à la sécurité des comm unications. Il p eut notammen t être utilisé p our sim uler
+l'éc hange d'informations en tre v éhicules, in tro duire des comp ortemen ts malv eillan ts de
+manière con trôlée et év aluer les mécanismes p ermettan t de détecter des données incohéren tes
+ou falsiées. Ce rapp ort est organisé en quatre c hapitres. Le premier présen te le con texte
+du pro jet, l'état de l'art, la problématique, les ob jectifs et les en vironnemen ts utilisés. Le
+deuxième exp ose les fondemen ts théoriques nécessaires à la compréhension du tra v ail. Le
+troisième décrit la conception et l'implémen tation du framew ork dév elopp é. Le quatrième
+présen te les exp érimen tations conduites et les résultats obten us.
+1
+
+=== PAGE PDF 10 ===
+Chapter 1
+Con texte et Dénition du Pro jet
+Ce c hapitre présen te le con texte, la problématique et les ob jectifs du pro jet, ainsi que
+l'en vironnemen t logiciel et matériel mobilisé p our mettre en place le framew ork ExFMD-
+CP , un en vironnemen t de co-sim ulation haute délité p our les Systèmes de T ransp ort
+In telligen ts (STI), in tégran t la mobilité routière, la comm unication V2X et une p erception
+virtuelle fondée sur des capteurs sim ulés.
+1.1 Présen tation de l'organisme d'accueil
+La présen te section in tro duit l'organisme d'accueil, en mettan t particulièremen t l'accen t
+sur l'institution où le stage s'est déroulé.
+1.1.1 L'Univ ersité P olytec hnique Hauts-de-F rance (UPHF)
+L'Univ ersité P olytec hnique Hauts-de-F rance (UPHF) est une univ ersité publique située à
+V alenciennes, dans le nord de la F rance. Elle a été p érennisée par un décret publié au
+Journal ociel le 9 septem bre 2025, faisan t de l'UPHF le premier grand établissemen t des
+Hauts-de-F rance.
+L'univ ersité adopte un mo dèle  p olytec hnique  unique en F rance, structuré autour de
+deux p ôles principaux : les sciences et tec hnologies, et les h umanités. Cette organisation
+vise à orir à c haque étudian t un parcours p ersonnalisé et in terdisciplinaire.
+L'UPHF compte en viron 14 500 étudian ts, répartis sur 5 campus : V alenciennes Mon t
+Houy , V alenciennes Les T ertiales-Ronzier, Aren b erg, Cam brai et Maub euge. L'univ ersité
+prop ose 160 formations couvran t tous les niv eaux de Licence, Master et Do ctorat, tout
+en fa v orisan t l'in terdisciplinarité et l'inno v ation p édagogique.
+La rec herc he à l'UPHF est structurée autour de 4 grands lab oratoires, don t 2 unités
+mixtes de rec herc he (UMR) asso ciées au CNRS. Les pro jets de rec herc he s'organisen t en
+3 h ubs stratégiques, ciblan t de grands dés so ciétaux et promouv an t l'in terdisciplinarité et
+la transdisciplinarité. L'univ ersité en tretien t égalemen t des collab orations in ternationales,
+notammen t au sein de l'alliance EUNICE, qui regroup e dix établissemen ts europ éens p our
+la mise en ÷uvre d'une nouv elle univ ersité europ éenne.
+Figure 1.1: Logo de l'UPHF.
+2
+
+=== PAGE PDF 11 ===
+Chapter 1. Con texte et Dénition du Pro jet
+1.1.2 L'Institut d'Électronique, de Micro électronique et de Nanotec hnologie
+(IEMN)
+L'IEMN est une unité mixte de rec herc he asso ciée au CNRS (UMR 8520) et à plusieurs
+univ ersités, don t l'Univ ersité P olytec hnique Hauts-de-F rance (UPHF). Il s'agit d'un cen tre
+de rec herc he ma jeur dans le domaine des micro- et nanotec hnologies, couvran t un large
+sp ectre scien tique allan t des nanosciences à l'instrumen tation.
+L'IEMN vise à fa v oriser la collab oration en tre c herc heurs de cultures et disciplines
+diéren tes, en assuran t une con tin uité de connaissances allan t des problématiques fondamen tales
+aux applications pratiques. Près de 500 p ersonnes, don t une cen taine de c herc heurs
+in ternationaux, tra v aillen t sur les diéren ts sites de l'IEMN situés à Villeneuv e-d'Ascq,
+Lille et V alenciennes.
+Le site de V alenciennes, sur le Campus Mon t Houy , disp ose de plusieurs plateformes
+exp érimen tales, telles que :
+ une plateforme de réalisation de capteurs par tec hnique de rep ort et pulv érisation
+catho dique ;
+ une plateforme de caractérisation in terférométrique ;
+ de nom breux mo y ens exp érimen taux p our la rec herc he appliquée.
+Les activités de rec herc he à V alenciennes son t organisées en trois group es et une équip e
+de rec herc he, traitan t notammen t :
+ des comm unications n umériques ;
+ des matériaux et acoustiques p our les micro- et nanosystèmes in tégrés ;
+ des systèmes acousto-optiques et optroniques ;
+ des in teractions des ondes ultrasonores a v ec la matière.
+Figure 1.2: Site de V alenciennes de l'Institut d'Électronique, de Micro électronique et de
+Nanotec hnologie.
+1.1.3 Le group e COMNUM
+Le stage s'est déroulé au sein du group e de rec herc he COMNUM (Comm unications Numériques)
+de l'IEMN, sous la sup ervision de M. Marw ane A y aida. Le group e COMNUM est sp écialisé
+dans les tec hniques de traitemen t du signal appliquées aux systèmes de comm unications
+3
+
+=== PAGE PDF 12 ===
+Chapter 1. Con texte et Dénition du Pro jet
+n umériques, a v ec un fo cus sur la couc he ph ysique et les récepteurs. Ses activités s'étenden t
+égalemen t à la sécurité des systèmes de transp ort in telligen ts co op ératifs (C-ITS), domaine
+dans lequel s'inscrit directemen t le présen t pro jet.
+A doptan t une appro c he  de b out en b out  , le group e dév elopp e des systèmes
+de télécomm unications inno v an ts, optimisan t le compromis p erformance/complexité et
+les transmissions m ultimédia (images et vidéo). Les domaines d'application incluen t
+notammen t la sécurité des transp orts, les comm unications radiofréquences, les réseaux
+m ulti-cellulaires et les comm unications radio-optiques sur bre.
+La rec herc he actuelle du group e se concen tre sur l'in telligence articielle em barquée
+et la cyb ersécurité, a v ec des applications dans :
+ l'optimisation de transmissions vidéo et systèmes de comm unication ;
+ la détection et l'attén uation d'attaques dans les systèmes de transp ort in telligen ts
+co op ératifs (C-ITS) et l'industrie du futur ;
+ le prolage et la détection d'acteurs malv eillan ts sur les réseaux so ciaux en utilisan t
+des mo dèles de t yp e LLM ( L ar ge L anguage Mo dels ).
+Le group e particip e égalemen t à des pro jets in ternationaux et transfron taliers, comme
+le pro jet In terreg CrossS3 SecuW eb, qui vise à renforcer la sécurité des données dans
+les en treprises et organisations, en exploran t l'utilisation de tec hnologies telles que la
+blo c k c hain, l'In ternet quan tique, la 5G, l'IA et l'IoT.
+C'est dans ce con texte de rec herc he sur la sécurité des C-ITS que s'inscrit le présen t
+pro jet de n d'études, don t l'ob jet est le dév elopp emen t du framew ork ExFMD-CP p our
+la détection d'attaques sur les messages de p erception collectiv e.
+1.2 Con texte tec hnique
+A v an t de présen ter les asp ects scien tiques du stage, il est essen tiel de situer les tra v aux
+dans leur con texte général et de rapp eler les standards et proto coles sur lesquels rep ose
+la comm unication V2X.
+1.2.1 Comm unications v éhiculaires V2X
+Les comm unications de t yp e V ehicle-to-Everything (V2X) désignen t l'ensem ble des éc hanges
+de données en tre un v éhicule et son en vironnemen t immédiat : autres v éhicules (V2V),
+infrastructure routière (V2I), piétons (V2P) et réseau cellulaire (V2N). La comm unication
+V2I s'appuie notammen t sur les unités de b ord de route ( R o ad-Side Units , RSU),
+des équip emen ts xes installés le long des routes ou aux in tersections, qui éc hangen t
+des messages a v ec les v éhicules à pro ximité et relaien t les informations de trac. Ces
+comm unications s'inscriv en t dans le cadre plus large des Systèmes de T ransp ort In telligen ts
+(ITS), don t l'ob jectif est d'améliorer la sécurité, l'ecacité et la uidité du trac routier.
+Du p oin t de vue tec hnologique, deux familles co existen t aujourd'h ui : le DSR C
+( De dic ate d Short-R ange Communic ations ), basé sur le standard IEEE 802.11p (ITS-G5
+en Europ e), et le C-V2X ( Cel lular V2X ), standardisé par le 3GPP via L TE-V2X et
+5G NR V2X. Ces deux appro c hes dièren t notammen t en termes de latence, de p ortée et
+de cas d'usage supp ortés.
+4
+
+=== PAGE PDF 13 ===
+Chapter 1. Con texte et Dénition du Pro jet
+Figure 1.3: Illustration des mo des de comm unication V2X : V2V et V2I a v ec unités
+RSU.
+1.2.2 Messages co op ératifs normalisés par l'ETSI
+Dans le con texte europ éen des systèmes de transp ort in telligen ts co op ératifs (C-ITS,
+Co op er ative ITS ), l'ETSI dénit un ensem ble de messages normalisés p our les éc hanges
+en tre v éhicules et infrastructure. Deux d'en tre eux son t au c÷ur du présen t pro jet :
+ les CAM ( Co op er ative A war eness Messages , ETSI EN 302 637-2), émis p ério diquemen t
+par c haque v éhicule et transmettan t son état cinématique (p osition, vitesse, cap),
+assuran t ainsi la conscience co op érativ e en tre v éhicules v oisins.
+Figure 1.4: Cas d'usage des CAM : a v ertissemen t de danger dans un virage masqué.
+Exemple d'usage : Comme l'illustre la gure 1.4, un v éhicule souhaite dépasser un
+camion mais sa visibilité est blo quée. Un v éhicule arriv an t en sens in v erse émet des
+CAM que le v éhicule suiv eur reçoit, lui p ermettan t de détecter le risque de collision
+sans ligne de vue directe.
+5
+
+=== PAGE PDF 14 ===
+Chapter 1. Con texte et Dénition du Pro jet
+ les CPM ( Col le ctive Per c eption Messages ), dénis par ETSI TS 103 324 dans le
+p érimètre Release 2 reten u dans ce pro jet [ ? ], qui p ermetten t à un v éhicule de
+partager a v ec ses v oisins les ob jets détectés par ses capteurs (LiD AR, caméras,
+radar), enric hissan t ainsi la p erception collectiv e au-delà du c hamp de vision propre
+de c haque v éhicule.
+Figure 1.5: Cas d'usage des CPM : détection an ticip ée d'un piéton masqué.
+Exemple d'usage : Comme le mon tre la gure 1.5, un piéton tra v erse derrière une camionnette
+masquan t la vue d'un v éhicule arriv an t. La camionnette ou une RSU capte le piéton via ses
+capteurs, génère un CPM et le retransmet au v éhicule arriv an t, lui p ermettan t d'eectuer
+un freinage d'urgence an ticip é.
+1.2.3 V ulnérabilité des réseaux V2X et b esoin de sim ulation
+Bien que ces éc hanges de données amélioren t la p erception globale des v éhicules, ils
+ouvren t égalemen t une surface d'attaque critique. Les réseaux V2X et les messages
+co op ératifs (CAM/CPM) son t in trinsèquemen t vulnérables à div erses formes d'attaques
+logiques et cyb er-ph ysiques : de l'injection d'informations falsiées (comme l'a jout d'obstacles
+fan tômes) à la suppression délib érée de données de p erception. Un acteur malv eillan t
+altéran t ces messages p eut ainsi compromettre la prise de décision des v éhicules autonomes
+ou connectés en vironnan ts.
+Év aluer des mécanismes de détection face à ces vulnérabilités sur des v éhicules réels en
+circulation se heurte toutefois à des obstacles rédhibitoires : des coûts élev és, un manque
+d'infrastructure déplo y ée, et surtout des risques ma jeurs p our la sécurité ph ysique des
+usagers. Injecter une fausse alerte ou masquer un piéton dans un en vironnemen t réel
+p ourrait pro v o quer des freinages d'urgence injustiés ou des collisions.
+La v alidation exp érimen tale sur v oie publique étan t impraticable, la sim ulation s'imp ose
+comme l'alternativ e indisp ensable. Elle p ermet de repro duire en toute sécurité des scénarios
+d'attaque agressifs, de garan tir une rép étabilité parfaite des tests et de disp oser d'une
+v érité terrain exacte ( gr ound truth ) p our év aluer ob jectiv emen t les p erformances de détection.
+Comme aucun sim ulateur isolé ne couvre sim ultanémen t la mobilité routière, la propagation
+réseau V2X et la p erception 3D haute délité, l'appro c he reten ue dans ce tra v ail rep ose
+6
+
+=== PAGE PDF 15 ===
+Chapter 1. Con texte et Dénition du Pro jet
+sur une co-sim ulation m ulti-sim ulateurs sync hronisée, don t les comp osan ts son t présen tés
+à la section 1.5.
+1.3 État de l'art : framew orks de sim ulation p our les
+STI
+La sim ulation des Systèmes de T ransp ort In telligen ts Co op ératifs ( Co op er ative Intel ligent
+T r ansp ort Systems , C-ITS) mobilise plusieurs dimensions complémen taires. La première
+est la mobilité , qui décrit les déplacemen ts, in teractions et tra jectoires des v éhicules sur
+le réseau routier. La deuxième est la comm unication V2X , qui mo délise la transmission
+des messages en tre v éhicules, infrastructures et autres usagers. La troisième est la p erception ,
+qui représen te l'acquisition et le traitemen t de données issues de capteurs tels que les
+caméras, LiD AR, radars ou capteurs GNSS.
+Ces trois dimensions son t généralemen t prises en c harge par des outils sp écialisés : un
+sim ulateur de trac p our la mobilité, un sim ulateur réseau à év énemen ts discrets p our la
+comm unication, et un sim ulateur 3D p our la scène routière ainsi que les capteurs virtuels.
+La co-sim ulation consiste à in terconnecter ces outils an d'exploiter leurs capacités
+resp ectiv es, tout en main tenan t une cohérence temp orelle, géométrique et séman tique
+en tre les données éc hangées.
+L'analyse des solutions existan tes est réalisée selon les critères suiv an ts :
+ la prise en c harge de la mobilité routière et des tra jectoires des v éhicules ;
+ la disp onibilité d'une sim ulation réseau V2X et d'un mo dèle de propagation radio ;
+ le niv eau de compatibilité a v ec l'écosystème ETSI C-ITS, notammen t p our GeoNet w orking,
+BTP et les services de la couc he F acilities ;
+ la prise en c harge explicite des messages CAM, DENM et CPM, en distinguan t les
+fonctions disp onibles nativ emen t de celles a joutées par extension ;
+ la présence d'une p erception 3D par capteurs virtuels ou par mo dèles simpliés ;
+ l'in tégration év en tuelle d'un mécanisme de détection de comp ortemen ts malv eillan ts
+;
+ la p ossibilité d'utiliser des données réelles, des tra jectoires enregistrées ou une
+appro c he de t yp e har dwar e-in-the-lo op .
+Cette grille d'analyse p ermet de comparer les framew orks sur la base de leurs fonctionnalités
+eectiv emen t disp onibles. Elle évite notammen t d'assimiler la présence d'une comm unication
+V2X générique à une conformité complète a v ec les sp écications ETSI, ou la présence d'un
+sim ulateur 3D à une c haîne complète de p erception et de génération de CPM.
+1.3.1 F ramew orks couplan t mobilité et comm unication
+Les framew orks historiques de sim ulation des réseaux v éhiculaires son t principalemen t
+orien tés v ers le couplage en tre mobilité routière et comm unication sans l. Ils son t
+7
+
+=== PAGE PDF 16 ===
+Chapter 1. Con texte et Dénition du Pro jet
+particulièremen t adaptés à l'étude des p erformances réseau, de la propagation radio, de
+la congestion du canal et des services de sécurité routière fondés sur les messages V2X.
+V eins asso cie SUMO et OMNeT++ au mo y en de l'in terface T raCI et fournit un
+so cle op en-source largemen t utilisé p our la co-sim ulation mobilitéréseau v éhiculaire [ ? ].
+Artery s'inscrit dans cet écosystème et cible plus sp éciquemen t la sim ulation ITS-G5
+europ éenne en s'appuy an t notammen t sur V anetza p our les mécanismes GeoNet w orking
+et BTP [ ? , ? ]. VENTOS rep ose égalemen t sur SUMO et OMNeT++, mais s'orien te
+v ers la pile IEEE W A VE et prop ose des p ossibilités d'in tégration de t yp e har dwar e-in-
+the-lo op [ ? ].
+Le tableau 1.1 syn thétise leurs principales caractéristiques p our les dimensions mobilité,
+réseau et in terop érabilité C-ITS.
+T able 1.1: Comparaison des framew orks orien tés mobilité et comm unication V2X.
+F ramew ork Mobilité Sim ulation V2X Pile ETSI ITS-G5 HIL
+V eins Oui Oui P artiel Non
+Artery Oui Oui Oui Non
+VENTOS Oui Oui Non Oui
+V aN3T win Oui Oui Oui Non
+Le tableau 1.1 mon tre que les framew orks orien tés réseau fournissen t un b on niv eau de
+réalisme p our la mobilité et la comm unication V2X. Cep endan t, ils rep osen t généralemen t
+sur des mo dèles de p erception simpliés et ne repro duisen t pas directemen t l'acquisition
+d'informations par des capteurs LiD AR, caméra ou radar.
+1.3.2 F ramew orks in tégran t la p erception 3D
+Les b esoins de conduite autonome et de p erception co op érativ e on t conduit à asso cier les
+sim ulateurs réseau à des en vironnemen ts 3D tels que CARLA. Con trairemen t aux mo dèles
+géométriques simpliés, ces en vironnemen ts p ermetten t de représen ter la scène routière,
+les obstacles, les o ccultations, les capteurs virtuels et les ob jets détectés par les v éhicules
+ou les RSU.
+CARLA fournit un en vironnemen t de conduite autonome en trois dimensions ainsi
+que des capteurs virtuels congurables. Il p eut être in terconnecté à des framew orks de
+comm unication ou de conduite co op érativ e tels que V aN3T win et Op enCD A. Op enCD A
+facilite notammen t l'exp érimen tation de fonctions co op érativ es de p erception, de fusion
+et de con trôle dans CARLA [ ? ]. T outefois, la présence d'une liaison V2X dans un tel
+framew ork ne garan tit pas à elle seule une implémen tation complète de la pile ETSI
+ITS-G5 ni du format exact de CPM étudié.
+Le tableau 1.2 compare les solutions selon leurs capacités de p erception, leur supp ort
+des CPM, la présence de mécanismes de détection et leur capacité à exploiter des données
+réelles.
+8
+
+=== PAGE PDF 17 ===
+Chapter 1. Con texte et Dénition du Pro jet
+T able 1.2: Comparaison des framew orks selon la p erception, les CPM et la détection de
+comp ortemen ts malv eillan ts.
+F ramew ork P erception 3D CPM ETSI Détection d'attaques Données réelles / HIL
+V eins Non Non Non Extension
+Artery Non Extension Extension Non
+VENTOS Non Non Non HIL
+V aN3T win Non Oui Non Non
+V aN3T winCARLA / Op enCD A Oui P artiel Non Non
+ExFMD-CP Oui Oui (R2) Oui Oui (ITS-G5 + DS7 réel)
+Le terme Oui asso cié à la p erception 3D dans le tableau ne désigne pas une p erception
+ph ysique réelle. Il indique une p erception virtuelle , pro duite à partir de capteurs sim ulés
+dans un en vironnemen t 3D. Dans le cas d'ExFMD-CP , les capteurs séman tiques de CARLA
+p ermetten t d'obtenir des étiquettes de référence con trôlées par le sim ulateur, ce qui facilite
+l'év aluation du pip eline CPM et isole les eets liés à la comm unication V2X.
+1.3.3 P ositionnemen t du pro jet
+Les tableaux 1.1 et 1.2 metten t en évidence une complémen tarité en tre les appro c hes
+existan tes. Les framew orks tels que V eins, Artery et VENTOS oren t des mécanismes
+solides de co-sim ulation en tre trac routier et comm unication V2X, mais ne fournissen t
+généralemen t pas de p erception 3D complète. Les appro c hes fondées sur CARLA et
+Op enCD A app orten t une représen tation plus ric he de l'en vironnemen t et des capteurs,
+mais le niv eau de compatibilité a v ec les sp écications ETSI et les formats CPM doit être
+v érié p our c haque in tégration.
+Dans le p érimètre des framew orks op en-source étudiés, aucune solution iden tiée ne
+fournit directemen t, sans extension sp écique, l'ensem ble des fonctionnalités requises p our
+ce pro jet : mobilité routière, p erception virtuelle par capteurs 3D, comm unication ITS-
+G5, génération de CPM selon le p érimètre ETSI TS 103 324 Release 2, détection de
+comp ortemen ts malv eillan ts et exploitation de tra jectoires asso ciées à une infrastructure
+d'essai réelle.
+ExFMD-CP se p ositionne ainsi comme une in tégration de comp osan ts op en-source
+complémen taires et comme une extension de leurs fonctionnalités. SUMO assure la
+mobilité et la géométrie du réseau routier ; CARLA fournit l'en vironnemen t 3D et les
+capteurs virtuels ; Artery/OMNeT++ assure la sim ulation de la comm unication ITS-
+G5. Les con tributions sp éciques du pro jet concernen t d'ab ord la construction d'une
+c haîne de co-sim ulation cohéren te en tre mobilité, comm unication et p erception virtuelle.
+Elles incluen t la reconstruction de la piste UPHF Gyro via, l'in tégration des tra jectoires
+du v éhicule Origin DS7, le couplage bidirectionnel a v ec son cub e C-ITS, la génération
+de CPM Release 2, puis l'adaptation de ces messages au mo dule F2MD an d'étudier
+l'injection et la détection de comp ortemen ts malv eillan ts.
+Le framew ork in tègre égalemen t une b oucle exp érimen tale a v ec le v éhicule réel. Le
+cub e C-ITS em barqué dans l'Origin DS7 transmet des CAM reçus par le framew ork.
+Ces informations son t utilisées p our mettre à jour en temps réel la p osition, la vitesse
+et l'orien tation d'un v éhicule fan tôme dans CARLA. Dans le sens in v erse, les CAM
+générés par les v éhicules sim ulés son t exp ortés v ers l'équip emen t ITS-G5 du DS7 réel.
+9
+
+=== PAGE PDF 18 ===
+Chapter 1. Con texte et Dénition du Pro jet
+Cette comm unication bidirectionnelle p ermet de v alider l'in terfaçage en tre les comp osan ts
+sim ulés et une station ITS ph ysique dans un en vironnemen t con trôlé.
+1.4 Problématique et ob jectifs
+1.4.1 Problématique
+Les tra v aux présen tés dans l'état de l'art metten t en évidence une couv erture fragmen tée
+des b esoins de sim ulation des systèmes de transp ort in telligen ts co op ératifs. Certaines
+solutions privilégien t la mobilité routière et la sim ulation des comm unications V2X, tandis
+que d'autres in tègren t une scène 3D et des capteurs virtuels. T outefois, dans le p érimètre
+des solutions op en-source étudiées, l'in tégration conjoin te d'une mobilité cohéren te, d'une
+p erception virtuelle, d'une comm unication ITS-G5, d'un supp ort CPM selon le p érimètre
+ETSI Release 2 et d'un in terfaçage a v ec un v éhicule réel nécessite généralemen t des
+extensions sp éciques.
+Le b esoin principal de ce pro jet consiste donc à construire un en vironnemen t de co-
+sim ulation unié, réaliste et réutilisable p our l'étude des systèmes C-ITS. Cet en vironnemen t
+doit p ermettre de sync hroniser les sim ulateurs, d'assurer la cohérence des p ositions et
+des rep ères géographiques, de faire circuler les données de p erception v ers la pile de
+comm unication V2X et d'in teragir a v ec une station ITS-G5 ph ysique. Une fois cette
+infrastructure établie, elle p eut être utilisée p our étudier diéren ts services co op ératifs,
+don t la p erception collectiv e et la sécurité des messages CPM. Ce pro jet c herc he à rép ondre
+à la question suiv an te :
+Comment c onc evoir un envir onnement de c o-simulation haute délité, gé ométriquement
+c ohér ent et extensible, c ombinant mobilité r outièr e, c ommunic ation V2X, p er c eption
+virtuel le p ar c apteurs simulés et interfaçage ave c une station ITS-G5 physique,
+an de r epr o duir e des sc énarios C-ITS r é alistes et de p ermettr e l'évaluation de
+servic es c o op ér atifs tels que la p er c eption c ol le ctive et la déte ction de c omp ortements
+malveil lants ?
+Cette problématique soulèv e trois dés tec hniques principaux :
+1. La cohérence géométrique et temp orelle en tre sim ulateurs. Dans une
+co-sim ulation asso cian t CARLA, SUMO et Artery , les v éhicules son t représen tés
+sim ultanémen t dans plusieurs moteurs disp osan t de leurs propres rep ères, horloges
+et mo dèles de mobilité. La p osition utilisée par CARLA p our la scène 3D et les
+capteurs doit rester cohéren te a v ec celle fournie par SUMO au mo dèle radio et
+a v ec celle transmise dans les messages V2X. Sans cette cohérence, les distances,
+les in teractions en tre v éhicules et les résultats de propagation radio p erden t leur
+signication ph ysique.
+2. L'in tégration de la p erception collectiv e dans la c haîne V2X. Les ob jets
+extraits des capteurs virtuels de CARLA doiv en t être transformés, suivis dans le
+temps, exprimés dans le rep ère approprié puis transmis à la pile de comm unication.
+Cette c haîne implique la con v ersion des co ordonnées, la quan tication des données
+et la génération de CPM conformes au p érimètre ETSI TS 103 324 Release 2 reten u
+dans le pro jet.
+10
+
+=== PAGE PDF 19 ===
+Chapter 1. Con texte et Dénition du Pro jet
+3. L'in terfaçage a v ec l'infrastructure exp érimen tale réelle. L'en vironnemen t
+de sim ulation doit p ouv oir exploiter les tra jectoires issues du v éhicule Origin DS7
+et in teragir a v ec son cub e C-ITS. Cela imp ose de recev oir les CAM émis par le
+v éhicule réel, de con v ertir ses informations cinématiques p our sync hroniser son
+v éhicule fan tôme dans CARLA, puis d'exp orter les CAM générés par les v éhicules
+sim ulés v ers l'équip emen t ITS-G5 ph ysique.
+1.4.2 Ob jectif général
+L'ob jectif principal du pro jet est de concev oir, implémen ter et v alider ExFMD-CP
+( Extende d F r amework for Misb ehavior Dete ction in Col le ctive Per c eption ), un en vironnemen t
+de co-sim ulation réaliste p our les systèmes de transp ort in telligen ts co op ératifs. Le
+framew ork vise à in tégrer de manière cohéren te la mobilité routière, la p erception virtuelle
+par capteurs sim ulés, les comm unications V2X ITS-G5 et l'in terfaçage a v ec un v éhicule
+réel équip é d'une station C-ITS.
+Cet en vironnemen t constitue une plateforme exp érimen tale réutilisable p our l'étude
+et l'év aluation de services co op ératifs, notammen t la génération de messages de p erception
+collectiv e (CPM), l'injection con trôlée d'attaques et l'év aluation de mécanismes de détection
+de comp ortemen ts malv eillan ts.
+1.4.3 Ob jectifs sp éciques
+P our atteindre cet ob jectif général, le pro jet se xe les ob jectifs sp éciques suiv an ts :
+ Mettre en place une co-sim ulation sync hronisée asso cian t SUMO p our la mobilité
+routière, CARLA p our la scène 3D et la p erception virtuelle, et Artery/OMNeT++
+p our les comm unications V2X ITS-G5.
+ Assurer la cohérence géométrique et temp orelle en tre CARLA, SUMO et Artery ,
+notammen t par la sync hronisation de la p osition des v éhicules et par la con v ersion
+en tre les rep ères lo caux et les co ordonnées géographiques utilisées dans les messages
+V2X.
+ Dév elopp er une c haîne de p erception virtuelle fondée sur les capteurs séman tiques
+de CARLA, p ermettan t d'extraire, suivre et transmettre les ob jets p erçus depuis
+les v éhicules et les RSU.
+ Générer des messages CPM suiv an t le p érimètre de la sp écication ETSI TS 103 324
+Release 2 à partir des ob jets pro duits par le pip eline de p erception.
+ In tégrer le v éhicule Origin DS7 et son cub e C-ITS dans une b oucle de comm unication
+bidirectionnelle, en recev an t les CAM émis par le v éhicule réel et en transmettan t
+les CAM des v éhicules sim ulés v ers son équip emen t ITS-G5.
+ Exploiter les tra jectoires enregistrées sur la piste UPHF Gyro via an de rejouer des
+prols de conduite réels dans l'en vironnemen t de sim ulation.
+ Dév elopp er un adaptateur r2 → r1 an de p ermettre l'exploitation des CPM pro duits
+par le framew ork par le mo dule de détection F2MD.
+11
+
+=== PAGE PDF 20 ===
+Chapter 1. Con texte et Dénition du Pro jet
+ Concev oir des scénarios paramétrables d'injection d'attaques sur les CPM, notammen t
+l'a jout d'ob jets fan tômes ( A ddObj ), la suppression d'ob jets réels ( Dr opObj ) et la
+falsication de paramètres cinématiques.
+ Év aluer les mécanismes de détection de comp ortemen ts malv eillan ts à l'aide de
+métriques telles que le taux de vraie détection ( T rue Positive R ate , TPR), le taux
+de fausse alarme ( F alse Positive R ate , FPR) et la latence de détection.
+1.5 Outils et en vironnemen ts utilisés
+La mise en ÷uvre du framew ork ExFMD-CP rep ose sur un ensem ble d'outils op en-
+source, c hacun couvran t une dimension de la co-sim ulation (mobilité, comm unication,
+p erception), reliés en tre eux au sein d'une c haîne uniée. Cette section présen te les outils
+reten us et justie leur c hoix.
+ SUMO ( Simulation of Urb an MObility ) : sim ulateur de trac microscopique op en-
+source, reten u p our la mo délisation de la mobilité des v éhicules. Il génère des ux de
+trac réalistes et fournit, p our c haque v éhicule, sa p osition et son état cinématique.
+Son in terface de con trôle T raCI p ermet de piloter la sim ulation depuis un pro cessus
+externe, ce qui rend p ossible sa sync hronisation a v ec CARLA et Artery . SUMO joue
+égalemen t un rôle cen tral dans la co-sim ulation : c'est lui qui fournit la mobilité
+des n÷uds radio à Artery  et donc les distances que le mo dèle de propagation
+V2X utilise p our calculer l'attén uation du signal.
+ Artery / OMNeT++ / V anetza : OMNeT++ est un en vironnemen t de sim ulation
+à év énemen ts discrets. Artery est un framew ork de sim ulation V2X orien té ITS-
+G5, construit dans l'écosystème OMNeT++ et s'appuy an t notammen t sur V anetza
+p our les mécanismes de comm unication ITS tels que GeoNet w orking et BTP [ ? , ? , ? ].
+Artery constitue le so cle réseau du framew ork ExFMD-CP . Les services CAM/CPM,
+le supp ort du p érimètre ETSI TS 103 324 Release 2 et les adaptateurs nécessaires
+à l'exploitation de F2MD son t in tégrés ou étendus dans le cadre de ce pro jet. C'est
+dans cette couc he que son t enco dés et déco dés les messages V2X et qu'est év aluée la
+détection de comp ortemen ts malv eillan ts via le mo dule F2MD. Artery a été reten u
+p our sa conformité aux standards europ éens et sa capacité à s'in terfacer a v ec SUMO
+via T raCI.
+ CARLA : sim ulateur de conduite autonome haute délité, bâti sur le moteur
+Unreal Engine 4 [ ? , ? ]. Il fournit un en vironnemen t 3D et une suite de capteurs
+virtuels congurables, notammen t des LiD AR, caméras séman tiques et capteurs
+GNSS, attac hables aux v éhicules et aux RSU. Son arc hitecture serv eur/clien t et son
+API Python p ermetten t de p ersonnaliser les v éhicules connectés et de congurer
+le pip eline de p erception virtuelle. Les ob jets extraits des capteurs son t transmis
+à Artery via un mécanisme de mémoire partagée dév elopp é dans le cadre de ce
+pro jet. CARLA a été reten u p our sa ric hesse de représen tation 3D et ses capacités
+de sim ulation de capteurs.
+ R OS2 ( R ob ot Op er ating System 2 ) : in tergiciel de comm unication in ter-pro cessus,
+utilisé p our relier les comp osan ts du framew ork. Les données de p erception, les
+12
+
+=== PAGE PDF 21 ===
+Chapter 1. Con texte et Dénition du Pro jet
+messages V2X déco dés et les commandes de con trôle transiten t par des topics
+standardisés, ce qui assure un couplage mo dulaire en tre les sim ulateurs et les mo dules
+applicatifs.
+ F2MD ( F r amework for Misb ehavior Dete ction ) : mo dule de détection de comp ortemen ts
+malv eillan ts in tégré à Artery . Il implémen te un ensem ble de v érications de plausibilité
+et de cohérence (distance, vitesse, ltres de Kalman) appliquées aux messages CPM
+reçus. Il constitue le c÷ur algorithmique de la détection dans ExFMD-CP et a été
+c hoisi comme base de tra v ail en raison de sa mo dularité et de sa disp onibilité en
+op en-source.
+ Python / C++ : langages de dév elopp emen t du framew ork. Le C++ est emplo y é
+p our les comp osan ts in tégrés à Artery (services CAM/CPM, détection, p on t CARLA → SUMO),
+tandis que Python sert au pilotage de CARLA via son API, aux passerelles de
+données et aux scripts d'analyse.
+1.6 En vironnemen t matériel
+La mise en ÷uvre du framew ork ExFMD-CP a nécessité un en vironnemen t matériel adapté
+aux exigences de calcul in tensif de la co-sim ulation et à la collecte de données réelles sur
+v éhicule. Deux congurations on t été utilisées de manière complémen taire.
+1.6.1 Serv eur de calcul  syfra-lab
+L'ensem ble des sim ulations a été exécuté sur le serv eur syfra-lab du lab oratoire IEMN-
+COMNUM, don t les caractéristiques principales son t présen tées dans le tableau 1.3.
+T able 1.3: Caractéristiques du serv eur de sim ulation syfra-lab.
+Comp osan t Sp écication
+GPU 2× NVIDIA R TX A6000 (48 Go VRAM c hacune)
+Rôle GPU Rendu CARLA (V ulk an), inférence p erception m ulti-capteurs
+Système d'exploitation Ubun tu 22.04 L TS
+Con teneurisation Do c k er (CARLA 0.9.16)
+La puissance de calcul de ce serv eur est indisp ensable p our faire tourner sim ultanémen t
+CARLA 0.9.16 en mo de rendu V ulk an, le sim ulateur de trac SUMO, la pile de comm unication
+Artery/OMNeT++ et les bridges R OS2, sans dégradation des p erformances de co-sim ulation.
+1.6.2 Infrastructure réelle  piste UPHF Gyro via et v éhicule
+Origin DS7
+An d'ancrer les résultats dans des conditions exp érimen tales concrètes, le framew ork a
+été conçu p our in tégrer des données issues d'un v éhicule réel. La piste d'essai Gyro via
+de l'UPHF, située sur le campus de V alenciennes, constitue le terrain d'exp érimen tation.
+13
+
+=== PAGE PDF 22 ===
+Chapter 1. Con texte et Dénition du Pro jet
+Elle a fait l'ob jet d'un relev é LiD AR et d'une n umérisation complète (GeoJSON, c hier
+.xodr ) en vue de sa reconstruction dèle dans CARLA.
+Le v éhicule instrumen té utilisé est un Origin DS7 , équip é de capteurs em barqués
+p ermettan t l'enregistremen t de tra jectoires réelles. Les données de tra jectoire collectées
+(13 c hiers binaires .trj , soit 75 187 p oin ts) on t été rejouées dans la sim ulation via
+un mo dule de repla y dédié, p ermettan t de v alider le comp ortemen t du framew ork sur des
+prols de conduite réels plutôt que sur des tra jectoires puremen t syn thétiques. Au-delà du
+rejeu de tra jectoires, le v éhicule Origin DS7 a été in tégré dans une b oucle exp érimen tale
+de comm unication V2X. Équip é d'un cub e C-ITS et d'une in terface ITS-G5, il émet des
+CAM con tenan t son état cinématique réel, notammen t sa p osition, sa vitesse et son cap.
+Ces messages son t reçus par le framew ork et utilisés p our sync hroniser un v éhicule fan tôme
+dans CARLA.
+Dans le sens in v erse, les CAM générés par les v éhicules sim ulés son t exp ortés v ers
+l'équip emen t ITS-G5 em barqué dans le DS7. Le v éhicule réel reçoit ainsi les informations
+co op érativ es issues de l'en vironnemen t sim ulé. Cette comm unication bidirectionnelle
+p ermet de v alider l'in terfaçage en tre ExFMD-CP et une station ITS ph ysique, tout en
+conserv an t la sim ulation p our les scénarios de p erception collectiv e, les attaques CPM et
+les mécanismes de détection.
+1.7 Syn thèse
+Ce c hapitre a p osé le cadre du pro jet en présen tan t l'organisme d'accueil, le con texte des
+comm unications V2X et l'état de l'art des framew orks de co-sim ulation p our les systèmes
+de transp ort in telligen ts co op ératifs. Il a mis en évidence une couv erture fragmen tée des
+b esoins : certaines solutions privilégien t la mobilité et la comm unication V2X, tandis que
+d'autres in tègren t une p erception 3D par capteurs virtuels.
+Le pro jet ExFMD-CP rép ond à ce b esoin d'in tégration en asso cian t mobilité routière,
+comm unication ITS-G5, p erception virtuelle, génération de CPM Release 2 et in terfaçage
+a v ec une station ITS-G5 ph ysique. Les mécanismes d'injection et de détection de comp ortemen ts
+malv eillan ts constituen t ensuite des cas d'usage p ermettan t d'év aluer les capacités de
+l'en vironnemen t.
+Le c hapitre suiv an t dév elopp e les fondemen ts théoriques liés au format CPM ETSI Release 2,
+aux mécanismes d'attaque sur la p erception collectiv e, et aux appro c hes de détection
+de comp ortemen ts malv eillan ts, a v an t de présen ter l'arc hitecture détaillée du framew ork
+ExFMD-CP .
+14
+
+=== PAGE PDF 23 ===
+Chapter 2
+F ondemen ts théoriques
+Ce c hapitre rassem ble les notions nécessaires à la compréhension du framew ork ExFMD-
+CP . Il commence par l'arc hitecture normativ e de l'ETSI et la structure des messages
+co op ératifs, p oursuit a v ec la c haîne de p erception qui alimen te ces messages, puis ab orde
+les dicultés propres au couplage de plusieurs sim ulateurs. Le mo dèle de menaces reten u
+ferme le c hapitre.
+2.1 Arc hitecture de référence ETSI ITS et services de
+messagerie
+L'in terop érabilité en tre v éhicules et infrastructures de constructeurs diéren ts supp ose
+un cadre comm un. L'ETSI ( Eur op e an T ele c ommunic ations Standar ds Institute ) l'a déni
+dans la norme EN 302 665, qui décrit l'organisation d'une station ITS.
+2.1.1 P érimètre normatif et gestion des v ersions
+L'arc hitecture de référence présen tée dans cette section rep ose sur l'ETSI EN 302 665 V1.1.1,
+qui dénit l'organisation fonctionnelle générique d'une station ITS. Cette arc hitecture 
+comp osée des couc hes A c c ess , T r ansp ort & Network , F acilities et Applic ations , ainsi que
+des fonctions transv ersales de gestion et de sécurité  constitue le so cle comm un des
+services C-ITS, indép endammen t de leur v ersion de r ele ase .
+Il con vien t toutefois de distinguer la v ersion d'un do cumen t ETSI de la notion de
+r ele ase . Une v ersion telle que ETSI TS 103 324 V2.1.1 iden tie une édition précise d'une
+sp écication. La notion de R ele ase 1 ou de R ele ase 2 désigne quan t à elle un ensem ble
+cohéren t de sp écications C-ITS, publié p our assurer l'in terop érabilité des services et de
+leurs in terfaces. Dans ce tra v ail, les mécanismes CAM s'appuien t sur les sp écications
+ETSI historiquemen t asso ciées au so cle C-ITS R ele ase 1 . En rev anc he, le service de
+p erception collectiv e ( Col le ctive Per c eption Servic e , CPS) et les messages CPM son t
+traités selon l'ETSI TS 103 324 V2.1.1. La terminologie Release 2 est utilisée conformémen t
+au p érimètre do cumen taire considéré, mais elle ne doit pas être confondue a v ec le n uméro
+de v ersion du do cumen t. Le supp ort du format CPM de cette sp écication constitue
+donc le p érimètre normatif principal du framew ork ExFMD-CP . Cette distinction est
+imp ortan te p our l'implémen tation : le format CPM Release 2 in tro duit une organisation
+en con teneurs en v elopp és ( W r app e dCpmContainer ) et des informations de p erception plus
+ric hes que les formats an térieurs manipulés par certains mo dules de détection. Lorsqu'un
+comp osan t existan t, tel que F2MD, rep ose sur une représen tation an térieure des CPM,
+un adaptateur de compatibilité est nécessaire an de con v ertir les informations utiles sans
+prétendre que les deux formats son t strictemen t iden tiques.
+15
+
+=== PAGE PDF 24 ===
+Chapter 2. F ondemen ts théoriques
+T able 2.1: P érimètre normatif ETSI reten u dans le framew ork ExFMD-CP .
+Élémen t Sp écication Release Utilisation dans ExFMD-
+CP
+Arc hitecture ITS ETSI
+EN 302 665 V1.1.1So cle
+arc hitecturalDénition des couc hes
+A c c ess , T r ansp ort &
+Network , F acilities et
+Applic ations .
+CAM ETSI EN 302 637-
+2So cle C-ITS
+historique /
+Release 1Éc hange de l'état
+cinématique des v éhicules
+et in tégration du v éhicule
+réel dans le scénario de
+co-sim ulation.
+CPM ETSI
+TS 103 324 V2.1.1Release 2 Génération, enco dage et
+transmission des messages
+de p erception collectiv e à
+partir des ob jets détectés
+dans CARLA.
+Compatibilité
+détectionReprésen tation
+CPM an térieure
+de F2MDAn térieure
+à Release 2Con v ersion des informations
+CPM Release 2 v ers le format
+attendu par le mo dule de
+détection, sans mo dier son
+c÷ur algorithmique.
+16
+
+=== PAGE PDF 25 ===
+Chapter 2. F ondemen ts théoriques
+2.1.2 Organisation en couc hes
+Figure 2.1: Arc hitecture de référence d'une station ETSI ITS (d'après
+ETSI EN 302 665).
+La gure 2.1 se lit du bas v ers le haut. On y trouv e successiv emen t les tec hnologies d'accès
+radio, la couc he réseau et transp ort, la couc he F acilities , et les applications au sommet.
+La couc he T r ansp ort & Network présen te une particularité : elle est représen tée en
+deux colonnes. La colonne de gauc he corresp ond à la pile v éhiculaire ( ITS T r ansp ort , ITS
+Network , Ge o-R outing ), tandis que celle de droite corresp ond à la pile In ternet classique
+(TCP/UDP , IPv6). Deux mondes proto colaires cohabiten t donc dans la même station :
+l'un est p ensé p our la diusion géolo calisée en réseau ad-ho c, l'autre p our les éc hanges
+con v en tionnels. Cette dualité explique qu'une station ITS puisse à la fois diuser une
+alerte à ses v oisins immédiats et dialoguer a v ec un serv eur distan t.
+Les deux bandes v erticales situées de part et d'autre du sc héma, Management et
+Se curity , tra v ersen t l'empilemen t et in teragissen t a v ec c haque niv eau séparémen t, par
+l'in termédiaire de p oin ts d'accès aux services (SAP) nommés individuellemen t sur la
+gure : F A-SAP en tre F acilities et Applic ations , MF-SAP et SF-SAP en tre les en tités
+transv ersales et la couc he F acilities . Autremen t dit, la sécurité ne s'applique pas en blo c
+à la station, mais couc he par couc he.
+2.1.3 Messages d'a v ertissemen t co op ératif (CAM)
+Au sein de la couc he F acilities , le service de sensibilisation co op érativ e ( Co op er ative
+A war eness Servic e ), normalisé par la sp écication ETSI EN 302 637-2 , constitue le
+so cle historique des comm unications V2X. Il p ermet à c haque station ITS connectée de
+diuser quasi-p ério diquemen t son propre état cinématique aux usagers en vironnan ts, selon
+le princip e de l'auto-p erception :  je suis ici  .
+17
+
+=== PAGE PDF 26 ===
+Chapter 2. F ondemen ts théoriques
+Figure 2.2: Structure générale de la PDU d'un message CAM (d'après
+ETSI EN 302 637-2).
+La gure 2.2 organise les con teneurs de la PDU CAM en deux group es séparés par
+une double èc he horizon tale : Mandatory elds à gauc he, Optional elds à droite.
+Cette bipartition visuelle traduit directemen t la con train te normativ e : un message CAM
+minimal ne con tien t que les trois premiers con teneurs, les deux derniers enric hissan t le
+message selon le t yp e de station émettrice et le con texte de transmission.
+Le rôle de c hacun de ces con teneurs est le suiv an t :
+ ITS PDU Header : en-tête dénissan t la v ersion du proto cole, le t yp e de message
+( messageID = 2) et l'iden tian t de la station ( stationID ).
+ Basic Con tainer : con teneur obligatoire incluan t le t yp e de station (v éhicule,
+RSU, piéton) et sa p osition géographique GNSS de référence.
+ High F requency Con tainer : con teneur obligatoire regroupan t les paramètres
+cinématiques hautemen t dynamiques, soit la vitesse, le cap et les accélérations
+longitudinale et latérale.
+ Lo w F requency Con tainer : con teneur optionnel émis à plus faible fréquence,
+fournissan t le statut du v éhicule (feux, historique de tra jectoire Path History ).
+ Sp ecial V ehicle Con tainer : con teneur optionnel réserv é aux v éhicules à statut
+particulier (v éhicules d'urgence, de transp ort public ou en con v oi), transmettan t des
+informations sp éciques à leur mission.
+Le message CAM reste cep endan t limité à l'auto-signalemen t : il ne p ermet pas de
+faire connaître les usagers de la route non connectés, tels que les piétons ou les v éhicules
+anciens, ni les obstacles xes. Cette limitation est fondamen tale, puisqu'un v éhicule ne
+p eut signaler que sa propre présence, et jamais ce qu'il p erçoit de son en vironnemen t. Elle
+constitue précisémen t le p oin t de départ du service présen té dans la section suiv an te.
+2.1.4 Service de p erception collectiv e et messages CPM
+P our dépasser les limites de la vision directe et étendre le c hamp de p erception du réseau,
+l'ETSI a in tro duit le service de p erception collectiv e ( Col le ctive Per c eption Servic e , CPS)
+à tra v ers la sp écication ETSI TS 103 324 V2.1.1 (Release 2). Situé lui aussi dans
+la couc he F acilities , ce service fait passer du paradigme d'auto-p erception à celui de
+p erception étendue :  v oici ce que mes capteurs v oien t  .
+18
+
+=== PAGE PDF 27 ===
+Chapter 2. F ondemen ts théoriques
+Figure 2.3: Structure hiérarc hique de la PDU d'un message CPM (d'après
+ETSI TS 103 324 V2.1.1).
+La gure 2.3 s'organise sur trois niv eaux. Le premier sépare l'en-tête de la c harge
+utile, celle-ci se divisan t en managementContainer et cpmContainers . Le second fait
+apparaître le WrappedCpmContainer , structure générique d'où parten t cinq èc hes v ers
+les cinq t yp es de con teneurs. Le troisième ne concerne que les trois con teneurs de droite,
+qui se prolongen t v ers des élémen ts rép étables.
+Les con teneurs d'origine décriv en t un état unique, celui de l'émetteur, quand les
+con teneurs de p erception p euv en t en con tenir des dizaines. Un CPM n'a donc pas de
+taille xe : il grossit a v ec ce que la station p erçoit.
+T rois règles encadren t l'encapsulation. Le blo c cpmContainers accepte en tre 1 et
+8 con teneurs en v elopp és. Chaque t yp e ne p eut apparaître qu'une fois. Et un seul
+con teneur d'origine est autorisé, soit OriginatingVehicleContainer si l'émetteur roule,
+soit OriginatingRSUContainer s'il s'agit d'une station xe.
+Chaque con teneur remplit une fonction distincte :
+ managementContainer : paramètres de gestion de la station émettrice et cadrage
+spatio-temp orel du message. Obligatoire.
+ OriginatingVehicleContainer ou OriginatingRSUContainer : état dynamique
+de l'émetteur, selon qu'il est mobile ou xe.
+ SensorInformationContainer : caractéristiques des capteurs em barqués, jusqu'à
+128 descriptions.
+ PerceptionRegionContainer : zones eectiv emen t bala y ées par la station, 255
+régions au maxim um. Ce con teneur est plus utile qu'il n'y paraît : sans lui, un
+récepteur ne p eut pas distinguer un ob jet que l'émetteur n'a pas vu d'un ob jet qu'il
+a c hoisi de taire.
+ PerceivedObjectContainer : le c÷ur du message, jusqu'à 255 ob jets détectés.
+Chacun est décrit par un iden tian t, sa cinématique 3D relativ e, ses dimensions,
+une qualité de détection et une classication assortie d'un niv eau de conance.
+Cette structure décrit le message une fois constitué. Sa fabrication suit une c haîne de
+traitemen t distincte, de l'acquisition des données capteurs jusqu'à la sérialisation.
+19
+
+=== PAGE PDF 28 ===
+Chapter 3
+Conception et implémen tation du framew ork
+ExFMD-CP
+Ce c hapitre présen te la conception et la mise en ÷uvre du framew ork ExFMD-CP . L'ob jectif
+est de construire un en vironnemen t de co-sim ulation cohéren t asso cian t mobilité routière,
+scène 3D, p erception virtuelle, comm unications V2X et in terfaçage a v ec une station ITS-
+G5 ph ysique.
+La conception du framew ork rép ond aux con train tes iden tiées au c hapitre précéden t
+: cohérence géométrique en tre CARLA, SUMO et Artery , sync hronisation temp orelle
+des sim ulateurs, in tégration d'ob jets issus de la p erception dans les messages CPM et
+compatibilité a v ec le mo dule de détection F2MD. Le c hapitre décrit égalemen t l'in tégration
+de la piste UPHF Gyro via et du v éhicule Origin DS7 dans la b oucle exp érimen tale.
+3.1 Arc hitecture générale et in teractions
+Cette section présen te l'organisation du framew ork ExFMD-CP à deux niv eaux de gran ularité
+: une vue d'ensem ble qui situe les grands comp osan ts et leurs in teractions, puis des
+diagrammes de séquence qui détaillen t les ux de données p our c haque scénario d'utilisation.
+3.1.1 V ue d'ensem ble
+ExFMD-CP est un en vironnemen t de co-sim ulation destiné à l'étude des systèmes de
+transp ort in telligen ts co op ératifs. Il asso cie quatre couc hes logicielles hétérogènes et
+une infrastructure exp érimen tale réelle an de repro duire des scénarios de mobilité, de
+comm unication V2X et de p erception collectiv e dans un en vironnemen t con trôlé. La
+gure 3.1 présen te l'organisation générale du framew ork.
+Figure 3.1: Arc hitecture globale du framew ork ExFMD-CP .
+La couc he sim ulation regroup e CARLA 0.9.16, qui fournit la scène 3D, les v éhicules et
+les capteurs virtuels sur la piste Gyro via, ainsi que SUMO, qui fournit la mobilité utilisée
+20
+
+=== PAGE PDF 29 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+par les n÷uds du mo dèle réseau. Un p on t de mobilité assure la cohérence géométrique
+en tre les p ositions représen tées dans CARLA et celles utilisées par SUMO.
+La couc he p erception transforme les données issues des capteurs CARLA en ob jets
+structurés. Deux mo des complémen taires son t disp onibles. Le premier rep ose sur les
+capteurs séman tiques de CARLA et fournit une p erception de référence con trôlée. Le
+second exploite les données brutes du LiD AR et de la caméra R GB, traitées resp ectiv emen t
+par P oin tPillars et un détecteur d'images, an de représen ter une p erception plus pro c he
+d'une c haîne em barquée réelle. Les ob jets obten us son t suivis dans le temps puis transmis
+aux services de génération des CPM par mémoire partagée.
+La couc he comm unication rep ose sur Artery/OMNeT++ et V anetza. Elle assure
+la génération, l'enco dage et la transmission des CAM et des CPM dans l'en vironnemen t
+V2X sim ulé. Elle in tègre égalemen t les comp osan ts nécessaires à l'exploitation des CPM
+Release 2 par le mo dule F2MD.
+La couc he middlew are regroup e les passerelles R OS 2 ( cam_bridge , v2x_alert_-
+bridge et decision_node ). Elle assure la circulation des données en tre les comp osan ts
+du framew ork et l'infrastructure exp érimen tale externe.
+Enn, le v éhicule Origin DS7, équip é d'un cub e C-ITS, constitue la partie ph ysique
+de la b oucle exp érimen tale. Ses CAM son t reçus par le framew ork p our mettre à jour un
+v éhicule fan tôme dans CARLA. Dans le sens in v erse, les informations issues des v éhicules
+sim ulés son t exp ortées v ers l'in terface du v éhicule réel.
+La section suiv an te décrit les principaux scénarios d'in teraction en tre ces comp osan ts.
+3.1.2 Scénarios d'in teraction
+Les diagrammes de séquence suiv an ts illustren t les principaux ux de données à tra v ers
+le framew ork, scénario par scénario.
+CAM du DS7 réel v ers CARLA
+Le v éhicule réel circule sur la piste et transmet en p ermanence sa p osition, sa vitesse
+et son orien tation. Le framew ork capte ces informations et les utilise p our déplacer un
+v éhicule fan tôme dans la scène sim ulée, de sorte que les en tités sim ulées p erçoiv en t le DS7
+comme l'un des leurs.
+21
+
+=== PAGE PDF 30 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.2: Diagramme de séquence : CAM du DS7 réel v ers le ghost T esla.
+Le DS7 émet des CAM en con tin u via son équip emen t C-ITS em barqué. Chaque
+message p orte l'état cinématique du v éhicule. Ces messages son t captés par la passerelle
+du framew ork, qui en extrait la p osition et l'orien tation, les transp ose dans le rep ère de
+la scène sim ulée, puis met à jour la p osition du v éhicule fan tôme corresp ondan t.
+Le v éhicule fan tôme suit ainsi la tra jectoire du DS7 ph ysique en temps réel, a v ec une
+latence limitée au délai de traitemen t de la passerelle et au pas de sim ulation de CARLA.
+CAM des v éhicules sim ulés v ers le DS7
+Dans le sens in v erse, les v éhicules sim ulés émetten t leurs propres messages de présence
+v ers le v éhicule réel. Le DS7 les reçoit et les ac he dans son dash b oard, obtenan t ainsi
+une vue du trac sim ulé autour de lui.
+22
+
+=== PAGE PDF 31 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.3: Diagramme de séquence : CAM des v éhicules sim ulés v ers le dash b oard DS7.
+À c haque pas de sim ulation, l'état cinématique de c haque v éhicule sim ulé est transmis
+au service de génération des CAM. Ce service v érie si les règles de génération ETSI son t
+satisfaites et construit le message corresp ondan t lorsque c'est le cas.
+Après sa génération et son traitemen t dans Artery , c haque CAM issu d'un v éhicule
+sim ulé est exp orté par le CamUdpExportService v ers le p ort UDP 9201. Le cam_bridge le
+con v ertit ensuite dans le format utilisé par les comp osan ts R OS 2 et le publie sur le topic
+dédié.. Cette passerelle assure la liaison en tre le domaine de sim ulation et l'équip emen t
+du v éhicule réel. Le dash b oard du DS7 consomme alors les messages issus des v éhicules
+sim ulés et les ac he dans son in terface.
+P erception et génération des CPM
+Les messages CPM son t générés par deux en tités distinctes dans le framew ork : le v éhicule
+héros et la RSU. Les deux suiv en t le même pip eline, mais depuis des capteurs et des zones
+de p erception diéren ts.
+CPM du v éhicule héros. Le v éhicule héros p erçoit son en vironnemen t via ses capteurs
+em barqués. Le détecteur traite les données brutes et pro duit une liste d'ob jets, à partir
+de laquelle le service de p erception construit les messages CPM.
+23
+
+=== PAGE PDF 32 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.4: Diagramme de séquence : génération CPM par le v éhicule héros.
+À c haque pas de sim ulation, les capteurs du v éhicule acquièren t leurs données et les
+transmetten t au détecteur. Celui-ci iden tie les ob jets présen ts dans la scène, estime leur
+p osition et leurs dimensions, puis stabilise les détections dans le temps.
+Le service de p erception récup ère cette liste d'ob jets, la con v ertit dans le format
+attendu par la norme et construit le message CPM corresp ondan t. Le message est ensuite
+enco dé et diusé sur le canal V2X sim ulé.
+CPM de la RSU. La RSU est une station xe placée en hauteur sur la piste, équip ée
+des mêmes capteurs que le v éhicule héros. Elle suit le même pip eline, à la diérence
+qu'elle disp ose de son propre service de p erception.
+24
+
+=== PAGE PDF 33 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.5: Diagramme de séquence : génération CPM par la RSU.
+La diérence tien t à la géométrie de la p erception. Placée en hauteur sur un supp ort
+xe, la RSU surplom b e la scène et b énécie d'un c hamp de vision dégagé sur l'ensem ble de
+la zone couv erte. Elle ne subit ni les o ccultations dues au mouv emen t propre du p orteur,
+ni les v ariations de densité de p oin ts liées aux c hangemen ts de cap. La p osition élev ée de
+la RSU p eut lui pro curer un c hamp de vision plus dégagé et une zone de couv erture plus
+étendue que celle du v éhicule héros. Cette conguration est particulièremen t adaptée à
+l'étude des ob jets masqués ou des situations dans lesquelles la p erception em barquée est
+limitée par les o cclusions.
+3.2 Mise en ÷uvre des comp osan ts
+Cette section détaille l'implémen tation de c haque comp osan t du framew ork ExFMD-CP ,
+dans l'ordre où ils on t été mis en place : l'en vironnemen t de sim ulation d'ab ord, puis
+la co-sim ulation, la p erception, la comm unication V2X, l'in tégration du v éhicule réel et
+enn la détection.
+25
+
+=== PAGE PDF 34 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+3.2.1 Reconstruction de la piste Gyro via
+La piste UPHF Gyro via constitue l'en vironnemen t de référence du framew ork. Sa reconstruction
+dans CARLA rep ose sur des données terrain réelles, ce qui distingue ExFMD-CP des
+framew orks év alués sur des en vironnemen ts puremen t syn thétiques. Cette section décrit
+le pip eline suivi, des données sources jusqu'à l'in tégration dans le sim ulateur.
+Pip eline de génération du réseau routier
+La reconstruction part d'un exp ort Op enStreetMap de la zone de la piste Gyro via. Le
+cen tre de pro jection reten u est le cen troïde de la piste, de co ordonnées cx= 736 407 et
+cy= 7 024 613 en Lam b ert-93.
+Figure 3.6: Pip eline de reconstruction de la piste Gyro via dans CARLA.
+La gure 3.6 illustre les étap es successiv es de ce pip eline. De l'OSM au réseau
+SUMO. L'outil netconvert con v ertit l'exp ort OSM en c hier réseau SUMO ( .net.xml )
+et en c hier Op enDRIVE ( .xodr ) en une seule op ération, en appliquan t la pro jection
+transv erse de Mercator cen trée sur la piste. Ce réseau dénit les v oies, les jonctions et les
+priorités de circulation.
+Imp ort dans RoadRunner. Le c hier .xodr est imp orté dans RoadRunner R2026a,
+où la géométrie est anée man uellemen t : jonctions corrigées, discon tin uités supprimées,
+signalisation a joutée. RoadRunner exp orte ensuite deux c hiers v ers UE4 : un maillage
+3D au format FBX et un .xodr enric hi.
+Imp ort dans UE4 et CARLA. Le maillage FBX fournit la géométrie 3D visible de
+la c haussée, le .xodr enric hi p orte la logique routière (v oies, sens de circulation, spa wn
+p oin ts). La carte est pac k agée et c hargée dans CARLA via Import.py , rendan t la piste
+disp onible a v ec 938 w a yp oin ts et 104 p oin ts de spa wn.
+3.2.2 Co-sim ulation CARLASUMOArtery
+La co-sim ulation rep ose sur trois moteurs aux mo dèles de temps distincts, don t l'articulation
+a nécessité des c hoix précis à c haque in terface.
+P aramètres de sync hronisation
+CARLA fonctionne en mo de sync hrone a v ec un tic k de 50 ms, déclenc hé par le script
+Python principal. SUMO a v ance par pas de 100 ms. Artery/OMNeT++, sim ulateur à
+év énemen ts discrets, progresse au rythme des év énemen ts réseau. La fréquence eectiv e
+de la c haîne complète, mesurée en conditions d'exécution, attein t en viron 9,4 Hz en mo de
+Cmden v.
+26
+
+=== PAGE PDF 35 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Le couplage en tre CARLA et SUMO est de t yp e lo ck-step : à c haque tic k CARLA, les
+p ositions des v éhicules son t mises à jour dans SUMO a v an t que le pas suiv an t ne démarre.
+Le déclenc hemen t v ers Artery est év énemen tiel, au momen t où les règles de génération
+ETSI son t satisfaites.
+P on t de mobilité CARLA v ers SUMO
+Sans in terv en tion, les n÷uds réseau d'Artery hériten t de la mobilité SUMO : ils suiv en t les
+tra jectoires dénies dans le c hier de routes, indép endammen t des p ositions des v éhicules
+dans CARLA. Les deux géométries div ergen t dès que les v éhicules CARLA s'écarten t de
+leurs routes SUMO nominales, ce qui fausse les distances radio calculées par le mo dèle de
+propagation.
+P our corriger cela, CarlaCaService p ousse la p osition CARLA de c haque v éhicule
+v ers SUMO à c haque tic k, via l'app el T raCI moveToXY a v ec le paramètre keepRoute=2 .
+Ce paramètre force SUMO à accepter la p osition imp osée sans con traindre le v éhicule à
+rester sur une v oie déclarée, ce qui est indisp ensable p our les v éhicules qui circulen t hors
+réseau ou don t la tra jectoire ne corresp ond pas exactemen t au graphe routier.
+La v alidation de ce p on t rep ose sur un test de p ortée : sans le p on t, un v éhicule qui
+s'éloigne de son p oin t de départ SUMO nit par décro c her du réseau (la station disparaît
+des réceptions), indép endammen t de sa p osition réelle dans CARLA. A v ec le p on t actif, la
+con tin uité des réceptions suit dèlemen t la distance géométrique réelle en tre les v éhicules.
+Mécanismes d'éc hange in ter-pro cessus
+Deux mécanismes co existen t, c hoisis selon le prol de c haque ux.
+La mémoire partagée ( /dev/shm ) est utilisée p our les ux à haute fréquence en tre
+CARLA et Artery . T rois zones son t allouées : agent_N reçoit les p ositions GPS des
+v éhicules, perceived_hero et perceived_rsu_0 reçoiv en t les ob jets détectés par le FusionDetector .
+Le proto cole est iden tique p our les trois : une taille enco dée sur 4 o ctets en little-endian,
+suivie d'un tableau JSON. Ce mécanisme évite un transp ort réseau en tre les pro cessus
+lo caux. La c harge utile reste toutefois sérialisée en JSON ; la latence dép end donc de
+la taille des messages, de la fréquence des lectures et de la c harge du système. Elle est
+év aluée dans les exp érimen tations présen tées ultérieuremen t.
+R OS 2 Hum ble prend le relais en a v al de la pile Artery , p our les ux structurés et
+moins fréquen ts. Le CamUdpExportService exp orte les messages reçus sur UDP 9201 v ers
+le cam_bridge , qui les publie sur les topics R OS 2 corresp ondan ts. Les alertes pro duites
+par F2MD transiten t par le v2x_alert_bridge jusqu'au decision_node .
+3.2.3 Chaîne de p erception collectiv e
+La c haîne de p erception transforme les données fournies par les capteurs virtuels de
+CARLA en une liste d'ob jets structurés exploitable p our la génération de messages CPM.
+An de distinguer les eets propres à la comm unication V2X des erreurs in tro duites par la
+p erception, ExFMD-CP implémen te deux mo des complémen taires : un mo de de référence
+fondé sur les capteurs séman tiques de CARLA et un mo de de p erception fondé sur les
+données brutes, asso cian t LiD AR, détection 3D et détection d'images.
+Le premier mo de fournit une p erception con trôlée, fondée sur les métadonnées séman tiques
+du sim ulateur. Il est utilisé p our v alider la c haîne de génération des CPM, les éc hanges
+27
+
+=== PAGE PDF 36 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+V2X et les mécanismes de détection dans des conditions où la v érité terrain est conn ue. Le
+second mo de exploite des données capteurs plus pro c hes de celles d'un système em barqué
+réel. Il p ermet d'étudier l'impact des faux p ositifs, des non-détections et des incertitudes
+de lo calisation sur les ob jets transmis dans les CPM.
+Les deux mo des pro duisen t une représen tation comm une des ob jets p erçus, comprenan t
+notammen t leur iden tian t, leur classe, leur p osition relativ e, leurs dimensions, leur vitesse
+estimée et leur niv eau de conance. Cette représen tation est ensuite transmise aux services
+de p erception c hargés de construire les CPM.
+Mo de fondé sur les données brutes
+La première appro c he utilise le LiD AR brut ( sensor.lidar.ray_cast ) traité par P oin tPillars
+via Op enPCDet p our pro duire des b oîtes engloban tes 3D. Cette appro c he est la plus
+pro c he d'un système réel, puisqu'elle ne s'appuie pas sur les métadonnées du sim ulateur.
+Figure 3.7: Arc hitecture du pip eline P oin tPillars.
+Le pip eline, illustré en gure 3.7, com bine deux ux de capteurs. Le LiD AR brut
+fournit un n uage de p oin ts (x, y, z, r ) traité par P oin tPillars, qui pro duit des b oîtes
+engloban tes 3D (x, y, z, w, l, h, θ ) a v ec un score de conance. En parallèle, la caméra R GB
+fournit une image traitée par F aster R-CNN, qui pro duit des b oîtes 2D a v ec classication.
+Les deux sorties son t fusionnées p our obtenir des ob jets 3D enric his de leur classe séman tique,
+a v an t de passer par le trac k er (Kalman + hongrois) qui stabilise les détections dans le
+temps. Les ob jets stables son t nalemen t écrits dans /dev/shm/perceived_hero p our
+consommation par CarlaPerceptionService .
+Les exp érimen tations initiales on t mis en évidence un écart de domaine en tre le
+mo dèle P oin tPillars pré-en traîné sur des données LiD AR réelles et les données syn thétiques
+générées par CARLA. Dans les scénarios testés, les scores de conance obten us restaien t
+inférieurs au seuil de 0,5 reten u p our la détection. Un a justemen t du mo dèle sur un
+ensem ble limité d'exemples CARLA a égalemen t rév élé un risque de sur-appren tissage.
+Le mo de fondé sur les données brutes a été conserv é an d'étudier les dicultés et
+les incertitudes asso ciées à une c haîne de p erception plus réaliste. P our les scénarios
+nécessitan t une v érité terrain maîtrisée et une p erception stable, le mo de séman tique est
+utilisé comme référence.
+28
+
+=== PAGE PDF 37 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Mo de séman tique de référence
+La seconde appro c he, reten ue comme pip eline principal, con tourne le problème du domain
+gap en s'appuy an t sur les capteurs séman tiques de CARLA, qui accèden t directemen t aux
+métadonnées du moteur de rendu.
+Figure 3.8: Arc hitecture du pip eline de fusion séman tique.
+Le FusionDetector , implémen té dans fusion_detector.py , utilise deux capteurs
+mon tés à z=2,5 m sur le v éhicule héros :
+ le LiD AR séman tique ( sensor.lidar.ray_cast_semantic ), conguré a v ec 64
+canaux, 200 000 p oin ts par seconde, fréquence de rotation 10 Hz et c hamp v ertical
+de−26 à+2 ;
+ la caméra séman tique ( sensor.camera.semantic_segmentation ), qui fournit
+l'étiquette de classe de c haque pixel.
+À c haque trame, le détecteur applique quatre traitemen ts successifs : ltrage séman tique
+(tag 14 p our les v éhicules dans CARLA 0.9.16), group emen t par iden tian t d'ob jet, calcul
+de cen troïde et dimensions, puis passage au trac k er. Les ob jets son t retournés a v ec un
+score de 1,0, ce qui reète l'utilisation des métadonnées du moteur de rendu plutôt qu'une
+inférence probabiliste.
+Cette appro c he corresp ond au cas limite d'un détecteur parfait. Elle p ermet d'év aluer
+le pip eline CPM sans bruit de détection, isolan t ainsi les eets de la comm unication V2X.
+Le bruit p eut être réin tro duit de manière con trôlée dans une étap e ultérieure.
+Suivi temp orel et format d'éc hange
+Quel que soit le mo de de p erception utilisé, les ob jets détectés son t transmis à un trac k er
+an de stabiliser leur représen tation au cours du temps. Le trac k er asso cie les détections
+successiv es, main tien t une estimation de leur p osition et de leur vitesse, puis ltre les
+pistes trop brèv es ou instables. Les ob jets reten us son t publiés sur le topic R OS 2
+29
+
+=== PAGE PDF 38 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+/carla/hero/perceived_objects et écrits dans /dev/shm/perceived_hero p our être
+consommés par le CarlaPerceptionService .
+3.2.4 Services de comm unication V2X
+Génération des CAM
+Les messages CAM son t générés par CarlaCaService , comp osan t in tégré dans l'en vironnemen t
+Artery utilisé par ExFMD-CP , qui lit les p ositions des v éhicules depuis la mémoire
+partagée et les diuse conformémen t à la norme ETSI EN 302 637-2.
+Figure 3.9: Pip eline de génération des messages CAM.
+La gure 3.9 illustre le pip eline complet, depuis la lecture de la mémoire partagée
+jusqu'à l'émission sur le canal ITS-G5.
+CarlaCaService lit /dev/shm/agent_N à c haque cycle. Il en extrait la p osition, la
+vitesse et le cap du v éhicule, puis v érie si les règles de génération ETSI son t satisfaites
+: la génération d'un nouv eau CAM dép end des v ariations de l'état cinématique et des
+con train tes temp orelles congurées dans le service. Dans la conguration reten ue, les
+seuils appliqués incluen t notammen t une v ariation de vitesse de 0,5 m/s et une v ariation
+de cap de 4 ° . Cette logique évite la congestion du canal en limitan t les émissions aux
+instan ts où l'état du v éhicule a réellemen t év olué.
+Le CAM construit est enco dé en ASN.1 UPER par V anetza, puis transmis à la couc he
+GeoNet w orking qui le route via BTP et l'émet sur le canal ITS-G5. Le CamUdpExportService
+exp orte en parallèle les messages reçus sur UDP 9201, p ermettan t à cam_bridge de les
+consommer via R OS 2.
+30
+
+=== PAGE PDF 39 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Génération des CPM Release 2
+Les messages CPM conformes à ETSI TS 103 324 V2.1.1 son t générés par deux services
+Artery dév elopp és p our ce pro jet, en s'inspiran t du service CAM existan t CarlaCaService
+: CarlaPerceptionService p our le v éhicule héros et RsuPerceptionService p our la
+RSU.
+Figure 3.10: Pip eline de génération des messages CPM ETSI Release 2.
+La gure 3.10 illustre le pip eline complet, depuis la lecture de la mémoire partagée
+jusqu'à l'émission sur le canal ITS-G5. Les deux services de p erception alimen ten t la
+même c haîne de traitemen t Artery/V anetza, qui se c harge de la construction du message,
+de l'enco dage ASN.1 et du routage GeoNet w orking.
+Services de p erception v éhicule et RSU
+CarlaCaService , service ociel d'Artery , lit les p ositions des v éhicules depuis la mémoire
+partagée et génère des messages CAM conformes à la norme ETSI. Les deux services de
+p erception dév elopp és suiv en t la même arc hitecture : lecture du SHM, construction du
+message, enco dage ASN.1 et transmission via GeoNet w orking.
+31
+
+=== PAGE PDF 40 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+CarlaPerceptionService lit les ob jets du v éhicule héros depuis /dev/shm/perceived_-
+hero . Il construit les con teneurs asso ciés à la station émettrice, puis renseigne le PerceivedObjectContainer
+à partir des ob jets fournis par la c haîne de p erception. La p osition de la station émettrice
+est con v ertie v ers les co ordonnées géographiques nécessaires aux informations de référence
+du CPM. La p osition de c haque ob jet est exprimée dans le rep ère lo cal de cette station
+et quan tiée dans les c hamps relatifs prévus par le message.
+RsuPerceptionService suit le même pip eline depuis /dev/shm/perceived_rsu_0 ,
+a v ec un OriginatingRSUContainer à la place du OriginatingVehicleContainer .
+La con v ersion des p ositions du rep ère CARLA (main gauc he, mètres) v ers les co ordonnées
+géographiques W GS84 est eectuée directemen t dans les services de p erception. Elle
+applique la pro jection lo calemen t plane dénie par le p oin t de référence de la carte
+CARLA, puis con v ertit en latitude et longitude p our remplir le c hamp referencePosition
+du managementContainer .
+3.2.5 In terfaçage a v ec le v éhicule Origin DS7
+Réception des CAM du v éhicule réel
+Le DS7 émet des CAM en con tin u via son équip emen t C-ITS em barqué. Chaque message
+con tien t l'état cinématique du v éhicule : p osition GPS en co ordonnées W GS84, vitesse,
+cap et dimensions. Ces messages son t publiés sur le topic R OS 2 /its/cam_received au
+l des réceptions.
+Sync hronisation du v éhicule fan tôme dans CARLA
+Le cam_bridge souscrit à ce topic et traite c haque message à sa réception. Il en extrait
+la latitude et la longitude, les con v ertit dans le rep ère cartésien de CARLA en appliquan t
+la pro jection lo calemen t plane dénie par le p oin t de référence de la carte Gyro via, puis
+con v ertit le cap géographique en angle de rotation Unreal Engine selon la con v en tion main
+gauc he : y a wCARLA = (90− capgeo) mod 360 . L'app el set_transform(x, y, z, yaw)
+est ensuite transmis à l'API CARLA, qui rep ositionne instan tanémen t le ghost T esla dans
+la scène.
+Le v éhicule fan tôme suit ainsi la tra jectoire du DS7 ph ysique en temps réel, a v ec une
+latence limitée au délai de traitemen t du cam_bridge et au tic k CARLA de 50 ms.
+Exp ort des CAM sim ulés v ers le DS7
+Après son traitemen t dans Artery , le CAM reçu ou généré est exp orté par le CamUdpExportService
+v ers le p ort UDP 9201. Le cam_bridge le con v ertit ensuite dans le format utilisé par les
+comp osan ts R OS 2 et le publie sur le topic dédié. Cette passerelle assure la liaison en tre le
+domaine de sim ulation et l'équip emen t du v éhicule réel. Le dash b oard du DS7 consomme
+alors les messages issus des v éhicules sim ulés et les ac he dans son in terface.
+V alidation de l'in terop érabilité
+La v alidation des CAM a été réalisée à deux niv eaux. Premièremen t, les messages
+générés par le framew ork on t été capturés et déco dés an de v érier la présence et la
+cohérence des c hamps attendus. Deuxièmemen t, les messages exp ortés v ers la c haîne
+d'in terfaçage on t été reçus par l'équip emen t C-ITS du v éhicule Origin DS7 sur la piste
+32
+
+=== PAGE PDF 41 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Gyro via. Cette seconde étap e v alide l'in terop érabilité de l'in terface en tre le framew ork
+et le v éhicule réel ; elle ne constitue pas, à elle seule, une v alidation complète du mo dèle
+radio OMNeT++/INET.
+De la même manière, la c haîne CPM a été v alidée à deux niv eaux. Wireshark, déplo y é
+sur l'in terface réseau du serv eur syfra-lab, a p ermis de capturer et déco der les trames
+ITS-G5 émises par Artery , conrman t la conformité des messages CPM au format ASN.1
+Release 2. P ar ailleurs, le cub e C-ITS em barqué sur le DS7 a réceptionné les CPM
+sim ulés en conditions réelles sur la piste Gyro via, v alidan t ainsi l'in terop érabilité en tre le
+framew ork et un équip emen t V2X ph ysique.
+3.2.6 Détection de comp ortemen ts malv eillan ts
+F2MD ( F r amework for Misb ehavior Dete ction ) est un mo dule de détection de comp ortemen ts
+malv eillan ts in tégré à Artery . Il reçoit les messages CPM via la couc he GeoNet w orking et
+applique un ensem ble de v érications de plausibilité et de cohérence sur les ob jets p erçus
+annoncés.
+A daptateur CPM r2 v ers r1
+F2MD a été conçu p our traiter les messages CPM au format Release 1. Les services
+de p erception dév elopp és dans ce pro jet génèren t des messages au format Release 2
+(ETSI TS 103 324 V2.1.1), don t la structure dière : le WrappedCpmContainer et la
+cardinalité des con teneurs son t propres à r2 et inconn us de F2MD.
+Un adaptateur a été dév elopp é p our con v ertir les CPM r2 en CPM r1 a v an t leur
+transmission au mo dule de détection. Il extrait les c hamps du PerceivedObjectContainer
+comm uns aux deux formats (iden tian t, p osition, vitesse, dimensions, classication) et les
+réencapsule dans la structure r1 attendue par F2MD, sans mo dier le détecteur lui-même.
+P oin t d'injection des attaques
+Scénarios A ddOb j et DropOb j
+Deux t yp es d'attaques on t été implémen tés et injectés dans le pip eline.
+A ddOb j : l'attaquan t insère dans le PerceivedObjectContainer des en trées corresp ondan t
+à des ob jets inexistan ts dans la scène. Les p ositions et dimensions de ces ob jets fan tômes
+son t générées de façon à rester dans les limites de plausibilité ph ysique, an de tester la
+robustesse du détecteur face à des injections vraisem blables.
+DropOb j : l'attaquan t omet délib érémen t de rapp orter un ob jet réellemen t détecté
+par ses capteurs. Ce t yp e d'attaque est plus dicile à détecter que l'injection, puisque
+l'absence d'information ne se distingue pas aisémen t d'une limitation légitime du c hamp
+de p erception de l'émetteur.
+3.2.7 En vironnemen t de déploiemen t
+Le déploiemen t du framew ork sur le serv eur syfra-lab rep ose sur la con teneurisation
+Do c k er, qui isole les dép endances de c haque comp osan t et garan tit la repro ductibilité
+de l'en vironnemen t d'exécution.
+33
+
+=== PAGE PDF 42 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+figures/docker_compose.png
+Figure 3.11: Orc hestration des con teneurs Do c k er du framew ork ExFMD-CP .
+Con teneurs Do c k er
+T rois images on t été publiées sur Do c k er Hub sous le namespace sarra13ba :
+ carla-uphf : image CARLA 0.9.16 incluan t la carte UPHF Gyro via pac k agée et
+prête à l'emploi ;
+ exfmd-artery : image Artery/OMNeT++ a v ec le mo dule F2MD in tégré et les
+services de p erception dév elopp és ( CarlaCaService , CarlaPerceptionService , RsuPerceptionService ) ;
+ exfmd-ros : image regroupan t les bridges R OS 2 ( cam_bridge , v2x_alert_bridge ,
+decision_node ).
+Orc hestration a v ec Do c k er Comp ose
+L'orc hestration des trois con teneurs est assurée par Do c k er Comp ose , qui dénit les
+dép endances de démarrage, les v olumes partagés ( /dev/shm p our la mémoire partagée
+34
+
+=== PAGE PDF 43 ===
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+in ter-pro cessus) et le réseau in terne en tre les services.
+3.3 Syn thèse
+Ce c hapitre a présen té la conception et l'implémen tation du framew ork ExFMD-CP . Le
+framew ork asso cie une scène 3D et des capteurs virtuels dans CARLA, la mobilité routière
+et les p ositions radio dans SUMO, ainsi que la sim ulation des comm unications V2X dans
+Artery/OMNeT++.
+La reconstruction de la piste UPHF Gyro via fournit un en vironnemen t comm un aux
+comp osan ts de sim ulation. Le p on t CARLASUMO p ermet de main tenir la cohérence
+géométrique en tre la p osition des v éhicules dans la scène 3D et celle utilisée par le mo dèle
+de propagation radio.
+Le pip eline de p erception reten u exploite les données séman tiques de CARLA an de
+construire une liste d'ob jets structurés, suivis dans le temps et transmis aux services de
+p erception dév elopp és dans Artery . Ces services génèren t des messages CPM selon le
+p érimètre ETSI TS 103 324 Release 2. Les CAM assuren t p our leur part l'éc hange d'états
+cinématiques en tre les en tités du framew ork et le v éhicule Origin DS7 équip é d'un cub e
+C-ITS.
+Enn, un adaptateur p ermet d'exploiter les informations CPM Release 2 au sein du
+mo dule F2MD. Les mécanismes A ddOb j et DropOb j constituen t des scénarios d'attaque
+con trôlés p ermettan t d'utiliser le framew ork p our l'étude de la détection de comp ortemen ts
+malv eillan ts.
+Le c hapitre suiv an t présen te le proto cole exp érimen tal, les v alidations fonctionnelles
+et les résultats obten us p our les diéren ts scénarios étudiés.
+35
+
+=== PAGE PDF 44 ===
+Chapter 4
+V alidation exp érimen tale et résultats
+Ce c hapitre présen te la v alidation exp érimen tale du framew ork ExFMD-CP et les résultats
+obten us sur ses principaux comp osan ts. Les exp érimen tations visen t à v érier la délité
+de la reconstruction de la piste Gyro via, la cohérence géométrique en tre CARLA, SUMO
+et Artery , le fonctionnemen t des c haînes CAM et CPM, l'in terfaçage a v ec le v éhicule réel
+Origin DS7 et le comp ortemen t des deux mo des de p erception in tégrés au framew ork.
+Les résultats son t organisés selon les axes de v alidation du système : en vironnemen t
+de sim ulation, comm unication V2X, p erception collectiv e et détection de comp ortemen ts
+malv eillan ts. Les scénarios A ddOb j et DropOb j son t ensuite utilisés p our év aluer les
+mécanismes de détection fondés sur F2MD.
+4.1 Proto cole exp érimen tal et métriques
+Les exp érimen tations on t été réalisées sur le serv eur syfra-lab, exécutan t les comp osan ts
+CARLA, SUMO, Artery/OMNeT++ et les bridges R OS 2. La piste Gyro via reconstruite
+dans CARLA sert d'en vironnemen t comm un aux scénarios de mobilité, de p erception et
+de comm unication.
+Les év aluations rep osen t sur plusieurs catégories de métriques. La v alidation géométrique
+examine la cohérence en tre les p ositions CARLA, SUMO et les co ordonnées géographiques.
+La v alidation V2X v érie la génération, l'enco dage, la réception et l'in terfaçage des CAM
+et CPM. La mesure de p ortée radio examine l'év olution du taux de réception en fonction
+de la distance. Enn, l'év aluation de la détection d'attaques rep ose sur le taux de vraie
+détection ( T rue Positive R ate , TPR), le taux de fausse alarme ( F alse Positive R ate , FPR)
+et, lorsque disp onible, la latence de détection.
+36
+
+=== PAGE PDF 45 ===
+Chapter 4. V alidation exp érimen tale et résultats
+T able 4.1: Axes de v alidation et métriques asso ciées.
+Axe de v alidation Élémen t év alué Indicateur principal
+En vironnemen t Piste Gyro via et
+géoréférencemen tCorresp ondance
+CARLAOSM,
+w a yp oin ts, p oin ts
+de spa wn
+Co-sim ulation Cohérence CARLASUMO P osition des v éhicules
+et con tin uité des
+réceptions
+Comm unication V2X CAM et CPM Déco dage ASN.1,
+réception,
+in terop érabilité DS7
+Canal radio P ortée de comm unication T aux de réception en
+fonction de la distance
+P erception P oin tPillars et mo de
+séman tiqueScores, détections,
+stabilité des ob jets
+Sécurité A ddOb j et DropOb j TPR, FPR, latence de
+détection
+4.1.1 Métriques de v alidation
+Les résultats son t év alués à l'aide de métriques adaptées à c haque comp osan t. P our la
+reconstruction de l'en vironnemen t, la v alidation rep ose sur la corresp ondance qualitativ e
+en tre la piste réelle, le réseau routier imp orté et la carte CARLA, ainsi que sur la cohérence
+du géoréférencemen t.
+P our la comm unication V2X, les messages CAM et CPM son t v ériés par capture,
+déco dage ASN.1 et réception par les comp osan ts concernés. La p ortée radio est caractérisée
+à partir du nom bre de messages reçus dans c haque in terv alle de distance. Lorsque le
+nom bre de messages eectiv emen t émis est disp onible, le taux de livraison des paquets
+est déni par :
+PDR =Nreus
+Nmis. (4.1)
+P our les attaques, le taux de vraie détection et le taux de fausse alarme son t dénis
+resp ectiv emen t par :
+TPR =Nattaques dtectes
+Nattaques injectes, (4.2)
+FPR =Nmessages honntes signals
+Nmessages honntes. (4.3)
+La latence de détection, lorsqu'elle est mesurée, corresp ond à l'in terv alle en tre l'injection
+d'une attaque et la génération de l'alerte corresp ondan te par le mécanisme de détection.
+37
+
+=== PAGE PDF 46 ===
+Chapter 4. V alidation exp érimen tale et résultats
+4.2 V alidation de l'en vironnemen t Gyro via
+Cette section présen te les résultats de la reconstruction de la piste UPHF Gyro via dans
+CARLA, depuis la v alidation du réseau routier jusqu'à l'in tégration nale dans le sim ulateur.
+4.2.1 Reconstruction du réseau routier
+Figure 4.1: T racé de la piste UPHF Gyro via sur Op enStreetMap.
+La gure 4.1 mon tre le tracé de la piste Gyro via tel qu'il apparaît dans Op enStreetMap.
+Ce tracé constitue la donnée d'en trée du pip eline de reconstruction : il dénit la top ologie
+du réseau routier (axes, jonctions, sens de circulation) que netconvert con v ertira en
+réseau SUMO et en c hier Op enDRIVE.
+Le c hier uphf_piste_v7.xodr pro duit par le pip eline OSM → netcon v ert a été
+imp orté dans RoadRunner R2026a p our anage et v alidation géométrique.
+38
+
+=== PAGE PDF 47 ===
+Chapter 4. V alidation exp érimen tale et résultats
+Figure 4.2: Imp ort du réseau routier de la piste Gyro via dans RoadRunner R2026a.
+La gure 4.2 mon tre le réseau routier de la piste Gyro via tel qu'imp orté dans RoadRunner.
+Le tracé présen te une cohérence géométrique satisfaisan te : les v oies, les jonctions et les
+sens de circulation son t correctemen t repro duits. Les corrections man uelles app ortées
+dans RoadRunner (jonctions anées, discon tin uités supprimées) on t pro duit un c hier
+.xodr enric hi con tenan t 220 routes, 938 w a yp oin ts et 104 p oin ts de spa wn, prêt p our
+l'exp ort v ers UE4.
+4.2.2 In tégration dans CARLA
+Figure 4.3: Piste UPHF Gyro via dans CARLA 0.9.16 a v ec visualisation des w a yp oin ts.
+La gure 4.3 mon tre la piste reconstruite dans CARLA a v ec les 938 w a yp oin ts visualisés.
+Leur distribution couvre l'ensem ble du tracé, conrman t que la logique routière issue
+39
+
+=== PAGE PDF 48 ===
+Chapter 4. V alidation exp érimen tale et résultats
+du .xodr enric hi a été correctemen t in terprétée par CARLA. Les 104 p oin ts de spa wn
+son t répartis sur les diéren tes zones de la piste, p ermettan t de placer les v éhicules à des
+p ositions v ariées en début de sim ulation.
+Figure 4.4: Comparaison en tre la piste Gyro via réelle à gauc he et sa reconstruction dans
+CARLA à droite.
+La comparaison en tre la piste réelle et sa reconstruction dans CARLA mon tre une
+cohérence géométrique qualitativ e satisfaisan te p our les b esoins de la co-sim ulation. Le
+tracé général, les virages et les zones droites son t correctemen t repro duits. Les diérences
+visuelles observ ées, notammen t sur les textures et la v égétation en vironnan te, son t inhéren tes
+au pro cessus de reconstruction automatique depuis les données OSM et ne remetten t pas
+en cause l'utilisation de la carte p our les scénarios de mobilité et de comm unication
+étudiés.
+4.2.3 V alidation du géoréférencemen t
+Figure 4.5: V alidation de la géoréférence : p oin t v ert dans CARLA (gauc he) et p osition
+corresp ondan te sur Op enStreetMap (droite)
+La gure 4.5 v alide la cohérence en tre le rep ère cartésien de CARLA et les co ordonnées
+géographiques réelles. Un p oin t de référence p ositionné dans la scène CARLA est con v erti
+en co ordonnées W GS84 via la pro jection lo calemen t plane de la carte, puis lo calisé sur
+40
+
+=== PAGE PDF 49 ===
+Chapter 4. V alidation exp érimen tale et résultats
+Op enStreetMap. La corresp ondance observ ée conrme que les transformations de rep ère
+implémen tées dans les services de p erception son t correctes : les p ositions annoncées dans
+les messages CAM et CPM reèten t dèlemen t la p osition réelle des v éhicules sur la piste
+Gyro via.
+4.3 V alidation de la co-sim ulation et du canal V2X
+4.3.1 Cohérence CARLASUMO
+La cohérence géométrique en tre CARLA et SUMO a été v ériée en comparan t le comp ortemen t
+de la réception V2X a v ec et sans activ ation du p on t de mobilité CARLASUMO. Sans
+mise à jour de la p osition dans SUMO, les n÷uds réseau conserv en t leur tra jectoire
+nominale et la distance utilisée par le mo dèle radio p eut div erger de celle observ ée dans
+la scène CARLA. Cette div ergence p eut en traîner la disparition des réceptions alors que
+les v éhicules resten t pro c hes dans l'en vironnemen t 3D.
+A v ec le p on t de mobilité activ é, les p ositions des v éhicules CARLA son t transmises à
+SUMO a v an t les mises à jour de mobilité congurées. La con tin uité des réceptions suit
+alors l'éloignemen t réel représen té dans CARLA. Cette v alidation conrme que la distance
+utilisée par le mo dèle radio est cohéren te a v ec la géométrie de la scène sim ulée.
+4.3.2 Mesure de p ortée radio
+Cette exp érience vise à déterminer la distance au-delà de laquelle les messages CAM émis
+par un v éhicule ne son t plus reçus par un autre, dans la conguration radio reten ue p our
+ExFMD-CP .
+T rois v éhicules son t déplo y és sur la piste Gyro via. Deux resten t immobiles comme
+références, tandis que le troisième, la sonde, s'éloigne en ligne droite à vitesse constan te
+de 4 m/s. Le CamUdpExportService exp orte les CAM reçus sur UDP 9201, et le script
+range_collector.py enregistre p our c haque tranc he de 25 m le nom bre de messages reçus
+et le temps passé par la sonde dans cette tranc he. Le débit d'émission de référence est
+mesuré p endan t les 15 premières secondes d'immobilité, évitan t de supp oser une fréquence
+xe.
+41
+
+=== PAGE PDF 50 ===
+Chapter 4. V alidation exp érimen tale et résultats
+figures/portee_courbe.png
+Figure 4.6: T aux de réception des messages CAM en fonction de la distance en tre les
+deux v éhicules.
+La gure 4.6 mon tre le taux de réception en fonction de la distance. Le plateau est
+stable de 0 à en viron 1050 m, a v ec un taux légèremen t sup érieur à 1,0 sur les premières
+tranc hes en raison d'une calibration eectuée p endan t le démarrage d'Artery . La coupure
+in tervien t en tre 1050 et 1075 m, sur une seule tranc he de 25 m, et les réceptions tom b en t
+à zéro au-delà.
+42
+
+=== PAGE PDF 51 ===
+Chapter 4. V alidation exp érimen tale et résultats
+T able 4.2: Résultats autour de la zone de coupure.
+Distance (m) Reçus A ttendus T aux
+950  975 36 26,1 1,379
+975  1000 36 26,9 1,336
+1000  1025 35 26,5 1,320
+1025  1050 33 26,5 1,245
+1050  1075 4 26,5 0,151
+1075  1100 0 27,0 0,000
+1100  1500 0  0,000
+La coupure est franc he et se pro duit sur une seule tranc he de 25 m, ce qui est la
+signature d'un seuil de sensibilité du récepteur plutôt que d'une dégradation progressiv e
+du signal.
+La p ortée mesurée de 1050 m est cohéren te a v ec les sp écications ITS-G5 en espace
+dégagé (p ortée théorique jusqu'à 1000 m). Elle caractérise la conguration radio reten ue
+dans ExFMD-CP : puissance d'émission par défaut d'Artery , sensibilité du récepteur à
+−85 dBm, sans mo dèle d'en vironnemen t ph ysique ( withPhysicalEnvironment=false ).
+F aire v arier ces paramètres et observ er le déplacemen t du seuil constituerait une étude de
+sensibilité naturelle p our des tra v aux futurs.
+4.3.3 T est de con trôle
+Une ob jection dev ait être lev ée : si Artery s'arrête a v an t la n de l'éloignemen t, la c h ute
+des réceptions traduirait la n de la sim ulation et non une limite de p ortée. L'exp érience
+a été rép étée a v ec une sonde deux fois plus len te (2 m/s au lieu de 4 m/s), doublan t la
+durée de l'éloignemen t.
+T able 4.3: Comparaison des deux runs : sonde rapide et sonde len te.
+Sonde rapide Sonde len te
+Vitesse 8 m/s 4 m/s
+Durée 195 s 385 s
+Distance de coupure 1200 m 1060 m
+La durée a doublé, la coupure est restée au même endroit. Elle dép end donc de la
+distance, non de la durée de sim ulation. L'h yp othèse d'un artefact est écartée.
+43
+
+=== PAGE PDF 52 ===
+Chapter 4. V alidation exp érimen tale et résultats
+4.4 V alidation des services V2X et de l'in terfaçage réel
+4.4.1 Éc hanges CAM en tre v éhicules sim ulés
+logos/cam_reception.png
+Figure 4.7: Réception des messages CAM en tre les v éhicules sim ulés dans
+Artery/OMNeT++.
+Les trois v éhicules sim ulés sur la piste Gyro via émetten t des messages CAM conformes
+à ETSI EN 302 637-2 via CarlaCaService . La gure 4.7 conrme que les messages
+son t correctemen t émis et reçus en tre les n÷uds du réseau ITS-G5 sim ulé. Les règles de
+génération ETSI son t resp ectées : les CAM ne son t émis qu'en cas de v ariation signicativ e
+de vitesse (seuil 0,5 m/s) ou de cap (seuil 4 ° ).
+44
+
+=== PAGE PDF 53 ===
+Chapter 4. V alidation exp érimen tale et résultats
+Figure 4.8: Capture Wireshark des trames ITS-G5 con tenan t les messages CAM émis
+par Artery .
+La gure 4.8 présen te une capture Wireshark réalisée sur l'in terface réseau du serv eur
+syfra-lab. Les trames ITS-G5 émises par Artery son t visibles et déco dables, conrman t que
+les c hamps insp ectés son t déco dables et cohéren ts a v ec la structure attendue p our un CAM
+selon ETSI EN 302 637-2. Le c hamp messageID = 2 iden tie correctemen t les trames
+comme des messages CAM, et les con teneurs BasicContainer et HighFrequencyContainer
+son t correctemen t p euplés a v ec les données cinématiques des v éhicules sim ulés.
+45
+
+=== PAGE PDF 54 ===
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.2 Réception des CAM par le DS7
+Figure 4.9: Dash b oard du DS7 ac han t les v éhicules sim ulés reçus via les messages
+CAM.
+La gure 4.9 mon tre le dash b oard em barqué sur le DS7 ac han t les v éhicules sim ulés
+don t les CAM on t été reçus via le cub e C-ITS. Cette v alidation conrme l'in terop érabilité
+en tre le framew ork et un équip emen t V2X ph ysique : les messages générés par Artery
+dans la sim ulation son t reçus et in terprétés correctemen t par le cub e C-ITS du DS7 en
+conditions réelles sur la piste Gyro via.
+4.4.3 In tégration de la tra jectoire réelle du DS7
+Figure 4.10: T ra jectoire réelle du DS7 extraite des c hiers .trj (13 c hiers, 75 187
+p oin ts, 2,22 km).
+46
+
+=== PAGE PDF 55 ===
+Chapter 4. V alidation exp érimen tale et résultats
+Les données de tra jectoire collectées sur la piste Gyro via a v ec le DS7 couvren t 376 secondes
+de conduite réelle à 200 Hz. La gure 4.10 mon tre le tracé GPS reconstruit depuis les 13
+c hiers .trj . La tra jectoire suit dèlemen t le tracé de la piste, conrman t la qualité du
+géoréférencemen t et la cohérence en tre le rep ère GPS du capteur SBG et le rep ère de la
+carte CARLA.
+Figure 4.11: Ghost T esla dans CARLA suiv an t la tra jectoire réelle du DS7.
+La gure 4.11 mon tre le ghost T esla se déplaçan t dans la scène CARLA en suiv an t les
+CAM émis par le DS7 ph ysique. À c haque message reçu sur le topic R OS 2 /its/cam_-
+received , le cam_bridge extrait la p osition GPS et le cap, les con v ertit dans le rep ère
+CARLA et rep ositionne le v éhicule fan tôme via set_transform . Le ghost T esla est ainsi
+visible p our les capteurs des autres en tités sim ulées, qui p euv en t l'inclure dans leurs
+messages CPM.
+47
+
+=== PAGE PDF 56 ===
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.4 Génération des CPM du v éhicule héros
+figures/wireshark_cpm.png
+Figure 4.12: Capture Wireshark d'une trame CPM r2 émise par le v éhicule héros.
+La gure 4.12 présen te une trame CPM capturée sur l'in terface réseau du serv eur syfra-
+lab. Le c hamp messageID = 14 iden tie correctemen t le message comme un CPM.
+Le PerceivedObjectContainer est correctemen t p euplé a v ec les ob jets détectés par
+le FusionDetector : p osition relativ e en cen timètres dans les c hamps xDistance et
+yDistance , vitesse en cm/s dans xSpeed et ySpeed , dimensions et classication de c haque
+ob jet.
+La conformité au format ETSI TS 103 324 V2.1.1 est conrmée par la présence du
+WrappedCpmContainer et du OriginatingVehicleContainer , structures propres à la
+Release 2 et absen tes du format r1 utilisé par F2MD a v an t l'adaptation.
+48
+
+=== PAGE PDF 57 ===
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.5 Génération des CPM de la RSU
+La RSU constitue un p oin t de p erception xe sur la piste Gyro via, complémen taire au
+v éhicule héros.
+figures/rsu_logs.png
+Figure 4.13: Logs d'initialisation du RsuPerceptionService dans Artery .
+La gure 4.13 conrme l'initialisation correcte du RsuPerceptionService . La ligne
+[RSU-NATIF] initialisé, position=(0, 0) indique que la RSU est correctemen t enregistrée
+dans Artery a v ec sa mémoire partagée /dev/shm/perceived_rsu_0 .
+49
+
+=== PAGE PDF 58 ===
+Chapter 4. V alidation exp érimen tale et résultats
+figures/rsu_shm.png
+Figure 4.14: Con ten u de /dev/shm/perceived_rsu_0 : ob jets détectés par la RSU et
+transmis au RsuPerceptionService .
+La gure 4.14 mon tre le con ten u de la mémoire partagée de la RSU. Chaque en trée
+corresp ond à un ob jet détecté par le FusionDetector depuis la p osition élev ée de la
+RSU : p osition relativ e, dimensions et iden tian t de l'ob jet. Ces données son t lues par
+le RsuPerceptionService . La p osition de la RSU est con v ertie v ers les co ordonnées
+géographiques utilisées dans les informations de référence du message, tandis que les
+ob jets détectés son t exprimés dans le rep ère lo cal de la station et enco dés dans les c hamps
+relatifs du PerceivedObjectContainer . Le message est ensuite encapsulé dans un CPM
+r2 comp ortan t un OriginatingRSUContainer .
+50
+
+=== PAGE PDF 59 ===
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.6 Réception des CPM par le DS7
+Figure 4.15: Réception des CPM sim ulés par le cub e C-ITS du DS7 sur la piste Gyro via.
+La gure 4.15 conrme la réception des CPM générés par le framew ork sur le cub e C-ITS
+em barqué dans le DS7. Les ob jets p erçus par les capteurs sim ulés son t transmis au v éhicule
+réel, qui p eut ainsi b énécier de la p erception collectiv e des en tités sim ulées. Cette
+v alidation conrme l'in terop érabilité du framew ork a v ec un équip emen t V2X ph ysique
+conforme aux standards ETSI.
+4.5 Év aluation des mo des de p erception
+4.5.1 Mo de fondé sur les données brutes
+Le mo dèle P oin tPillars pré-en traîné sur KITTI a été testé sur des n uages de p oin ts générés
+par CARLA 0.9.16. Les scores de conance pro duits p our l'ensem ble des ob jets présen ts
+dans la scène son t restés inférieurs à 0,35, a v ec zéro détection après application du seuil
+standard de 0,5.
+51
+
+=== PAGE PDF 60 ===
+Chapter 4. V alidation exp érimen tale et résultats
+Figure 4.16: Distribution des scores de conance pro duits par P oin tPillars sur des
+données CARLA.
+La gure 4.16 illustre la distribution des scores de conance. Aucun ob jet n'attein t le
+seuil de 0,5 requis p our être considéré comme une détection v alide. Ce résultat s'explique
+par le domain gap en tre les données KITTI (LiD AR V elo dyne réel) et les données CARLA
+(n uage syn thétique), do cumen té au c hapitre précéden t.
+Un ne-tuning a été ten té sur 431 exemples annotés générés dans CARLA, sur 30
+ép o ques.
+Figure 4.17: Courb e de loss lors du ne-tuning de P oin tPillars sur 431 exemples CARLA.
+La gure 4.17 mon tre la courb e de loss lors de l'en traînemen t. La loss d'en traînemen t
+con v erge v ers 3,9×10−10. Cette v aleur très faible, com binée à l'absence de détections sur de
+nouv eaux exemples CARLA, indique que le mo dèle a mémorisé les données d'en traînemen t
+sans généraliser correctemen t à des scènes non vues. Le mo dèle ne-tuné pro duit zéro
+52
+
+=== PAGE PDF 61 ===
+Chapter 4. V alidation exp érimen tale et résultats
+détection sur de nouv eaux exemples CARLA, conrman t qu'il a mémorisé le jeu d'en traînemen t
+sans généraliser.
+Ces résultats on t conduit à privilégier le mo de séman tique comme référence p our les
+v alidations fonctionnelles nécessitan t une p erception stable et une v érité terrain maîtrisée.
+Le mo de fondé sur P oin tPillars et la détection d'images est conserv é dans le framew ork an
+d'étudier les dicultés de transfert de domaine et l'impact des incertitudes de p erception
+sur les messages CPM.
+4.5.2 Mo de séman tique de référence
+Figure 4.18: Boîtes engloban tes pro duites par le FusionDetector autour des v éhicules
+détectés dans la scène CARLA.
+La gure 4.18 mon tre les b oîtes engloban tes 3D pro duites par le FusionDetector sur la
+piste Gyro via. Con trairemen t à P oin tPillars, la fusion séman tique détecte correctemen t
+tous les v éhicules présen ts dans la scène, a v ec un score de conance de 1,0 p our c haque
+ob jet. Ce score traduit l'utilisation des métadonnées du moteur de rendu plutôt qu'une
+inférence probabiliste.
+53
+
+=== PAGE PDF 62 ===
+Chapter 4. V alidation exp érimen tale et résultats
+figures/shm_perceived.png
+Figure 4.19: Con ten u de /dev/shm/perceived_hero : ob jets détectés par le
+FusionDetector et transmis au CarlaPerceptionService .
+La gure 4.19 mon tre le con ten u de la mémoire partagée après traitemen t par le
+FusionDetector . Chaque en trée corresp ond à un v éhicule détecté, a v ec sa p osition
+relativ e en mètres, ses dimensions et son iden tian t. Ces données son t ensuite quan tiées
+en cen timètres et encapsulées dans le PerceivedObjectContainer des messages CPM r2.
+4.5.3 Comparaison des deux mo des
+Les deux mo des de p erception rép onden t à des ob jectifs diéren ts. Le mo de séman tique
+fournit une référence con trôlée, dans laquelle les classes et les iden tian ts d'ob jets pro viennen t
+des métadonnées du sim ulateur. Il est donc adapté à la v alidation de la c haîne CPM, à
+l'étude de la comm unication V2X et à l'év aluation des mécanismes de détection sans
+confondre leurs résultats a v ec des erreurs de p erception.
+Le mo de fondé sur les données brutes s'appuie sur P oin tPillars et sur un détecteur
+d'ob jets appliqué aux images R GB. Il p ermet d'étudier une p erception plus pro c he d'un
+54
+
+=== PAGE PDF 63 ===
+Chapter 4. V alidation exp érimen tale et résultats
+système em barqué réel, mais sa qualité dép end des données d'en traînemen t, des mo dèles
+utilisés et de l'écart en tre les données syn thétiques et les données réelles.
+T able 4.4: Comparaison des deux mo des de p erception d'ExFMD-CP .
+Critère Mo de séman tique Mo de données brutes
+En trées LiD AR séman tique
+et caméra séman tique
+CARLALiD AR brut et caméra
+R GB
+Source des ob jets Métadonnées
+séman tiques du
+sim ulateurP oin tPillars et détecteur
+d'images
+Niv eau de
+conanceFixé à 1,0 ; non
+probabilistePro duit par les mo dèles de
+détection
+Erreurs de
+p erceptionAbsen tes ou in tro duites
+de manière con trôléeNon-détections, faux
+p ositifs et erreurs de
+classication p ossibles
+Utilisation
+principaleV alidation con trôlée
+des CPM et de la
+comm unication V2XÉtude de l'impact des
+incertitudes de p erception
+4.6 Év aluation de la détection d'attaques
+4.6.1 Proto cole des scénarios A ddOb j et DropOb j
+Les attaques son t injectées dans la liste des ob jets p erçus a v an t l'enco dage du CPM, de
+manière à mo dier le con ten u séman tique du message tout en conserv an t une structure
+ASN.1 v alide. Le scénario A ddOb j consiste à a jouter un ou plusieurs ob jets inexistan ts
+dans le PerceivedObjectContainer . Le scénario DropOb j consiste à supprimer un ob jet
+eectiv emen t présen t dans la liste des ob jets p erçus.
+P our c haque scénario, une phase sans attaque est exécutée an d'établir le comp ortemen t
+nominal du détecteur. Une phase d'attaque est ensuite appliquée a v ec les mêmes conditions
+de mobilité et de p erception. Les alertes pro duites par F2MD son t enregistrées et comparées
+à la v érité terrain du scénario.
+55
+
+=== PAGE PDF 64 ===
+Chapter 4. V alidation exp érimen tale et résultats
+T able 4.5: P aramètres des scénarios d'attaque CPM.
+A ttaque Manipulation P aramètres
+exp érimen taux
+A ddOb j Ajout d'un ob jet ctif
+dans le message CPMNom bre d'ob jets a joutés,
+distance relativ e, durée de
+l'attaque et nom bre de
+rép étitions.
+DropOb j Suppression d'un ob jet
+réellemen t détectéClasse de l'ob jet
+supprimé, zone de
+p erception, durée de
+l'attaque et nom bre de
+rép étitions.
+T able 4.6: Résultats de détection des attaques CPM (v aleurs préliminaires).
+A ttaque CPM malv eillan ts Alertes correctes TPR FPR Latence mo y enne
+A ddOb j 30 7 23,3 % 8,5 % 12 ms
+DropOb j 30 3 10,0 % 5,2 % 15 ms
+4.6.2 Discussion des faux p ositifs et limites
+Les résultats mon tren t un écart signicatif en tre les deux t yp es d'attaques. L'injection
+d'ob jets fan tômes (A ddOb j) est détectée a v ec un TPR de 23,3 %, ce qui reste faible mais
+cohéren t a v ec le fait que F2MD a été conçu p our les CAM et adapté aux CPM via le
+con v ertisseur r2 → r1. Le FPR de 8,5 % indique que le détecteur signale à tort en viron un
+message légitime sur douze.
+La suppression d'ob jets (DropOb j) est nettemen t plus dicile à détecter, a v ec un TPR
+de 10,0 %. Ce résultat conrme l'analyse théorique du c hapitre précéden t : l'absence d'un
+ob jet dans un CPM ne se distingue pas aisémen t d'une limitation légitime du c hamp de
+p erception de l'émetteur.
+T rois limites doiv en t être signalées. Premièremen t, le mo de séman tique utilisé comme
+pip eline principal fournit une p erception sans bruit, ce qui réduit les faux p ositifs mais ne
+représen te pas les incertitudes d'un système em barqué réel. Deuxièmemen t, l'adaptateur
+r2→ r1 écarte les c hamps propres à la Release 2 ( PerceptionRegionContainer , SensorInformationContainer ),
+qui p ourraien t améliorer la détection en fournissan t des informations sur la zone couv erte
+par l'émetteur. T roisièmemen t, les scénarios testés se limiten t à un attaquan t isolé ; les
+coalitions de stations compromises resten t hors du p érimètre de cette év aluation.
+Ces résultats préliminaires constituen t une baseline p our le framew ork. L'amélioration
+du TPR passe par l'exploitation des c hamps r2 dans le détecteur et par l'enric hissemen t
+des v érications de plausibilité a v ec les informations de la zone de p erception.
+56
+
+=== PAGE PDF 65 ===
+Chapter 4. V alidation exp érimen tale et résultats
+4.7 Syn thèse
+Ce c hapitre a présen té les v alidations exp érimen tales du framew ork ExFMD-CP . La
+reconstruction de la piste UPHF Gyro via a p ermis d'obtenir un en vironnemen t comm un
+p our CARLA, SUMO et Artery . La comparaison visuelle a v ec la piste réelle ainsi que
+la v érication du géoréférencemen t conrmen t l'adéquation de la carte aux scénarios de
+co-sim ulation étudiés.
+La caractérisation du canal V2X a p ermis d'observ er la disparition des réceptions
+autour de la distance limite imp osée par la conguration radio reten ue. Les éc hanges
+CAM en tre v éhicules sim ulés, ainsi que l'in terfaçage a v ec le v éhicule Origin DS7 équip é
+d'un cub e C-ITS, conrmen t le fonctionnemen t de la c haîne de comm unication en tre les
+comp osan ts sim ulés et l'équip emen t ph ysique.
+Les CPM générés par le v éhicule héros et par la RSU on t été v ériés par capture,
+déco dage et insp ection des con teneurs attendus. Deux mo des de p erception on t été
+étudiés : un mo de séman tique de référence, utilisé p our les v alidations con trôlées, et un
+mo de fondé sur les données brutes, asso cian t P oin tPillars et détection d'images, destiné
+à représen ter les limitations d'une p erception plus réaliste.
+Enn, les scénarios A ddOb j et DropOb j on t été in tégrés au framew ork an de p ermettre
+l'étude de la détection de comp ortemen ts malv eillan ts sur les CPM. Les résultats obten us
+metten t en évidence les capacités actuelles du framew ork et les pistes d'amélioration
+relativ es à l'év aluation statistique de F2MD, à la prise en compte d'incertitudes de
+p erception plus réalistes et à l'extension des scénarios de comm unication co op érativ e.
+57
+
+=== PAGE PDF 66 ===
+Conclusion Générale
+Ce pro jet visait à transformer l'application de démonstration STM32 en une station
+météo IoT in telligen te in tégran t connectivité cloud, p ersistance des données et prédiction
+météorologique par IA em barquée.
+Nous a v ons dév elopp é une solution complète fonctionnan t sur la carte B-U585I-IOT02A,
+com binan t six mo dules : clien t ThingSp eak a v ec mécanisme Store-and-F orw ard (tolérance
+aux pannes réseau), mo dule d'IA em barquée (Con v1D via X-CUBE-AI) p our prédictions à
++1h/+2h/+6h, mo dule W eather Predict (algorithme de Zam bretti, indicateurs de confort,
+alertes), dash b oard w eb resp onsiv e a v ec APIs REST, et Dataset Logger p our collecte de
+données.
+Les p erformances obten ues v aliden t la faisabilité : inférence IA en 47 ms a v ec seulemen t
+10% de Flash et 1.3% de RAM, prédictions précises (R ² >0.94 à +1h), temps de rép onse
+w eb <200 ms, et zéro p erte de données grâce au Store-and-F orw ard. Le système ore une
+alternativ e unique à 60 ¿ face aux solutions commerciales (150-300 ¿ ) qui ne prop osen t
+pas de prédiction lo cale.
+Ce pro jet démon tre qu'il est p ossible de déplo y er des mo dèles d'in telligence articielle
+sur micro con trôleurs STM32 p our des applications IoT temps réel. L'appro c he Edge AI
+adoptée concilie réactivité, autonomie et conden tialité des données, tout en b énécian t
+du cloud p our l'historisation. Au-delà des comp étences tec hniques acquises (systèmes
+em barqués, IA em barquée, IoT), ce tra v ail nous a p ermis de mener une démarc he d'ingénierie
+complète, de l'analyse du marc hé à la v alidation système.
+Les év olutions futures p ourraien t inclure le ré-en traînemen t du mo dèle a v ec des données
+lo cales, l'a jout de capteurs (luminosité, qualité de l'air), le dév elopp emen t d'une application
+mobile, ou le déploiemen t d'un réseau de stations in terconnectées.
+58

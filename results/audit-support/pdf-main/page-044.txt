@@ -1,0 +1,24 @@
+Chapter 4
+V alidation exp érimen tale et résultats
+Ce c hapitre présen te la v alidation exp érimen tale du framew ork ExFMD-CP et les résultats
+obten us sur ses principaux comp osan ts. Les exp érimen tations visen t à v érier la délité
+de la reconstruction de la piste Gyro via, la cohérence géométrique en tre CARLA, SUMO
+et Artery , le fonctionnemen t des c haînes CAM et CPM, l'in terfaçage a v ec le v éhicule réel
+Origin DS7 et le comp ortemen t des deux mo des de p erception in tégrés au framew ork.
+Les résultats son t organisés selon les axes de v alidation du système : en vironnemen t
+de sim ulation, comm unication V2X, p erception collectiv e et détection de comp ortemen ts
+malv eillan ts. Les scénarios A ddOb j et DropOb j son t ensuite utilisés p our év aluer les
+mécanismes de détection fondés sur F2MD.
+4.1 Proto cole exp érimen tal et métriques
+Les exp érimen tations on t été réalisées sur le serv eur syfra-lab, exécutan t les comp osan ts
+CARLA, SUMO, Artery/OMNeT++ et les bridges R OS 2. La piste Gyro via reconstruite
+dans CARLA sert d'en vironnemen t comm un aux scénarios de mobilité, de p erception et
+de comm unication.
+Les év aluations rep osen t sur plusieurs catégories de métriques. La v alidation géométrique
+examine la cohérence en tre les p ositions CARLA, SUMO et les co ordonnées géographiques.
+La v alidation V2X v érie la génération, l'enco dage, la réception et l'in terfaçage des CAM
+et CPM. La mesure de p ortée radio examine l'év olution du taux de réception en fonction
+de la distance. Enn, l'év aluation de la détection d'attaques rep ose sur le taux de vraie
+détection ( T rue Positive R ate , TPR), le taux de fausse alarme ( F alse Positive R ate , FPR)
+et, lorsque disp onible, la latence de détection.
+36

@@ -1,0 +1,31 @@
+Chapter 1. Con texte et Dénition du Pro jet
+ les CPM ( Col le ctive Per c eption Messages ), dénis par ETSI TS 103 324 dans le
+p érimètre Release 2 reten u dans ce pro jet [ ? ], qui p ermetten t à un v éhicule de
+partager a v ec ses v oisins les ob jets détectés par ses capteurs (LiD AR, caméras,
+radar), enric hissan t ainsi la p erception collectiv e au-delà du c hamp de vision propre
+de c haque v éhicule.
+Figure 1.5: Cas d'usage des CPM : détection an ticip ée d'un piéton masqué.
+Exemple d'usage : Comme le mon tre la gure 1.5, un piéton tra v erse derrière une camionnette
+masquan t la vue d'un v éhicule arriv an t. La camionnette ou une RSU capte le piéton via ses
+capteurs, génère un CPM et le retransmet au v éhicule arriv an t, lui p ermettan t d'eectuer
+un freinage d'urgence an ticip é.
+1.2.3 V ulnérabilité des réseaux V2X et b esoin de sim ulation
+Bien que ces éc hanges de données amélioren t la p erception globale des v éhicules, ils
+ouvren t égalemen t une surface d'attaque critique. Les réseaux V2X et les messages
+co op ératifs (CAM/CPM) son t in trinsèquemen t vulnérables à div erses formes d'attaques
+logiques et cyb er-ph ysiques : de l'injection d'informations falsiées (comme l'a jout d'obstacles
+fan tômes) à la suppression délib érée de données de p erception. Un acteur malv eillan t
+altéran t ces messages p eut ainsi compromettre la prise de décision des v éhicules autonomes
+ou connectés en vironnan ts.
+Év aluer des mécanismes de détection face à ces vulnérabilités sur des v éhicules réels en
+circulation se heurte toutefois à des obstacles rédhibitoires : des coûts élev és, un manque
+d'infrastructure déplo y ée, et surtout des risques ma jeurs p our la sécurité ph ysique des
+usagers. Injecter une fausse alerte ou masquer un piéton dans un en vironnemen t réel
+p ourrait pro v o quer des freinages d'urgence injustiés ou des collisions.
+La v alidation exp érimen tale sur v oie publique étan t impraticable, la sim ulation s'imp ose
+comme l'alternativ e indisp ensable. Elle p ermet de repro duire en toute sécurité des scénarios
+d'attaque agressifs, de garan tir une rép étabilité parfaite des tests et de disp oser d'une
+v érité terrain exacte ( gr ound truth ) p our év aluer ob jectiv emen t les p erformances de détection.
+Comme aucun sim ulateur isolé ne couvre sim ultanémen t la mobilité routière, la propagation
+réseau V2X et la p erception 3D haute délité, l'appro c he reten ue dans ce tra v ail rep ose
+6

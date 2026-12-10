@@ -1,0 +1,33 @@
+Chapter 2. F ondemen ts théoriques
+Figure 2.2: Structure générale de la PDU d'un message CAM (d'après
+ETSI EN 302 637-2).
+La gure 2.2 organise les con teneurs de la PDU CAM en deux group es séparés par
+une double èc he horizon tale : Mandatory elds à gauc he, Optional elds à droite.
+Cette bipartition visuelle traduit directemen t la con train te normativ e : un message CAM
+minimal ne con tien t que les trois premiers con teneurs, les deux derniers enric hissan t le
+message selon le t yp e de station émettrice et le con texte de transmission.
+Le rôle de c hacun de ces con teneurs est le suiv an t :
+ ITS PDU Header : en-tête dénissan t la v ersion du proto cole, le t yp e de message
+( messageID = 2) et l'iden tian t de la station ( stationID ).
+ Basic Con tainer : con teneur obligatoire incluan t le t yp e de station (v éhicule,
+RSU, piéton) et sa p osition géographique GNSS de référence.
+ High F requency Con tainer : con teneur obligatoire regroupan t les paramètres
+cinématiques hautemen t dynamiques, soit la vitesse, le cap et les accélérations
+longitudinale et latérale.
+ Lo w F requency Con tainer : con teneur optionnel émis à plus faible fréquence,
+fournissan t le statut du v éhicule (feux, historique de tra jectoire Path History ).
+ Sp ecial V ehicle Con tainer : con teneur optionnel réserv é aux v éhicules à statut
+particulier (v éhicules d'urgence, de transp ort public ou en con v oi), transmettan t des
+informations sp éciques à leur mission.
+Le message CAM reste cep endan t limité à l'auto-signalemen t : il ne p ermet pas de
+faire connaître les usagers de la route non connectés, tels que les piétons ou les v éhicules
+anciens, ni les obstacles xes. Cette limitation est fondamen tale, puisqu'un v éhicule ne
+p eut signaler que sa propre présence, et jamais ce qu'il p erçoit de son en vironnemen t. Elle
+constitue précisémen t le p oin t de départ du service présen té dans la section suiv an te.
+2.1.4 Service de p erception collectiv e et messages CPM
+P our dépasser les limites de la vision directe et étendre le c hamp de p erception du réseau,
+l'ETSI a in tro duit le service de p erception collectiv e ( Col le ctive Per c eption Servic e , CPS)
+à tra v ers la sp écication ETSI TS 103 324 V2.1.1 (Release 2). Situé lui aussi dans
+la couc he F acilities , ce service fait passer du paradigme d'auto-p erception à celui de
+p erception étendue :  v oici ce que mes capteurs v oien t  .
+18

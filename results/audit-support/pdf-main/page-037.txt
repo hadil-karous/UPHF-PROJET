@@ -1,0 +1,27 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Mo de séman tique de référence
+La seconde appro c he, reten ue comme pip eline principal, con tourne le problème du domain
+gap en s'appuy an t sur les capteurs séman tiques de CARLA, qui accèden t directemen t aux
+métadonnées du moteur de rendu.
+Figure 3.8: Arc hitecture du pip eline de fusion séman tique.
+Le FusionDetector , implémen té dans fusion_detector.py , utilise deux capteurs
+mon tés à z=2,5 m sur le v éhicule héros :
+ le LiD AR séman tique ( sensor.lidar.ray_cast_semantic ), conguré a v ec 64
+canaux, 200 000 p oin ts par seconde, fréquence de rotation 10 Hz et c hamp v ertical
+de−26 à+2 ;
+ la caméra séman tique ( sensor.camera.semantic_segmentation ), qui fournit
+l'étiquette de classe de c haque pixel.
+À c haque trame, le détecteur applique quatre traitemen ts successifs : ltrage séman tique
+(tag 14 p our les v éhicules dans CARLA 0.9.16), group emen t par iden tian t d'ob jet, calcul
+de cen troïde et dimensions, puis passage au trac k er. Les ob jets son t retournés a v ec un
+score de 1,0, ce qui reète l'utilisation des métadonnées du moteur de rendu plutôt qu'une
+inférence probabiliste.
+Cette appro c he corresp ond au cas limite d'un détecteur parfait. Elle p ermet d'év aluer
+le pip eline CPM sans bruit de détection, isolan t ainsi les eets de la comm unication V2X.
+Le bruit p eut être réin tro duit de manière con trôlée dans une étap e ultérieure.
+Suivi temp orel et format d'éc hange
+Quel que soit le mo de de p erception utilisé, les ob jets détectés son t transmis à un trac k er
+an de stabiliser leur représen tation au cours du temps. Le trac k er asso cie les détections
+successiv es, main tien t une estimation de leur p osition et de leur vitesse, puis ltre les
+pistes trop brèv es ou instables. Les ob jets reten us son t publiés sur le topic R OS 2
+29

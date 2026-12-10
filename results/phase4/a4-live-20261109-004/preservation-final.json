@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "files_checked": 2801,
+  "changed": [],
+  "containers": {
+    "/exfmd-a34-map-03": true,
+    "/exfmd-a34-map-02": true,
+    "/exfmd-a34-map": true,
+    "/exfmd-cpm-a3": true,
+    "/exfmd-cpm-a1": true,
+    "/exfmd-carla": true,
+    "/exfmd-ros": true,
+    "/exfmd-artery": true,
+    "/pgadmin_ingestion": true,
+    "/postgres_db_ingestion": true,
+    "/redis-redis-1": true,
+    "/rabbit-rabbitmq-1": true,
+    "/minio-minio-1": true
+  }
+}

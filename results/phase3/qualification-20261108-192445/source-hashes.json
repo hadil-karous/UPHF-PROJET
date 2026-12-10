@@ -1,0 +1,14 @@
+{
+  "cosimulation/carla_multi_agent/fusion_detector.py": "644cae0ccd22cace7a21184b9ab184397752117d69a680e3988a9396bd0cc33e",
+  "cosimulation/carla_multi_agent/estimation_quality.py": "e8abceea9096806fdcdc0ecbc82af546de35b787faaf4174dd554813738c9552",
+  "cosimulation/carla_multi_agent/perception_contract.py": "8c38c4c47f7f8bb574bdc24021b2c293bf426c8a61b14205a08377f3d05478bf",
+  "tests/cpm/test_estimation_quality.py": "7f694f76ae98757d51a85b4bfc7bbf2b6cbe878cb88c0c9841c850baee24ee0d",
+  "scripts/cpm/qualification_cpp.py": "f3d0a8ed687b2b0affaf37cda3253112d075c74836898fc8e9f7b91ca102f390",
+  "scripts/cpm/qualification_finalize.py": "a474c34bcff8a433ddfe3e2efa8a8e69938138aaed5d3c6eba559485fb614a0c",
+  "scripts/cpm/qualification_python_tests.py": "f62c5f267542f01454f7d84488c4a93013444b6d63ec039b7ea65c055b6ba402",
+  "scripts/cpm/qualification_replay.py": "fba3f6c1b754f5657066e402780ac1be1d0d5cb5e762e23821b8d877cb7b2018",
+  "scripts/cpm/qualification_roundtrip.cpp": "b470992681186dd293d5e0d791315f4a816e215fd775393416aae421a23226f7",
+  "scripts/cpm/a3_native.py": "0893ee64be87eebd44a347e38acf4b2da87a26f91713bd548dab21de611ff540",
+  "scripts/cpm/a3_verify_native.py": "e00bbbf3a6d28230187f9c215d02f715dfb17f0fba4fa1f017fda2611d86b993",
+  "scripts/cpm/run-qualification-validation.ps1": "ab9d866c42ae0ae53aad015ed1b2e2b76f1698e2018e904bdc57b525f4f926ae"
+}

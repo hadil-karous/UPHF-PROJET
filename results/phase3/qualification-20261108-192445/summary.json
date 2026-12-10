@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "analysis": {
+    "passed": true,
+    "frames": 74,
+    "tracked_states": 148,
+    "max_state_difference_to_archive": 0.0,
+    "max_covariance_difference_to_before": 0.0,
+    "physical_contracts_identical": 74,
+    "max_geographic_recompute_difference_to_archive": 1.799409687919251e-08,
+    "source_exceedances_joined": 24,
+    "distinct_flagged_source_states": 9,
+    "all_state_phases": {
+      "initializing": 2,
+      "measurement_updated": 124,
+      "prediction_only": 22
+    },
+    "exceedance_phases": {
+      "measurement_updated": 6,
+      "prediction_only": 18
+    },
+    "state_qualifications": {
+      "insufficient_observation": 24,
+      "uncalibrated_estimate": 124
+    },
+    "physical_covariance_calibrated": false,
+    "model_sigma_xy_range_m_s": [
+      2.107695437183449,
+      4.489202817704907
+    ],
+    "numpy_version": "1.24.3",
+    "packet_fixtures": 38,
+    "thresholds_changed": false,
+    "f2md_quality_gating_enabled": false
+  },
+  "python_tests": {
+    "tests": 21,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "cpp_assertions": {
+    "test_a2": 26,
+    "test_a3": 103,
+    "test_calibration": 132
+  },
+  "exact_uper_matches": 38,
+  "f2md_recompiled": false,
+  "f2md_sha256": "1d18655c07c943b0514d2453d139eb1b004329edcefe09a3bd05193d5557e229",
+  "native_directory": "native-20261108-183723-349371",
+  "native_verification": {
+    "passed": true,
+    "exact_control_comparisons": 76,
+    "exact_payloads_and_provenance": 76,
+    "independent_source_frame_and_history_checks": 152,
+    "anomaly_observations": 24,
+    "previous_a2_native_receptions_compared": 20,
+    "previous_a2_native_speed_checks_identical": 36,
+    "receivers": [
+      158,
+      229
+    ],
+    "speed_limit_by_receiver": {
+      "158": 4.1,
+      "229": 4.1
+    }
+  },
+  "exact_native_decisions_to_previous_calibration": 76
+}

@@ -1,0 +1,13 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+Figure 3.2: Diagramme de séquence : CAM du DS7 réel v ers le ghost T esla.
+Le DS7 émet des CAM en con tin u via son équip emen t C-ITS em barqué. Chaque
+message p orte l'état cinématique du v éhicule. Ces messages son t captés par la passerelle
+du framew ork, qui en extrait la p osition et l'orien tation, les transp ose dans le rep ère de
+la scène sim ulée, puis met à jour la p osition du v éhicule fan tôme corresp ondan t.
+Le v éhicule fan tôme suit ainsi la tra jectoire du DS7 ph ysique en temps réel, a v ec une
+latence limitée au délai de traitemen t de la passerelle et au pas de sim ulation de CARLA.
+CAM des v éhicules sim ulés v ers le DS7
+Dans le sens in v erse, les v éhicules sim ulés émetten t leurs propres messages de présence
+v ers le v éhicule réel. Le DS7 les reçoit et les ac he dans son dash b oard, obtenan t ainsi
+une vue du trac sim ulé autour de lui.
+22

@@ -1,0 +1,10 @@
+Chapter 4. V alidation exp érimen tale et résultats
+Figure 4.8: Capture Wireshark des trames ITS-G5 con tenan t les messages CAM émis
+par Artery .
+La gure 4.8 présen te une capture Wireshark réalisée sur l'in terface réseau du serv eur
+syfra-lab. Les trames ITS-G5 émises par Artery son t visibles et déco dables, conrman t que
+les c hamps insp ectés son t déco dables et cohéren ts a v ec la structure attendue p our un CAM
+selon ETSI EN 302 637-2. Le c hamp messageID = 2 iden tie correctemen t les trames
+comme des messages CAM, et les con teneurs BasicContainer et HighFrequencyContainer
+son t correctemen t p euplés a v ec les données cinématiques des v éhicules sim ulés.
+45

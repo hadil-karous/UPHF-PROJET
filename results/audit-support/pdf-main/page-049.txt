@@ -1,0 +1,29 @@
+Chapter 4. V alidation exp érimen tale et résultats
+Op enStreetMap. La corresp ondance observ ée conrme que les transformations de rep ère
+implémen tées dans les services de p erception son t correctes : les p ositions annoncées dans
+les messages CAM et CPM reèten t dèlemen t la p osition réelle des v éhicules sur la piste
+Gyro via.
+4.3 V alidation de la co-sim ulation et du canal V2X
+4.3.1 Cohérence CARLASUMO
+La cohérence géométrique en tre CARLA et SUMO a été v ériée en comparan t le comp ortemen t
+de la réception V2X a v ec et sans activ ation du p on t de mobilité CARLASUMO. Sans
+mise à jour de la p osition dans SUMO, les n÷uds réseau conserv en t leur tra jectoire
+nominale et la distance utilisée par le mo dèle radio p eut div erger de celle observ ée dans
+la scène CARLA. Cette div ergence p eut en traîner la disparition des réceptions alors que
+les v éhicules resten t pro c hes dans l'en vironnemen t 3D.
+A v ec le p on t de mobilité activ é, les p ositions des v éhicules CARLA son t transmises à
+SUMO a v an t les mises à jour de mobilité congurées. La con tin uité des réceptions suit
+alors l'éloignemen t réel représen té dans CARLA. Cette v alidation conrme que la distance
+utilisée par le mo dèle radio est cohéren te a v ec la géométrie de la scène sim ulée.
+4.3.2 Mesure de p ortée radio
+Cette exp érience vise à déterminer la distance au-delà de laquelle les messages CAM émis
+par un v éhicule ne son t plus reçus par un autre, dans la conguration radio reten ue p our
+ExFMD-CP .
+T rois v éhicules son t déplo y és sur la piste Gyro via. Deux resten t immobiles comme
+références, tandis que le troisième, la sonde, s'éloigne en ligne droite à vitesse constan te
+de 4 m/s. Le CamUdpExportService exp orte les CAM reçus sur UDP 9201, et le script
+range_collector.py enregistre p our c haque tranc he de 25 m le nom bre de messages reçus
+et le temps passé par la sonde dans cette tranc he. Le débit d'émission de référence est
+mesuré p endan t les 15 premières secondes d'immobilité, évitan t de supp oser une fréquence
+xe.
+41

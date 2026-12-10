@@ -1,0 +1,13 @@
+{
+  "server_version": "0.9.16",
+  "client_version": "unknown",
+  "map": "uphf_gyrovia/Maps/uphf_gyrovia/uphf_gyrovia",
+  "synchronous_mode": false,
+  "frame": 27,
+  "actors": 1,
+  "transform_return": [
+    5.0,
+    2.0,
+    3.0
+  ]
+}

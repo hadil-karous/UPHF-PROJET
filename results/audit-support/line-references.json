@@ -1,0 +1,256 @@
+{
+  "scripts/run_integrated_demo.py": {
+    "class Recorder": [
+      24
+    ],
+    "def record": [
+      41
+    ],
+    "sumo=SumoSimulation": [
+      61
+    ],
+    "for i in range(75)": [
+      64
+    ],
+    "expected=BridgeHelper": [
+      80
+    ],
+    "struct.pack": [
+      87
+    ],
+    "rows.append": [
+      88
+    ],
+    "report.update": [
+      91
+    ],
+    "topic_counts": [
+      96
+    ],
+    "write_text(json.dumps(report": [
+      109
+    ]
+  },
+  "scripts/run_artery_diagnostic.py": {
+    "for idx in range(3)": [
+      7
+    ],
+    "ET.SubElement": [
+      15
+    ],
+    "maxSpeed": [
+      15
+    ],
+    "sim-time-limit": [
+      25
+    ],
+    "extraOptions": [
+      37
+    ],
+    "numRoadSideUnits": [
+      48
+    ],
+    "libraries": [
+      59
+    ]
+  },
+  "scripts/results_server.py": {
+    "sorted(": [
+      7
+    ],
+    "runs[0]": [
+      15
+    ],
+    "normalized.append": [
+      24
+    ],
+    "f2md_path": [
+      31,
+      32
+    ],
+    "docker": [
+      41
+    ],
+    "send_header": [
+      43,
+      45
+    ]
+  },
+  "cosimulation/carla_multi_agent/fusion_detector.py": {
+    "dt =": [
+      30
+    ],
+    "VEHICLE_TAG": [
+      11,
+      16
+    ],
+    "sensor.camera": [
+      101
+    ],
+    "sensor.lidar": [
+      124
+    ],
+    "object_idx": [
+      152,
+      174,
+      176,
+      182
+    ],
+    "self.world.get_actor": [
+      179
+    ],
+    "min_hits": [
+      238,
+      275
+    ],
+    "score": [
+      42,
+      69,
+      203
+    ]
+  },
+  "results/runtime-audit/CarlaCaService.cc": {
+    "void CarlaCaService::trigger": [
+      51
+    ],
+    "void CarlaCaService::sendCam": [
+      79
+    ],
+    "int udp_port": [
+      156,
+      192
+    ],
+    "sendto": [
+      163,
+      204
+    ],
+    "message.validate": [
+      146
+    ]
+  },
+  "results/audit-support/container-sources/artery/CarlaPerceptionService.cc": {
+    "mJsonPath =": [
+      62
+    ],
+    "void CarlaPerceptionService::indicate": [
+      78
+    ],
+    "Asn1PacketVisitor": [
+      4,
+      82
+    ],
+    "objects.empty": [
+      186,
+      267
+    ],
+    "asn1::r2": [
+      205,
+      206,
+      218,
+      221
+    ],
+    "WrappedCpmContainer": [
+      12,
+      252,
+      253,
+      256,
+      268,
+      269,
+      272
+    ],
+    "objectID": [
+      101
+    ],
+    "objectId": [
+      285,
+      286
+    ],
+    "ref_heading": [
+      136
+    ],
+    "xCoordinate": [
+      292,
+      293
+    ],
+    "yCoordinate": [
+      294,
+      295
+    ],
+    "length": [
+      173,
+      327,
+      329
+    ],
+    "width": [
+      174,
+      332,
+      334
+    ]
+  },
+  "results/audit-support/container-sources/artery/F2MD/F2MD_CPService.cc": {
+    "void F2MD_CPService::initialize": [
+      47
+    ],
+    "Asn1PacketVisitor": [
+      14,
+      208
+    ],
+    "mLastCheckfailed": [
+      240,
+      279,
+      281
+    ],
+    "alertFile": [
+      282,
+      283,
+      284,
+      285,
+      286,
+      287
+    ],
+    "checkfailed": [
+      238,
+      289,
+      728,
+      747
+    ],
+    "POC=": []
+  },
+  "results/audit-support/container-sources/artery/F2MD/F2MD_CPFacility.cc": {
+    "@version": [
+      5
+    ],
+    "double F2MD_CPFacility::onCPM": [
+      182
+    ],
+    "CpmChecksum": [
+      191
+    ],
+    "if (false": [
+      220
+    ]
+  },
+  "results/dashboard/index.html": {
+    "$('f2md')": [
+      22
+    ],
+    "id=\"fusion\"": [
+      14
+    ],
+    "fmt=n=>": [
+      17
+    ],
+    "async function refresh": [
+      22
+    ],
+    "function drawLidar": [
+      20
+    ],
+    "function play": [
+      21
+    ],
+    "function chart": [
+      18
+    ]
+  }
+}

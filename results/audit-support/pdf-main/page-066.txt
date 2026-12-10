@@ -1,0 +1,25 @@
+Conclusion Générale
+Ce pro jet visait à transformer l'application de démonstration STM32 en une station
+météo IoT in telligen te in tégran t connectivité cloud, p ersistance des données et prédiction
+météorologique par IA em barquée.
+Nous a v ons dév elopp é une solution complète fonctionnan t sur la carte B-U585I-IOT02A,
+com binan t six mo dules : clien t ThingSp eak a v ec mécanisme Store-and-F orw ard (tolérance
+aux pannes réseau), mo dule d'IA em barquée (Con v1D via X-CUBE-AI) p our prédictions à
++1h/+2h/+6h, mo dule W eather Predict (algorithme de Zam bretti, indicateurs de confort,
+alertes), dash b oard w eb resp onsiv e a v ec APIs REST, et Dataset Logger p our collecte de
+données.
+Les p erformances obten ues v aliden t la faisabilité : inférence IA en 47 ms a v ec seulemen t
+10% de Flash et 1.3% de RAM, prédictions précises (R ² >0.94 à +1h), temps de rép onse
+w eb <200 ms, et zéro p erte de données grâce au Store-and-F orw ard. Le système ore une
+alternativ e unique à 60 ¿ face aux solutions commerciales (150-300 ¿ ) qui ne prop osen t
+pas de prédiction lo cale.
+Ce pro jet démon tre qu'il est p ossible de déplo y er des mo dèles d'in telligence articielle
+sur micro con trôleurs STM32 p our des applications IoT temps réel. L'appro c he Edge AI
+adoptée concilie réactivité, autonomie et conden tialité des données, tout en b énécian t
+du cloud p our l'historisation. Au-delà des comp étences tec hniques acquises (systèmes
+em barqués, IA em barquée, IoT), ce tra v ail nous a p ermis de mener une démarc he d'ingénierie
+complète, de l'analyse du marc hé à la v alidation système.
+Les év olutions futures p ourraien t inclure le ré-en traînemen t du mo dèle a v ec des données
+lo cales, l'a jout de capteurs (luminosité, qualité de l'air), le dév elopp emen t d'une application
+mobile, ou le déploiemen t d'un réseau de stations in terconnectées.
+58

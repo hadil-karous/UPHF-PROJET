@@ -1,0 +1,10 @@
+# Constats avant correction — calibration A3
+
+8 novembre 2026. Les 40 résultats natifs initiaux sont reproduits exactement avec le binaire A3 archivé, dans `sweep-before/native_a3-controls.json`.
+
+1. `F2MD_CPFacility::initialize` remplace les paramètres NED d'accélération/décélération par ceux du véhicule **récepteur**, avant même la réception de la station 88. Les valeurs configurées ne peuvent donc pas être appliquées aux contrôles R2. C'est un défaut de propagation de configuration, pas une preuve que le seuil 3 m/s² est une limite physique validée. Corriger seulement cette propagation pour A3 ; conserver intégralement la vitesse A2 et le comportement ancien hors A3.
+2. Le garde des répétitions compare uniquement au dernier état **accepté**. La piste 1 à la trame 1225 est rejetée à `capture_index=36`, puis la même mesure est à nouveau évaluée en anomalie à `capture_index=37` (récepteurs 158 et 229). Même instant `448538403700`, même état mesuré, références d'émission différentes. L'antécédent valide doit rester intact, mais le traitement temporel doit reconnaître cette répétition. Une mémoire de mesures vues, distincte de l'historique accepté, corrige cette non-idempotence.
+
+Les centroïdes et états FusionDetector sont reproduits exactement par le tracker original. Les 73 intervalles capteurs sont `0,05000000074505806 s`. Aucune division entière résiduelle ou erreur de signe/unité n'est démontrée dans les calculs A3 des 40 cas. Les changements de centroïde relatif à la position simulée et les corrections de filtrage sont observés ; la cause physique de visibilité/occlusion n'est pas démontrée faute de nuages bruts par trame et de vérité terrain indépendante.
+
+Les variantes de seuil sont séparées des corrections. Le sweep préalable utilise les seules données archivées et le véritable CpmChecks original : 40 (politique native), 24 (paramètres NED restaurés), 22 (défauts du header), 14/10 (direction 120/180°/s), 8 (variante large), 0 (contrôle volontairement trop permissif). Aucune configuration n'est choisie parce qu'elle produit zéro.

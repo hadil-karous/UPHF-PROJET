@@ -1,0 +1,34 @@
+Chapter 3. Conception et implémen tation du framew ork ExFMD-CP
+3.2.1 Reconstruction de la piste Gyro via
+La piste UPHF Gyro via constitue l'en vironnemen t de référence du framew ork. Sa reconstruction
+dans CARLA rep ose sur des données terrain réelles, ce qui distingue ExFMD-CP des
+framew orks év alués sur des en vironnemen ts puremen t syn thétiques. Cette section décrit
+le pip eline suivi, des données sources jusqu'à l'in tégration dans le sim ulateur.
+Pip eline de génération du réseau routier
+La reconstruction part d'un exp ort Op enStreetMap de la zone de la piste Gyro via. Le
+cen tre de pro jection reten u est le cen troïde de la piste, de co ordonnées cx= 736 407 et
+cy= 7 024 613 en Lam b ert-93.
+Figure 3.6: Pip eline de reconstruction de la piste Gyro via dans CARLA.
+La gure 3.6 illustre les étap es successiv es de ce pip eline. De l'OSM au réseau
+SUMO. L'outil netconvert con v ertit l'exp ort OSM en c hier réseau SUMO ( .net.xml )
+et en c hier Op enDRIVE ( .xodr ) en une seule op ération, en appliquan t la pro jection
+transv erse de Mercator cen trée sur la piste. Ce réseau dénit les v oies, les jonctions et les
+priorités de circulation.
+Imp ort dans RoadRunner. Le c hier .xodr est imp orté dans RoadRunner R2026a,
+où la géométrie est anée man uellemen t : jonctions corrigées, discon tin uités supprimées,
+signalisation a joutée. RoadRunner exp orte ensuite deux c hiers v ers UE4 : un maillage
+3D au format FBX et un .xodr enric hi.
+Imp ort dans UE4 et CARLA. Le maillage FBX fournit la géométrie 3D visible de
+la c haussée, le .xodr enric hi p orte la logique routière (v oies, sens de circulation, spa wn
+p oin ts). La carte est pac k agée et c hargée dans CARLA via Import.py , rendan t la piste
+disp onible a v ec 938 w a yp oin ts et 104 p oin ts de spa wn.
+3.2.2 Co-sim ulation CARLASUMOArtery
+La co-sim ulation rep ose sur trois moteurs aux mo dèles de temps distincts, don t l'articulation
+a nécessité des c hoix précis à c haque in terface.
+P aramètres de sync hronisation
+CARLA fonctionne en mo de sync hrone a v ec un tic k de 50 ms, déclenc hé par le script
+Python principal. SUMO a v ance par pas de 100 ms. Artery/OMNeT++, sim ulateur à
+év énemen ts discrets, progresse au rythme des év énemen ts réseau. La fréquence eectiv e
+de la c haîne complète, mesurée en conditions d'exécution, attein t en viron 9,4 Hz en mo de
+Cmden v.
+26

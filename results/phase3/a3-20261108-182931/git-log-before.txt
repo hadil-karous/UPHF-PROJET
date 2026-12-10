@@ -1,0 +1,51 @@
+commit 4e66cb10cf0363ad1737eea992ecdfc89230c43b
+Author:     YessineAbdedayem <abdedayem.yessine@gmail.com>
+AuthorDate: Fri Nov 6 17:47:00 2026 +0100
+Commit:     YessineAbdedayem <abdedayem.yessine@gmail.com>
+CommitDate: Fri Nov 6 17:47:00 2026 +0100
+
+    feat: fix CPM R2 pipeline and integrate F2MD
+
+commit cb81d131d0391b12fa9f0914d81ee6455cc7bcff
+Author:     hadil-karous <hadil.karous@supcom.tn>
+AuthorDate: Wed Nov 4 19:58:15 2026 +0100
+Commit:     hadil-karous <hadil.karous@supcom.tn>
+CommitDate: Wed Nov 4 19:58:15 2026 +0100
+
+    Correction et amelioration ExFMD-CP
+
+commit f76e6240277024960d9ad4e94fc38cceb86c3548
+Author:     sarra-ba <sarra.baati@supcom.tn>
+AuthorDate: Sun Jun 14 17:00:06 2026 +0200
+Commit:     sarra-ba <sarra.baati@supcom.tn>
+CommitDate: Sun Jun 14 17:00:06 2026 +0200
+
+    Add artery-services + c-its real-vehicle stack
+    
+    - artery-services: CarlaCaService, CarlaPerceptionService, RsuCaService (.cc/.h/.ned)
+    - real-vehicle/c-its: cube C-ITS DS7 (central_server, run_cits_stack, tests)
+    - v2x_apps: apps ETSI ROS2 (CAM/CPM/VAM/POIM providers, LDM server, ASN.1)
+    - v2x_apps/www: dashboard web LDM (React/Vite)
+    - README real-vehicle
+
+commit d44d1301c8b9b88972f96949eda38e9cd2f7caf2
+Author:     sarra-ba <sarra.baati@supcom.tn>
+AuthorDate: Sun Jun 14 16:46:37 2026 +0200
+Commit:     sarra-ba <sarra.baati@supcom.tn>
+CommitDate: Sun Jun 14 16:46:37 2026 +0200
+
+    Add map-uphf: piste Gyrovia (FBX, xodr aligne, geojson, doc pipeline)
+
+commit b5a9c0c776fb87abb24e95d74e81bbb126789d56
+Author:     sarra-ba <sarra.baati@supcom.tn>
+AuthorDate: Sun Jun 14 16:32:25 2026 +0200
+Commit:     sarra-ba <sarra.baati@supcom.tn>
+CommitDate: Sun Jun 14 16:32:25 2026 +0200
+
+    Initial commit: ExFMD-CP V2X co-simulation framework
+    
+    - cosimulation: CARLA+SUMO+Artery integration, multi-agent, detecteurs
+    - perception: ponts CAM/CPM (ETSI TS 103 324)
+    - real-vehicle: integration DS7, rejeu trajectoires UPHF
+    - docker: image autonome CARLA + piste UPHF Gyrovia
+    - dashboards, spawners, utilitaires

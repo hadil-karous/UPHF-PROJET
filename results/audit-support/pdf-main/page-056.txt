@@ -1,0 +1,14 @@
+Chapter 4. V alidation exp érimen tale et résultats
+4.4.4 Génération des CPM du v éhicule héros
+figures/wireshark_cpm.png
+Figure 4.12: Capture Wireshark d'une trame CPM r2 émise par le v éhicule héros.
+La gure 4.12 présen te une trame CPM capturée sur l'in terface réseau du serv eur syfra-
+lab. Le c hamp messageID = 14 iden tie correctemen t le message comme un CPM.
+Le PerceivedObjectContainer est correctemen t p euplé a v ec les ob jets détectés par
+le FusionDetector : p osition relativ e en cen timètres dans les c hamps xDistance et
+yDistance , vitesse en cm/s dans xSpeed et ySpeed , dimensions et classication de c haque
+ob jet.
+La conformité au format ETSI TS 103 324 V2.1.1 est conrmée par la présence du
+WrappedCpmContainer et du OriginatingVehicleContainer , structures propres à la
+Release 2 et absen tes du format r1 utilisé par F2MD a v an t l'adaptation.
+48

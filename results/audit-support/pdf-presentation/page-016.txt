@@ -1,0 +1,9 @@
+Traitement 
+ Capteurs 
+Lidar + caméra
+FusionDetector 
+ROS2
+Objets perçusDétection d’objet
+ Communication
+Message CPM
+16

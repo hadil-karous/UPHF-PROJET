@@ -1,0 +1,36 @@
+Chapter 1. Con texte et Dénition du Pro jet
+messages V2X déco dés et les commandes de con trôle transiten t par des topics
+standardisés, ce qui assure un couplage mo dulaire en tre les sim ulateurs et les mo dules
+applicatifs.
+ F2MD ( F r amework for Misb ehavior Dete ction ) : mo dule de détection de comp ortemen ts
+malv eillan ts in tégré à Artery . Il implémen te un ensem ble de v érications de plausibilité
+et de cohérence (distance, vitesse, ltres de Kalman) appliquées aux messages CPM
+reçus. Il constitue le c÷ur algorithmique de la détection dans ExFMD-CP et a été
+c hoisi comme base de tra v ail en raison de sa mo dularité et de sa disp onibilité en
+op en-source.
+ Python / C++ : langages de dév elopp emen t du framew ork. Le C++ est emplo y é
+p our les comp osan ts in tégrés à Artery (services CAM/CPM, détection, p on t CARLA → SUMO),
+tandis que Python sert au pilotage de CARLA via son API, aux passerelles de
+données et aux scripts d'analyse.
+1.6 En vironnemen t matériel
+La mise en ÷uvre du framew ork ExFMD-CP a nécessité un en vironnemen t matériel adapté
+aux exigences de calcul in tensif de la co-sim ulation et à la collecte de données réelles sur
+v éhicule. Deux congurations on t été utilisées de manière complémen taire.
+1.6.1 Serv eur de calcul  syfra-lab
+L'ensem ble des sim ulations a été exécuté sur le serv eur syfra-lab du lab oratoire IEMN-
+COMNUM, don t les caractéristiques principales son t présen tées dans le tableau 1.3.
+T able 1.3: Caractéristiques du serv eur de sim ulation syfra-lab.
+Comp osan t Sp écication
+GPU 2× NVIDIA R TX A6000 (48 Go VRAM c hacune)
+Rôle GPU Rendu CARLA (V ulk an), inférence p erception m ulti-capteurs
+Système d'exploitation Ubun tu 22.04 L TS
+Con teneurisation Do c k er (CARLA 0.9.16)
+La puissance de calcul de ce serv eur est indisp ensable p our faire tourner sim ultanémen t
+CARLA 0.9.16 en mo de rendu V ulk an, le sim ulateur de trac SUMO, la pile de comm unication
+Artery/OMNeT++ et les bridges R OS2, sans dégradation des p erformances de co-sim ulation.
+1.6.2 Infrastructure réelle  piste UPHF Gyro via et v éhicule
+Origin DS7
+An d'ancrer les résultats dans des conditions exp érimen tales concrètes, le framew ork a
+été conçu p our in tégrer des données issues d'un v éhicule réel. La piste d'essai Gyro via
+de l'UPHF, située sur le campus de V alenciennes, constitue le terrain d'exp érimen tation.
+13

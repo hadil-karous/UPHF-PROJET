@@ -1,0 +1,15 @@
+Waiting for CARLA readiness, attempt 1
+Waiting for CARLA readiness, attempt 2
+Waiting for CARLA readiness, attempt 3
+Waiting for CARLA readiness, attempt 4
+Waiting for CARLA readiness, attempt 5
+Traceback (most recent call last):
+  File "scripts/cpm/live_run.py", line 60, in <module>
+    capture('exec','-e','EXFMD_CPM_CORE='+core,'exfmd-artery','python3','/repo/scripts/cpm/runtime.py')
+  File "scripts/cpm/live_run.py", line 43, in capture
+    return docker(*cmd,capture_output=True,check=True).stdout
+  File "scripts/cpm/live_run.py", line 41, in docker
+    return subprocess.run(['docker',*cmd],text=True,**kwargs)
+  File "C:\Python38\lib\subprocess.py", line 512, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['docker', 'exec', '-e', 'EXFMD_CPM_CORE=/repo/results/phase1/a1-e2e-20261106-161848/build/libartery_core.so', 'exfmd-artery', 'python3', '/repo/scripts/cpm/runtime.py']' returned non-zero exit status 1.

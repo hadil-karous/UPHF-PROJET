@@ -1,0 +1,9 @@
+test_core_archive_allows_only_verified_line_endings (test_a4_data.A4DataTests) ... ok
+test_partial_tail_is_ignored_but_bad_record_is_not (test_a4_data.A4DataTests) ... ok
+test_ros_copies_do_not_count_as_native_rx (test_a4_data.A4DataTests) ... ok
+test_watch_becomes_replay_at_end (test_a4_data.A4DataTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.025s
+
+OK

@@ -1,0 +1,46 @@
+{
+  "encoded_hex": "020e0000005801a1bbe37fea9d1718936b0bbd5fffffff08eddd0f900307b1fc4340100980100003c95ff87fff7fadfffe0056fff9fe47e7ee1f805c8c0080005e4aff6cfffbf70bfff002d7ffcffa3f3f5bfc02e400",
+  "input": {
+    "carla_measurement_time_s": 170.82332423682965,
+    "count": 2,
+    "frame": "ENU",
+    "frame_id": 401,
+    "measurement_time_s": 2.7,
+    "objects": [
+      {
+        "class": "Car",
+        "class_id": 1,
+        "hits": 53,
+        "track_id": 0,
+        "vx": -0.5534959580446668,
+        "vy": -1.4256877394334317,
+        "x": -1.2115106427645472,
+        "y": -3.2947915718758933,
+        "z": 0.8615670087660938
+      },
+      {
+        "class": "Car",
+        "class_id": 1,
+        "hits": 41,
+        "track_id": 1,
+        "vx": -0.22515867697574565,
+        "vy": -1.6376316330712992,
+        "x": -2.9546953363456803,
+        "y": -11.471131935986595,
+        "z": 0.8961599085181646
+      }
+    ],
+    "position_source": "semantic_lidar_centroid",
+    "reference": {
+      "heading_deg": 196.85931058218756,
+      "latitude": 50.31838896089262,
+      "longitude": 3.510417064573075
+    },
+    "schema_version": 2,
+    "time_base": "sumo_simulation_seconds",
+    "velocity_frame": "ground_ENU"
+  },
+  "reference_time_ms": 448538402810,
+  "simulation_time_s": 2.8102763370379997,
+  "station_id": 88
+}
