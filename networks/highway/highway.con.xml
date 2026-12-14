@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections>
+    <connection from="eb_in" to="eb_merge" fromLane="0" toLane="1"/>
+    <connection from="eb_in" to="eb_merge" fromLane="1" toLane="2"/>
+    <connection from="eb_in" to="eb_merge" fromLane="2" toLane="3"/>
+    <connection from="ramp" to="eb_merge" fromLane="0" toLane="0"/>
+    <connection from="eb_merge" to="eb_out" fromLane="1" toLane="0"/>
+    <connection from="eb_merge" to="eb_out" fromLane="2" toLane="1"/>
+    <connection from="eb_merge" to="eb_out" fromLane="3" toLane="2"/>
+</connections>
