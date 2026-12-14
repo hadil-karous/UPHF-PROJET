@@ -1,0 +1,16 @@
+# Gyrovia (UPHF test track). See exfmd/sim/scenario.py for field definitions.
+# The track has only 0.81 km of vehicle lanes, so density per lane-km is high.
+network: gyrovia
+seed: 1
+duration_s: 120.0
+warmup_s: 30.0
+density: 2000.0          # motor-vehicle insertions per km of vehicle lane per hour (3000 jams the priority junctions)
+vru_share: 0.2           # share of insertions that are bicycles or pedestrians
+cyclist_share_of_vru: 0.5
+truck_share: 0.05
+penetration: 0.5         # share of motor vehicles that are CPM senders
+cam_only_share: 0.2      # share of motor vehicles that send CAMs only
+attacker_share: 0.1      # share of CPM senders that are attackers
+rsu_positions:
+  - [100.0, 30.0]
+fringe_factor: 1.0

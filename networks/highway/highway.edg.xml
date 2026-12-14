@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <edge id="eb_in" from="w" to="m" numLanes="3" speed="33.33" priority="3" disallow="pedestrian bicycle"/>
+    <edge id="ramp" from="r" to="m" numLanes="1" speed="22.22" priority="1" disallow="pedestrian bicycle"
+          spreadType="center" shape="600,-45 880,-14 990,-11.2"/>
+    <edge id="eb_merge" from="m" to="a" numLanes="4" speed="33.33" priority="3" disallow="pedestrian bicycle"/>
+    <edge id="eb_out" from="a" to="e" numLanes="3" speed="33.33" priority="3" disallow="pedestrian bicycle"/>
+    <edge id="wb_in" from="e2" to="wm" numLanes="3" speed="33.33" priority="3" disallow="pedestrian bicycle"/>
+    <edge id="wb_out" from="wm" to="w2" numLanes="3" speed="33.33" priority="3" disallow="pedestrian bicycle"/>
+</edges>

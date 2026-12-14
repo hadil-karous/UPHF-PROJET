@@ -1,0 +1,14 @@
+# 2 km highway, 3 lanes per direction, one on-ramp. No pedestrians or bicycles.
+network: highway
+seed: 1
+duration_s: 120.0
+warmup_s: 30.0
+density: 350.0
+vru_share: 0.0
+truck_share: 0.15
+penetration: 0.5
+cam_only_share: 0.2
+attacker_share: 0.1
+rsu_positions:
+  - [1000.0, 20.0]       # north of the westbound carriageway, opposite the on-ramp merge
+fringe_factor: 100.0     # trips start and end at the carriageway ends and the ramp
