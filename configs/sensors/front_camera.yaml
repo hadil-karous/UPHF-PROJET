@@ -1,0 +1,27 @@
+# Forward mono camera with object detector. Values justified in configs/sensors/README.md.
+sensor_type: front_camera
+range_m: 70.0
+fov_center_rad: 0.0
+fov_width_rad: 1.0471975512    # 60 deg
+mount: {ref: front, x: -1.5, y: 0.0}   # behind the windscreen
+decay_start_frac: 0.6
+pd0:    {pedestrian: 0.88, cyclist: 0.90, car: 0.97, truck_bus: 0.97}
+pd_min: {pedestrian: 0.40, cyclist: 0.45, car: 0.60, truck_bus: 0.65}
+min_visible_frac: 0.4
+radial:                         # depth from a monocular camera degrades with range
+  sigma0: {pedestrian: 0.30, cyclist: 0.30, car: 0.25, truck_bus: 0.30}
+  k:      {pedestrian: 0.035, cyclist: 0.035, car: 0.030, truck_bus: 0.030}
+tangential:
+  sigma0: {pedestrian: 0.15, cyclist: 0.15, car: 0.10, truck_bus: 0.12}
+  k:      {pedestrian: 0.004, cyclist: 0.004, car: 0.003, truck_bus: 0.003}
+clutter_rate: 0.2
+clutter_class_probs: {pedestrian: 0.35, cyclist: 0.15, car: 0.40, truck_bus: 0.10}
+confusion:
+  pedestrian: {pedestrian: 0.95, cyclist: 0.05}
+  cyclist:    {cyclist: 0.94, pedestrian: 0.06}
+  car:        {car: 0.97, truck_bus: 0.03}
+  truck_bus:  {truck_bus: 0.95, car: 0.05}
+weather:
+  clear: {pd_scale: 1.00, sigma_scale: 1.00, clutter_scale: 1.0}
+  rain:  {pd_scale: 0.85, sigma_scale: 1.30, clutter_scale: 1.5}
+  fog:   {pd_scale: 0.60, sigma_scale: 1.60, clutter_scale: 1.2}
