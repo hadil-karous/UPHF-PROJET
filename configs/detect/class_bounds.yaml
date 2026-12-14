@@ -1,0 +1,10 @@
+# Engineering defaults for a broad plausibility screen, pending validation tuning.
+# Speeds are m/s, acceleration norms m/s², dimensions metres. Unknown uses the
+# widest ranges. Truck/bus length allows articulated vehicles. The pedestrian
+# ceiling includes running, and cyclist includes fast descents.
+# Each row: speed max, acceleration max, length min/max, width min/max.
+unknown: [75, 15, 0.1, 30, 0.1, 4]
+pedestrian: [12, 10, 0.15, 1.5, 0.15, 1.5]
+cyclist: [25, 10, 0.5, 3.5, 0.2, 1.6]
+car: [65, 12, 2, 7, 1, 3]
+truck_bus: [45, 8, 3, 26, 1.4, 3.5]
