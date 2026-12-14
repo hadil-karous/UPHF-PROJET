@@ -63,3 +63,12 @@ dist/
 
 # Local simulation libraries
 /results/**/*.so
+
+# New CPU-only pipeline (exfmd)
+datasets/
+outputs/
+reports/**/*.parquet
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
