@@ -1,0 +1,8 @@
+# Piecewise-constant independent longitudinal/world-axis acceleration per step (m/s²).
+# Initial engineering bounds for each class; tune on validation runs.
+accel_sigma: {unknown: 3.0, pedestrian: 1.5, cyclist: 2.0, car: 2.5, truck_bus: 1.5}
+initial_velocity_sigma: 20.0  # m/s if the initial CPM only provides position
+reset_ms: 2000
+alpha: 0.001
+drift: 0.25
+h: 8.0
