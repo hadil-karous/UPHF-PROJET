@@ -101,7 +101,7 @@ def run_dataset(dataset, method, split, out, receivers=None, params=None):
                     or (target / p.name).read_bytes() != p.read_bytes()
                     for p in stage.iterdir()
                 ):
-                    raise FileExistsError(f"Different output already exists at {target}")
+                    raise FileExistsError(f"Different output already exists at {target}") from None
     return root
 
 

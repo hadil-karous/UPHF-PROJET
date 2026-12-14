@@ -10,15 +10,14 @@ from exfmd.contract.schemas import REPORT_KEY
 from exfmd.detect.plausibility import Plausibility
 from exfmd.detect.replay import replay
 from exfmd.detect.run import run_detector
-from exfmd.fixtures.scenes import SCENES
-from exfmd.fixtures.toy_scene import run_id_for
+from exfmd.fixtures import scenes, toy_scene
 
 DATA = Path(__file__).resolve().parents[1] / "fixtures/toy"
 
 
 def test_fixture_replay_and_methods():
-    for scene in SCENES:
-        run = run_id_for(scene)
+    for scene in scenes.SCENES:
+        run = toy_scene.run_id_for(scene)
         totals = [0, 0, 0]
         for receiver in list_receivers(DATA, run):
             view = load_receiver_view(DATA, run, receiver)
@@ -48,7 +47,7 @@ def test_fixture_replay_and_methods():
 def test_cpu_time_per_received_cpm():
     # naive_ghost ties for most reports. Exclude disk I/O and Parquet serialization.
     times = []
-    run = run_id_for("naive_ghost")
+    run = toy_scene.run_id_for("naive_ghost")
     for receiver in list_receivers(DATA, run):
         view = load_receiver_view(DATA, run, receiver)
         checker = Plausibility(view)
