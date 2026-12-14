@@ -6,6 +6,8 @@ from pathlib import Path
 
 import pytest
 
+from exfmd.contract.schemas import FORBIDDEN_FEATURE_COLUMNS
+
 PACKAGE = Path(__file__).resolve().parents[2] / "exfmd"
 PRIVATE_LOADERS = {"load_truth", "load_labels"}
 
@@ -33,6 +35,9 @@ def _violations(source, package):
                     loader_names.add(alias.asname or alias.name)
 
     for node in nodes:
+        if isinstance(node, ast.Constant) and isinstance(node.value, str):
+            if node.value in FORBIDDEN_FEATURE_COLUMNS:
+                errors.append((node.lineno, node.value))
         if isinstance(node, ast.Call):
             func = node.func
             if isinstance(func, ast.Name) and func.id in loader_names:
@@ -42,7 +47,7 @@ def _violations(source, package):
     return errors
 
 
-def test_detector_imports_and_calls():
+def test_detector_truth_wall():
     violations = []
     for path in sorted((PACKAGE / "detect").rglob("*.py")):
         module = ".".join(path.parent.relative_to(PACKAGE.parent).parts)
@@ -70,3 +75,12 @@ def test_guard_flags_private_access(source):
 def test_guard_allows_receiver_loader():
     source = "from exfmd.contract.io import load_receiver_view as read\nread(dataset, run, station)"
     assert _violations(source, "exfmd.detect") == []
+
+
+@pytest.mark.parametrize("column", sorted(FORBIDDEN_FEATURE_COLUMNS))
+def test_guard_flags_literal(column):
+    assert _violations(f"features[{column!r}]", "exfmd.detect") == [(1, column)]
+
+
+def test_guard_allows_routing_keys():
+    assert _violations("join(keys=['run_id', 'sender_id', 't_ms'])", "exfmd.detect") == []

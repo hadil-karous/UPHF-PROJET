@@ -40,6 +40,24 @@ def test_hash_nested_values_and_order():
     assert config_hash(left) != config_hash({"sites": list(reversed(right["sites"]))})
 
 
+def test_nested_config_hash_includes_nested_defaults(tmp_path):
+    @dataclass(frozen=True)
+    class Experiment:
+        sites: tuple[Settings, ...]
+        reference: Settings | None
+
+    path = tmp_path / "experiment.yaml"
+    path.write_text("sites: [{site: a}, {site: b}]\nreference: null", encoding="utf-8")
+    resolved = load_config(path, Experiment)
+    assert resolved == Experiment((Settings("a"), Settings("b")), None)
+    assert config_hash(resolved) == config_hash(
+        {
+            "sites": [{"seed": 42, "site": "a"}, {"seed": 42, "site": "b"}],
+            "reference": None,
+        }
+    )
+
+
 @pytest.mark.parametrize("value", [float("nan"), float("inf"), float("-inf")])
 def test_hash_rejects_nonfinite_numbers(value):
     with pytest.raises(ValueError):
