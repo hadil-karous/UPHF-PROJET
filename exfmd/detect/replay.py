@@ -44,8 +44,6 @@ def replay(view: ReceiverView):
             sensors = tuple(json.loads(h["sensor_info_json"]))
             regions[sender] = generation, sensors
         rows = objects.pop(h["msg_id"], ())
-        if len(rows) != h["n_objects"]:
-            raise ValueError(f"CPM object count mismatch in {h['msg_id']}")
         world = tuple(r | {"x": h["ref_x"] + r["dx"], "y": h["ref_y"] + r["dy"]} for r in rows)
         yield Event("cpm", event.time_ms, h, world, sensors)
     if objects:

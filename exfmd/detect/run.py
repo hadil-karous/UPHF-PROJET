@@ -1,4 +1,4 @@
-"""Receiver-only detector CLI. Example: --dataset DATA --method plaus --split test_id --out outputs."""
+"""Score chronological receiver views and write contract-validated method outputs."""
 
 import argparse
 import hashlib
@@ -91,15 +91,17 @@ def run_dataset(dataset, method, split, out, receivers=None, params=None):
                     raise ValueError("\n".join(errors))
                 pq.write_table(table, stage / (name + ".parquet"), compression="zstd")
             (stage / "run.json").write_text(json.dumps(meta, sort_keys=True), encoding="utf8")
-            if target.exists():
+            try:
+                os.rename(stage, target)
+            except OSError:
+                if not target.is_dir():
+                    raise
                 if any(
                     not (target / p.name).is_file()
                     or (target / p.name).read_bytes() != p.read_bytes()
                     for p in stage.iterdir()
                 ):
                     raise FileExistsError(f"Different output already exists at {target}")
-            else:
-                os.rename(stage, target)
     return root
 
 
