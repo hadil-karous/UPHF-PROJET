@@ -63,7 +63,7 @@ def test_independent_two_observation_tracks_stratified_gaussian_noise():
 
 def test_halving_sigmas_and_repeated_four_dimensional_updates():
     rng = np.random.default_rng(42)
-    samples = rng.normal(size=(1001, 4))
+    samples = rng.normal(size=(10001, 4))
     totals = []
     for sigma in (1.0, 0.5):
         model = Temporal(
@@ -85,10 +85,14 @@ def test_halving_sigmas_and_repeated_four_dimensional_updates():
                 sigma_vx=sigma,
                 sigma_vy=sigma,
             )
-            nis, *_ = model.update(row, 0.0)
+            nis, p, *_ = model.update(row, 0.0)
             if nis is not None:
-                rows.append(nis)
-        totals.append(np.mean(rows))
-    assert totals[0] == pytest.approx(4, rel=0.08)
+                rows.append((nis, p))
+        values, probabilities = np.asarray(rows).T
+        totals.append(np.mean(values))
+        if sigma == 1.0:
+            assert np.mean(probabilities < .001) == pytest.approx(.001, rel=.20)
+            print(f"4-D IID updates={len(values)}, alarms={(probabilities < 0.001).sum()}")
+    assert totals[0] == pytest.approx(4, rel=0.05)
     assert totals[1] / totals[0] == pytest.approx(4)
     print(f"4-D IID observations, mean NIS={totals[0]:.6f}, halved={totals[1]:.6f}")
