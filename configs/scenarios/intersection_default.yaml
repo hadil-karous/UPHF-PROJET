@@ -1,0 +1,15 @@
+# Signalised urban 3x3 grid. See exfmd/sim/scenario.py for field definitions.
+network: intersection
+seed: 1
+duration_s: 120.0
+warmup_s: 30.0
+density: 350.0
+vru_share: 0.3
+cyclist_share_of_vru: 0.5
+truck_share: 0.1
+penetration: 0.5
+cam_only_share: 0.2
+attacker_share: 0.1
+rsu_positions:
+  - [188.0, 188.0]       # corner of the central junction, outside the road surface
+fringe_factor: 1.0
