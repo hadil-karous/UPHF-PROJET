@@ -47,3 +47,18 @@ Voir `docker/README_tuteur.md`.
 ## Auteur
 Sarra — PFE UPHF/IEMN (groupe COMNUM) x Sup'Com
 Encadrants : Marwane Ayaida (UPHF/IEMN), Sameh Najeh (Sup'Com)
+
+## New CPU-only pipeline (exfmd)
+
+Requires Python >= 3.11. No GPU, CARLA, ROS or Docker needed.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -e ".[dev]"            # or: make install
+
+ruff check exfmd tests/contract tests/sim tests/detect tests/eval tests/app tests/integration   # make lint
+pytest -m "not slow"               # make test
+pytest                             # make test-all
+pytest -m "sumo and not slow"      # SUMO smoke tests (export SUMO_HOME=$(python -c "import sumo; print(sumo.SUMO_HOME)"))
+```

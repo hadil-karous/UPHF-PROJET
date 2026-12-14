@@ -1,0 +1,28 @@
+# ExFMD-CP ownership map (new CPU-only pipeline only; legacy paths have no owner here).
+# Placeholders: replace @member1-github and @member2-github with real GitHub logins.
+# Later rules override earlier ones.
+
+# Member 1: world and data (simulation)
+/exfmd/sim/                @member1-github
+/tests/sim/                @member1-github
+
+# Member 2: detection, evaluation, app, fixtures
+/exfmd/detect/             @member2-github
+/exfmd/eval/               @member2-github
+/exfmd/app/                @member2-github
+/exfmd/fixtures/           @member2-github
+/tests/detect/             @member2-github
+/tests/eval/               @member2-github
+/tests/app/                @member2-github
+
+# Shared: changes need both members (contract PRs)
+/exfmd/contract/           @member1-github @member2-github
+/exfmd/__init__.py         @member1-github @member2-github
+/docs/contract.md          @member1-github @member2-github
+/tests/contract/           @member1-github @member2-github
+/tests/integration/        @member1-github @member2-github
+/tests/fixtures/           @member1-github @member2-github
+/CLAUDE.md                 @member1-github @member2-github
+/pyproject.toml            @member1-github @member2-github
+/Makefile                  @member1-github @member2-github
+/.github/                  @member1-github @member2-github

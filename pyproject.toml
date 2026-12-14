@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exfmd"
+version = "0.0.1"
+description = "ExFMD-CP: CPU-only pipeline for misbehavior detection in ETSI Collective Perception Messages"
+readme = "README.md"
+requires-python = ">=3.11"
+# Versions verified to install on CPU (Python 3.11.9, Windows 11) on 2026-12-14
+# with `pip install -e .[dev]` in a fresh venv.
+# eclipse-sumo and libsumo must stay on the same exact release.
+dependencies = [
+    "eclipse-sumo==1.29.0",
+    "libsumo==1.29.0",
+    "numpy~=2.4.6",
+    "scipy~=1.17.1",
+    "pandas~=3.1.2",
+    # libsumo 1.29.0 is compiled against libarrow 23; newer pyarrow triggers an ABI warning.
+    "pyarrow~=23.0.1",
+    "shapely~=2.2.0",
+    "scikit-learn~=1.9.1",
+    "lightgbm~=4.7.0",
+    "pyyaml~=6.0.4",
+    "matplotlib~=3.11.2",
+    "streamlit~=1.68.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest~=9.2.0",
+    "pytest-timeout~=2.4.0",
+    "ruff==0.17.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["exfmd", "exfmd.*"]
+
+[tool.pytest.ini_options]
+minversion = "9.0"
+testpaths = [
+    "tests/contract",
+    "tests/sim",
+    "tests/detect",
+    "tests/eval",
+    "tests/app",
+    "tests/integration",
+]
+markers = [
+    "slow: test takes more than 10 s",
+    "sumo: test needs the SUMO binary",
+]
+timeout = 300
+addopts = "--strict-markers --import-mode=importlib"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

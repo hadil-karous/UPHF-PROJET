@@ -1,0 +1,41 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: pip install -e .[dev]
+      - name: Lint
+        run: ruff check exfmd tests/contract tests/sim tests/detect tests/eval tests/app tests/integration
+      - name: Test (not slow, not sumo)
+        run: pytest -m "not slow and not sumo"
+
+  sumo:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: pip install -e .[dev]
+      - name: Set SUMO_HOME
+        run: echo "SUMO_HOME=$(python -c 'import sumo; print(sumo.SUMO_HOME)')" >> "$GITHUB_ENV"
+      - name: Test (sumo, not slow)
+        run: pytest -m "sumo and not slow"
