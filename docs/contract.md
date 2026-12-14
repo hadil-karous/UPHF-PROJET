@@ -148,6 +148,7 @@ descriptor is an array of objects with exactly `sensor_id`, `sensor_type`, `rang
 | API | Result and permitted use |
 | --- | --- |
 | `list_runs(dataset_dir, split=None)` | Sorted run IDs from the validated index, optionally filtered by the stored split. |
+| `list_receivers(dataset_dir, run_id)` | Sorted receiver IDs from the six receiver Parquets. Only routing columns are scanned, including stations present solely in ego observations. |
 | `load_receiver_view(dataset_dir, run_id, receiver_id)` | Frozen `ReceiverView` with six receiver-filtered Arrow tables, `static_map` and `run_meta`. All six files must exist. A receiver with no matching rows gets typed empty tables. |
 | `load_labels(dataset_dir, run_id, receiver_id=None)` | Mapping of available LABEL tables, optionally filtered to one receiver. Used in evaluation. |
 | `load_truth(dataset_dir, run_id)` | Mapping of available TRUTH tables. The dashboard may use these for a display overlay. |

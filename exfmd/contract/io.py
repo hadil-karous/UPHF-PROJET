@@ -185,6 +185,24 @@ def list_runs(dataset_dir: str | Path, split: str | None = None) -> list[str]:
     return sorted(runs["run_id"].to_pylist())
 
 
+def list_receivers(dataset_dir: str | Path, run_id: str) -> list[int]:
+    """List routing IDs present in any receiver table, including ego-only receivers."""
+    directory = _directory(dataset_dir, run_id)
+    ids = set()
+    for name in RECEIVER_TABLES:
+        if name == "static_map":
+            continue
+        data = ds.dataset(directory / f"{name}.parquet", format="parquet")
+        if data.schema.field("receiver_id").type != pa.uint32():
+            raise ValueError(f"{name}.receiver_id must be uint32")
+        for batch in data.to_batches(columns=["receiver_id"], filter=ds.field("run_id") == run_id):
+            column = batch.column(0)
+            if column.null_count:
+                raise ValueError(f"{name}.receiver_id is null")
+            ids.update(column.unique().to_pylist())
+    return sorted(ids)
+
+
 def _station_id(value: int) -> int:
     try:
         number = operator.index(value)
