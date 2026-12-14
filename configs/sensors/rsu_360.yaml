@@ -1,0 +1,27 @@
+# Pole-mounted roadside unit sensor (camera + lidar head). Values justified in README.md.
+sensor_type: rsu_360
+range_m: 80.0
+fov_center_rad: 0.0
+fov_width_rad: 6.2831853072    # 360 deg
+mount: {ref: centre, x: 0.0, y: 0.0}
+decay_start_frac: 0.6
+pd0:    {pedestrian: 0.90, cyclist: 0.92, car: 0.98, truck_bus: 0.98}
+pd_min: {pedestrian: 0.45, cyclist: 0.50, car: 0.75, truck_bus: 0.80}
+min_visible_frac: 0.3
+radial:
+  sigma0: {pedestrian: 0.15, cyclist: 0.15, car: 0.10, truck_bus: 0.12}
+  k:      {pedestrian: 0.003, cyclist: 0.003, car: 0.002, truck_bus: 0.002}
+tangential:
+  sigma0: {pedestrian: 0.15, cyclist: 0.15, car: 0.10, truck_bus: 0.12}
+  k:      {pedestrian: 0.004, cyclist: 0.004, car: 0.003, truck_bus: 0.003}
+clutter_rate: 0.2
+clutter_class_probs: {pedestrian: 0.40, cyclist: 0.20, car: 0.30, truck_bus: 0.10}
+confusion:
+  pedestrian: {pedestrian: 0.95, cyclist: 0.05}
+  cyclist:    {cyclist: 0.94, pedestrian: 0.06}
+  car:        {car: 0.97, truck_bus: 0.03}
+  truck_bus:  {truck_bus: 0.96, car: 0.04}
+weather:
+  clear: {pd_scale: 1.00, sigma_scale: 1.00, clutter_scale: 1.0}
+  rain:  {pd_scale: 0.90, sigma_scale: 1.20, clutter_scale: 1.5}
+  fog:   {pd_scale: 0.60, sigma_scale: 1.50, clutter_scale: 1.5}

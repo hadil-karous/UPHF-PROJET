@@ -1,0 +1,7 @@
+# Which sensors each station role carries, plus run-wide sensing settings.
+weather: clear                  # one of the keys under `weather:` in every sensor type
+n_rays: 9                       # rays per target for the 2-D visible fraction
+cpm_sender: [front_radar, front_camera]
+cpm_sender_lidar: false         # true adds lidar_360 to every CPM sender
+rsu: [rsu_360]
+cam_only: []                    # CAM-only vehicles have no sensors

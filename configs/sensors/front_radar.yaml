@@ -1,0 +1,27 @@
+# Long-range forward radar. Every value is justified in configs/sensors/README.md.
+sensor_type: front_radar
+range_m: 150.0
+fov_center_rad: 0.0            # relative to the vehicle heading
+fov_width_rad: 0.3490658504    # 20 deg
+mount: {ref: front, x: -0.2, y: 0.0}   # behind the front bumper, on the centre line
+decay_start_frac: 0.6          # pd = pd0 up to 0.6 * range, then linear to pd_min at range
+pd0:    {pedestrian: 0.55, cyclist: 0.70, car: 0.95, truck_bus: 0.97}
+pd_min: {pedestrian: 0.20, cyclist: 0.30, car: 0.60, truck_bus: 0.70}
+min_visible_frac: 0.2
+radial:                         # sigma(r) = sigma0 + k * r   [m]
+  sigma0: {pedestrian: 0.30, cyclist: 0.30, car: 0.20, truck_bus: 0.25}
+  k:      {pedestrian: 0.002, cyclist: 0.002, car: 0.001, truck_bus: 0.001}
+tangential:
+  sigma0: {pedestrian: 0.40, cyclist: 0.40, car: 0.25, truck_bus: 0.30}
+  k:      {pedestrian: 0.012, cyclist: 0.012, car: 0.009, truck_bus: 0.009}
+clutter_rate: 0.3               # mean false detections per scan (Poisson)
+clutter_class_probs: {pedestrian: 0.25, cyclist: 0.15, car: 0.50, truck_bus: 0.10}
+confusion:                      # row: true class -> reported class probabilities
+  pedestrian: {pedestrian: 0.85, cyclist: 0.15}
+  cyclist:    {cyclist: 0.85, pedestrian: 0.15}
+  car:        {car: 0.90, truck_bus: 0.10}
+  truck_bus:  {truck_bus: 0.88, car: 0.12}
+weather:
+  clear: {pd_scale: 1.00, sigma_scale: 1.00, clutter_scale: 1.0}
+  rain:  {pd_scale: 0.97, sigma_scale: 1.05, clutter_scale: 1.3}
+  fog:   {pd_scale: 1.00, sigma_scale: 1.00, clutter_scale: 1.0}
