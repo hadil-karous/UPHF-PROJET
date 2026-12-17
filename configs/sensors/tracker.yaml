@@ -1,0 +1,47 @@
+# Per-observer multi-object tracker (exfmd/sim/tracker.py, task M1-3).
+# State [x, y, vx, vy] in W, constant-velocity model, units SI.
+
+# Process noise: continuous white acceleration with this standard deviation (m/s^2), per
+# class (discretised as the usual piecewise-constant white-acceleration Q).
+# Tuned for NIS consistency (task M1-3). The initial guess {1.0, 1.5, 2.5, 2.0} left
+# matched-update NIS too large for cars (gated mean 2.29 vs 1.91 expected; KS rejected) and
+# caused track losses on turns. Sweep on gyrovia seed 1 with car 4, 6, 8 and 12: car 6 /
+# truck 4 / cyclist 2 gave a gated KS p of 0.49, and car 8 or more became under-confident
+# (mean 1.83, then 1.74). The values are large because SUMO motion includes lane-change
+# jumps and heading kinks at lane-geometry joints, which a constant-velocity model only
+# absorbs as acceleration noise.
+accel_sigma: {pedestrian: 1.0, cyclist: 2.0, car: 6.0, truck_bus: 4.0}
+
+# Not adopted (kept here as the tuning record; p = KS of matched-update NIS against the
+# gate-truncated chi2(2), gyrovia seeds 1 and 2):
+# - Speed-dependent Q (sigma ramped down to a "rest" value at low speed), because stopped
+#   tracks are over-noised (NIS mean about 1.5 below 0.5 m/s) and the near-jammed seed 2
+#   (36 % stopped) is under-confident. Five settings tried; none passed both seeds
+#   (best pairs: seed 1 p 0.49 / seed 2 p 4e-6, and seed 1 p 0.016 / seed 2 p 0.12).
+# - Two-model IMM (cruise sigma 0.3 to 1.0 plus this manoeuvre sigma, switching rates 0.1
+#   to 0.5 per s), to reconcile NIS consistency with straight-line velocity accuracy. Moving
+#   tracks became over-confident (NIS mean 2.0 to 2.2, seed 1 p <= 0.02), and the
+#   straight-line car velocity error was still above 0.3 m/s in 25 % or more of draws.
+# A single model cannot meet both: with these sigmas the steady-state velocity sigma of a
+# car is about 1 m/s per axis (0.3 m position noise), so a straight-line car track keeps
+# about 0.6 m/s of velocity error (see tests/sim/test_tracker.py).
+
+# Velocity standard deviation of a newly born track (m/s), per class: a broad prior covering
+# the class's plausible speeds because the first detection carries no velocity.
+init_speed_sigma: {pedestrian: 2.0, cyclist: 5.0, car: 15.0, truck_bus: 12.0}
+
+gate_prob: 0.99          # gate: squared Mahalanobis distance <= chi2(2).ppf(gate_prob)
+confirm_m: 3             # confirm when >= M of the last N steps had an update
+confirm_n: 5
+max_missed_ms: 1000      # delete after this long without an update
+max_pos_sigma_m: 10.0    # delete when the larger position sigma exceeds this (covariance blow-up)
+velocity_min_updates: 2  # report vx, vy (and their sigmas) only after this many updates
+source_window: 5         # truth bookkeeping: majority source over the last N associated detections
+# Duplicate tracks (a new track next to one that lost its object): merged when the
+# Mahalanobis distance of the full states [x, y, vx, vy] under P_i + P_j is <=
+# chi2(4).ppf(merge_gate_prob). A position-only chi2(2) test at 0.95 merged distinct objects
+# that pass through one point (5 % of synthetic crossings lost a track; 59 merges of distinct
+# actors on gyrovia seed 1). The full-state test at 0.95 missed real duplicates whose
+# position and velocity errors are correlated; at 0.99 the crossing loss is 1.5 % (3/200)
+# and seed 1 has 23 distinct-actor merges out of 281.
+merge_gate_prob: 0.99
