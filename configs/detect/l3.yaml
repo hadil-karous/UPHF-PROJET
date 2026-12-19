@@ -4,10 +4,8 @@
 
 # Squared Mahalanobis association gate: chi2(2 dof) quantile.
 gate_probability: 0.99
-# Latest report per (witness sender, local object) stays usable this long. ETSI TS 103 324
-# re-includes a slow object at least every 1000 ms (T_GenCpmMax), so a shorter memory would
-# make an honest witness look silent. The plan's 300 ms draft is recorded as a deviation.
-witness_window_ms: 1100
+# Reports of other senders usable as witness evidence (plan M2-5: last 300 ms).
+witness_window_ms: 300
 # A CAM is a station reporting its own pose.
 cam_window_ms: 500
 # A witness is expected to see a claim when at least this share of rays reaches the claim box.
@@ -34,8 +32,8 @@ default_dims:
 drop_absence_ms: 1500
 # A sender report this close to a consensus object counts as present (offsets are not drops).
 drop_presence_m: 3.0
-# Voting (B3): a claimed box overlapping a building or the receiver by more than this share
-# of its area is a violation.
+# Voting (B3) overlap rule: a claimed box overlapping a building or the receiver's own box by at
+# least this share of its area. Above zero so that quantisation and noise do not trigger it.
 overlap_min: 0.25
 # Voting score = max_k(weight_k * component_k). Each component is 0.5 at its decision boundary.
 voting_weights: {l1: 1.0, l2: 1.0, l3: 1.0, overlap: 1.0}

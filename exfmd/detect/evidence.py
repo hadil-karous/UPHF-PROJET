@@ -267,13 +267,17 @@ class Evidence:
 
     # ---------------------------------------------------------------- witnesses
     def witnesses(self, now, exclude):
-        """Active visual witnesses: (station, origin, heading, sensors, observations)."""
+        """Active visual witnesses: (station, origin, heading, sensors, observations, own pose).
+
+        A witness does not perceive itself: a claim matching its own pose is not expected
+        to appear among its observations.
+        """
         out = []
         tracks = [self._track_obs(r) for r in self.tracks]
         me = self.receiver_self()
         if me is not None and self.receiver != exclude:
-            own = tracks + [me]
-            out.append((self.receiver, (me.x, me.y), self.pose["heading"], self.ego_sensors, own))
+            origin = (me.x, me.y)
+            out.append((self.receiver, origin, self.pose["heading"], self.ego_sensors, tracks, me))
         window = self.cfg["witness_window_ms"]
         for sender, header in self.last_cpm.items():
             if sender == exclude or now - header["t_rx_ms"] > window:
@@ -290,7 +294,7 @@ class Evidence:
                     sender, f"ref:{sender}", header["t_gen_ms"], *origin,
                     max(header["ref_sigma"], 1e-3), heading, None, 0, None, None,
                 )  # fmt: skip
-            out.append((sender, origin, heading, self.sensors.get(sender), reports + [own]))
+            out.append((sender, origin, heading, self.sensors.get(sender), reports, own))
         return out
 
     def cam_pool(self, now, exclude):
@@ -375,50 +379,47 @@ class Evidence:
         blockers = self._blocker_set(now, self.picture(now, sender))
         boxes = [self.footprint(c, c.x, c.y) for c in claims]
         results = [dict(n_vis=0, support=0, contra=0, d2=[]) for _ in claims]
-        self_assoc = [False] * len(claims)
-        for station, origin, heading, sensors, observations in witnesses:
+        is_receiver = [False] * len(claims)
+        for station, origin, heading, sensors, observations, own in witnesses:
             links = self.associate(claims, observations)
-            me = station == self.receiver
-            if me:
-                self_links = self.associate(claims, observations[-1:])
-            for i, (assigned, _, nearest) in enumerate(links):
+            itself = self.associate(claims, [own])
+            for i, (assigned, _, _) in enumerate(links):
+                if itself[i][0] is not None:
+                    # The claim is the witness itself: neither support nor contradiction.
+                    is_receiver[i] |= station == self.receiver
+                    continue
                 seen = self.expected(
                     origin, heading, sensors, boxes[i], (claims[i].x, claims[i].y), blockers
                 )
+                if not seen:
+                    continue
                 res = results[i]
-                res["n_vis"] += seen
-                if assigned is not None:
+                res["n_vis"] += 1
+                if assigned is None:
+                    res["contra"] += 1
+                else:
                     res["support"] += 1
                     res["d2"].append(assigned)
-                elif seen:
-                    res["contra"] += 1
-                    if nearest is not None:
-                        res["d2"].append(nearest)
-                if me and self_links[i][0] is not None:
-                    self_assoc[i] = True
         cams = self.cam_pool(now, sender)
         cam_links = self.associate(claims, cams)
-        cam_boxes = [self._polygon(o, now) for o in cams]
         me = self.receiver_self()
         my_box = None
         if me is not None:
             my_box = self._polygon(me, now)
         out = []
-        for i in range(len(claims)):
+        for i, claim in enumerate(claims):
             poly = shapely.polygons(boxes[i][[0, 1, 2, 3, 0]])
             area = max(poly.area, 1e-9)
             static = 0.0
             if self.buildings is not None:
                 static = poly.intersection(self.buildings).area / area
             mine = 0.0
-            if my_box is not None and not self_assoc[i]:
+            if my_box is not None and not is_receiver[i]:
                 mine = poly.intersection(my_box).area / area
             assigned, cam_index, _ = cam_links[i]
-            # Self-reported stations whose box the claim covers without matching their CAM.
-            conflict = sum(
-                k != cam_index and poly.intersection(b).area / area >= self.cfg["overlap_min"]
-                for k, b in enumerate(cam_boxes)
-            )
+            conflict = 0
+            if cam_index is not None:
+                conflict = int(self.cam_conflict(claim, cams[cam_index]))
             res = results[i]
             d2 = res["d2"]
             out.append(
@@ -436,6 +437,17 @@ class Evidence:
                 )
             )
         return out
+
+    def cam_conflict(self, claim, cam):
+        """The CAM station sits at the claimed position but declares another class or velocity."""
+        known = ObjectClass.UNKNOWN.value
+        if claim.cls != known and cam.cls != known and claim.cls != cam.cls:
+            return True
+        if claim.vx is None:
+            return False
+        sigma2 = claim.speed_sigma**2 + cam.speed_sigma**2
+        dv2 = ((claim.vx - cam.vx) ** 2 + (claim.vy - cam.vy) ** 2) / sigma2
+        return dv2 > self.gate
 
     # -------------------------------------------------------------------- drops
     def consensus(self, now, exclude):
