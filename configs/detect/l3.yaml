@@ -1,0 +1,41 @@
+# L3 witness evidence and the B3 voting baseline. SI units: m, m/s, m/s², ms for times.
+# Engineering defaults pending validation tuning (M2-7). Keys are unique across the
+# L1/L2/L3 configs because one params dict overrides all three layers.
+
+# Squared Mahalanobis association gate: chi2(2 dof) quantile.
+gate_probability: 0.99
+# Latest report per (witness sender, local object) stays usable this long. ETSI TS 103 324
+# re-includes a slow object at least every 1000 ms (T_GenCpmMax), so a shorter memory would
+# make an honest witness look silent. The plan's 300 ms draft is recorded as a deviation.
+witness_window_ms: 1100
+# A CAM is a station reporting its own pose.
+cam_window_ms: 500
+# A witness is expected to see a claim when at least this share of rays reaches the claim box.
+visible_fraction_min: 0.5
+# Picture objects this close to a claim are treated as the claimed object itself, not occluders.
+same_object_m: 1.0
+# Receiver's own localisation (ego_pose carries no uncertainty column).
+ego_pose_sigma: 0.5
+# CAMs declare a position sigma but no speed sigma.
+cam_speed_sigma: 0.5
+# Position growth per second for a report without velocity.
+unknown_speed_sigma: 15.0
+# Constant-velocity prediction noise per class (m/s²).
+predict_accel_sigma: {unknown: 3.0, pedestrian: 1.5, cyclist: 2.0, car: 2.5, truck_bus: 1.5}
+# Box used when a report omits length/width: [length, width] in metres.
+default_dims:
+  unknown: [1.0, 1.0]
+  pedestrian: [0.6, 0.6]
+  cyclist: [1.8, 0.7]
+  car: [4.5, 1.8]
+  truck_bus: [12.0, 2.5]
+# Drop detection: a consensus object (>= 2 independent sources, the receiver counting as one)
+# that the sender should see must be missing from all its CPMs for this long.
+drop_absence_ms: 1500
+# A sender report this close to a consensus object counts as present (offsets are not drops).
+drop_presence_m: 3.0
+# Voting (B3): a claimed box overlapping a building or the receiver by more than this share
+# of its area is a violation.
+overlap_min: 0.25
+# Voting score = max_k(weight_k * component_k). Each component is 0.5 at its decision boundary.
+voting_weights: {l1: 1.0, l2: 1.0, l3: 1.0, overlap: 1.0}

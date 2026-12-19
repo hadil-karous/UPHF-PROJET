@@ -22,6 +22,7 @@ _MODULES = {
     "a3": "exfmd.detect.baselines.a3",
     "plaus": "exfmd.detect.plausibility",
     "plaus_nis": "exfmd.detect.temporal",
+    "voting": "exfmd.detect.baselines.voting",
 }
 
 
@@ -33,11 +34,15 @@ def run_detector(view, method: str, params=None) -> tuple[pa.Table, pa.Table, pa
     if method not in available_methods():
         raise ValueError(f"Unavailable method {method!r}; installed: {available_methods()}")
     implementation = getattr(import_module(_MODULES[method]), "run_" + method)
-    scores = implementation(view, params)
-    errors = validate_table("scores", scores)
-    if errors:
-        raise ValueError("\n".join(errors))
-    return scores, SCHEMAS["trust"].empty_table(), SCHEMAS["drop_scores"].empty_table()
+    result = implementation(view, params)
+    # A method returns its scores table, or (scores, trust, drop_scores).
+    if isinstance(result, pa.Table):
+        result = result, SCHEMAS["trust"].empty_table(), SCHEMAS["drop_scores"].empty_table()
+    for name, table in zip(("scores", "trust", "drop_scores"), result, strict=True):
+        errors = validate_table(name, table)
+        if errors:
+            raise ValueError("\n".join(errors))
+    return tuple(result)
 
 
 def dataset_identity(dataset):
