@@ -1,0 +1,14 @@
+# tests/cpm/test_a3.cpp:14–16 and artery-services/cpm/TemporalPlausibility.h:26–32.
+# The original facility can substitute the receiver vehicle's max speed + 0.1 m/s.
+# Contract v1 has no such field. Use the golden harness's fixed 70 m/s control.
+speed_limit_m_s: 70.0
+acceleration_m_s2: 3.0
+deceleration_m_s2: 4.5
+angular_rate_deg_s: 90.0
+excess_speed_m_s: 4.0
+maximum_age_ms: 5000  # Also the maximum interval for comparing two measurements.
+expiration_ms: 15000
+velocity_quantisation_m_s: 0.007071067811865476  # sqrt(2) * 0.005
+position_quantisation_m: 0.05
+direction_floor_m_s: 0.2
+origin_limit_m: 500.0
