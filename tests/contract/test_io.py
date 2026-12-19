@@ -10,6 +10,7 @@ import pytest
 
 from exfmd.contract.io import (
     ReceiverView,
+    list_receivers,
     list_runs,
     load_labels,
     load_receiver_view,
@@ -40,6 +41,15 @@ def file_hashes(directory):
         for p in directory.rglob("*")
         if p.is_file() and not p.name.startswith(".")
     }
+
+
+def test_receiver_discovery_includes_ego_only_and_never_opens_private_tables(tmp_path):
+    target = tmp_path / "runs" / RUN
+    tables = sample_run()
+    tables["ego_pose"] = table("ego_pose", receiver_id=72)
+    write_run(target, tables, MAP)
+    (target / "labels.parquet").write_bytes(b"private")
+    assert list_receivers(tmp_path, RUN) == [64, 65, 72]
 
 
 def test_round_trip_access_and_determinism(tmp_path):
