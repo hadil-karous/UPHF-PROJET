@@ -8,12 +8,23 @@ calls a detector.
 
 ## Launch
 
-Produce detector outputs first, then start the app on localhost:
+Run everything with the project's own environment, where `exfmd` and the pinned
+dependencies are installed. A global `streamlit` from another Python fails with
+`ModuleNotFoundError: No module named 'exfmd'`. One-time setup from the repository root (Windows):
 
-```sh
-python -m exfmd.detect.run --dataset tests/fixtures/toy --method voting --split fixture --out outputs
-streamlit run exfmd/app/dashboard.py --server.address localhost --browser.gatherUsageStats false -- --dataset tests/fixtures/toy --outputs outputs
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
 ```
+
+Produce detector outputs, then start the app on localhost:
+
+```powershell
+.\.venv\Scripts\python.exe -m exfmd.detect.run --dataset tests/fixtures/toy --method voting --split fixture --out outputs
+.\.venv\Scripts\python.exe -m streamlit run exfmd/app/dashboard.py --server.address localhost --browser.gatherUsageStats false -- --dataset tests/fixtures/toy --outputs outputs
+```
+
+On Linux or macOS use `.venv/bin/python` instead.
 
 `--server.address localhost` keeps the app off the network and stops Streamlit from looking
 up the machine's public IP. `--browser.gatherUsageStats false` disables usage telemetry.
