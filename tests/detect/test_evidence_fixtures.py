@@ -12,6 +12,7 @@ from exfmd.detect.run import run_detector
 from exfmd.fixtures import scenes, toy_scene
 
 DATA = Path(__file__).resolve().parents[1] / "fixtures/toy"
+NEARBY_M = 20.0
 
 
 @cache
@@ -23,8 +24,15 @@ def outputs(scene):
         scores, _, drops = run_detector(view, "voting")
         labels = load_labels(DATA, run, receiver)
         headers = view.rx_cpm_messages.to_pandas()[["msg_id", "t_rx_ms", "sender_id"]]
-        merged = scores.to_pandas().merge(
-            labels["labels"].to_pandas(), on=list(REPORT_KEY), validate="one_to_one"
+        objects = view.rx_cpm_objects.to_pandas().merge(
+            view.rx_cpm_messages.to_pandas()[["msg_id", "ref_x", "ref_y"]], on="msg_id"
+        )
+        objects["x"] = objects.ref_x + objects.dx
+        objects["y"] = objects.ref_y + objects.dy
+        merged = (
+            scores.to_pandas()
+            .merge(labels["labels"].to_pandas(), on=list(REPORT_KEY), validate="one_to_one")
+            .merge(objects[[*REPORT_KEY, "t_meas_ms", "x", "y"]], on=list(REPORT_KEY))
         )
         drop_labels = labels.get("drop_labels")
         if drop_labels is not None:
@@ -51,8 +59,11 @@ def test_witnessed_ghost_is_contradicted(scene):
         assert (ghost.ev_l3_contra >= 1).all()
         assert (ghost.ev_l3_support == 0).all()
         assert ghost.decision.all()
-        # Real objects reported in the same scene are confirmed by someone.
-        assert (scores.loc[scores.label == "genuine", "ev_l3_support"] >= 1).all()
+        # Plan: real objects near the ghost (here within 20 m, same t_meas) have support >= 1.
+        spots = ghost[["t_meas_ms", "x", "y"]].rename(columns={"x": "gx", "y": "gy"})
+        near = scores[scores.label == "genuine"].merge(spots, on="t_meas_ms")
+        near = near[((near.x - near.gx) ** 2 + (near.y - near.gy) ** 2) ** 0.5 <= NEARBY_M]
+        assert len(near) and (near.ev_l3_support >= 1).all()
     assert checked == 2
 
 

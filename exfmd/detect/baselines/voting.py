@@ -3,16 +3,15 @@
 decision = L1 violation
         OR L2 p < alpha OR CUSUM > h
         OR (contra >= 1 AND support == 0 AND n_vis >= 1)
-        OR claimed box overlaps a building or the receiver by >= overlap_min
-        OR the claim covers a CAM station's box without matching its CAM.
+        OR claimed box overlaps a building or the receiver by >= overlap_min.
 
 score = clip(max_k weight_k * component_k, 0, 1). Each component equals 0.5 at its own
 decision boundary:
   l1      = expit(max L1 margin)                          (the plaus score)
   l2      = s / (1 + s), s = max(cusum / h, log10 p / log10 alpha)
   l3      = contra / (contra + support + 1)
-  overlap = o / (o + overlap_min), o = max(overlap_static, overlap_receiver),
-            and 1.0 when cam_conflict >= 1.
+  overlap = o / (o + overlap_min), o = max(overlap_static, overlap_receiver).
+ev_l3_cam_conflict is reported as evidence for L4 but is not part of the B3 rule.
 The L3 component ranks claims; its decision follows the stricter rule above.
 """
 
@@ -76,7 +75,7 @@ def run_voting(view, params=None):
                 l1=l1["score"],
                 l2=severity / (1 + severity),
                 l3=ev["contra"] / (ev["contra"] + ev["support"] + 1),
-                overlap=1.0 if ev["cam_conflict"] else overlap / (overlap + cfg["overlap_min"]),
+                overlap=overlap / (overlap + cfg["overlap_min"]),
             )
             decision = (
                 l1["decision"]
@@ -84,7 +83,6 @@ def run_voting(view, params=None):
                 or g > temporal.h
                 or (ev["contra"] >= 1 and ev["support"] == 0 and ev["n_vis"] >= 1)
                 or overlap >= cfg["overlap_min"]
-                or ev["cam_conflict"] >= 1
             )
             score = max(weights[k] * v for k, v in components.items())
             rows.append(
