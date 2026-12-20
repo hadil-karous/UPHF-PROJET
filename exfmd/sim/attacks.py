@@ -36,6 +36,31 @@ Attacks (increment A):
   naive adds a constant offset of 10-50 m in a random direction; stealthy drifts at 0.2-1 m/s
   in a random direction from the target's first inclusion in the episode, capped at 5 m.
 
+Attacks (increment B; a target is again chosen with probability proportional to its number of
+inclusions in the window, among eligible objects, and followed until its track ID is reused):
+- drop: the real object disappears from the attacker's messages. naive: the object nearest to
+  the sender at the first window message, in every message; stealthy: only in messages where the
+  sender's best detection of that actor at that step has visible_frac < 0.7 (no detection counts
+  as 0). Only objects with a source actor are dropped (drop labels need it), and never below the
+  smallest n_objects of genuine traffic.
+- vel_tamper: naive multiplies the velocity by 2 or -1 (position untouched); stealthy adds a bias
+  of 1-3 m/s along (or against) the object's initial direction of motion, ramped in at
+  stealthy_ramp_frac x the class acceleration bound, and shifts the position by the integral of
+  the bias, so position and velocity stay consistent. The bias is reduced where it would take
+  the reported speed above max(class bound, genuine speed): it never makes an object faster than
+  its class allows, and leaves an already too fast genuine report no faster.
+- class_flip: naive car <-> pedestrian, stealthy pedestrian <-> cyclist; stealthy also replaces
+  cls_conf by one of the sender's genuine confidences for the new class. The row is conformed to
+  the new class's genuine null pattern (a velocity, if needed, is the finite difference of the
+  object's reported positions).
+- replay: each attacker message of the episode carries instead the objects of the attacker's
+  own genuine message from 2-5 s earlier, at their old world positions (dx, dy re-expressed
+  from the current reference). naive keeps their old t_meas_ms and age_ms; stealthy sets
+  t_meas_ms to now and ages them by the delay. The header (t_gen_ms, reference) stays that of
+  the transmission slot, which the channel model uses for delivery. Logged per object as drop
+  (current object not in the replayed set), add (replayed object not in the current set) or
+  modify (present in both).
+
 Invariants. Edits never create or delete messages, never change t_gen_ms, keep the per-class
 null pattern of genuine objects (taken from the genuine traffic of the run), use the contract
 quantisation grids, and never push a message above the largest n_objects seen in genuine traffic
@@ -45,7 +70,10 @@ within 2 s of the episode.
 injection_log: edit_id = f"{episode_id}-{k}", episode_id = f"{attacker_station_id}-e{n}".
 A row is written only for a change that survives quantisation. params_json carries the
 magnitude: offset_x_m, offset_y_m, magnitude_m (pos_offset; plus rate_m_s when stealthy) or
-cls, range_m, speed_m_s, x_m, y_m (ghost). t_start_ms / t_end_ms are the episode window.
+cls, range_m, speed_m_s, x_m, y_m (ghost); range_m, visible_frac (drop); mode, dvx_m_s, dvy_m_s,
+magnitude_m_s (+ offset_x_m, offset_y_m, bias_m_s when stealthy) (vel_tamper); from_cls, to_cls,
+cls_conf (class_flip); source_msg_id, delay_ms (+ magnitude_m for modify) (replay).
+t_start_ms / t_end_ms are the episode window.
 
 Randomness: one Generator, consumed in a fixed order (attackers by station_id, then episodes by
 onset). The pipeline uses SeedSequence(seed) child ATTACK_STREAM.
@@ -96,7 +124,8 @@ CLASS_KEYS = {
 NULLABLE_OBJECT_COLUMNS = ("vx", "vy", "sigma_vx", "sigma_vy", "ax", "ay", "length", "width")
 ID_GUARD_MS = 2000
 SMOOTH_HALF = 9  # samples of 0.5 m on each side of the path smoothing window
-IMPLEMENTED = (AttackType.GHOST, AttackType.POS_OFFSET)
+IMPLEMENTED = (AttackType.GHOST, AttackType.POS_OFFSET, AttackType.DROP, AttackType.VEL_TAMPER,
+               AttackType.CLASS_FLIP, AttackType.REPLAY)  # fmt: skip
 
 
 # --------------------------------------------------------------------- configuration
@@ -144,6 +173,29 @@ class PosOffsetConfig:
 
 
 @dataclass(frozen=True)
+class DropConfig:
+    stealthy_visible_frac: float = 0.7  # drop only while the sender sees less than this
+
+
+@dataclass(frozen=True)
+class VelTamperConfig:
+    naive_modes: tuple[str, ...] = ("double", "reverse")
+    stealthy_bias_m_s: tuple[float, float] = (1.0, 3.0)
+    stealthy_ramp_frac: float = 0.5  # bias ramp-in rate, fraction of the class acceleration bound
+
+
+@dataclass(frozen=True)
+class ClassFlipConfig:
+    naive_pair: tuple[str, str] = ("car", "pedestrian")
+    stealthy_pair: tuple[str, str] = ("pedestrian", "cyclist")
+
+
+@dataclass(frozen=True)
+class ReplayConfig:
+    delay_s: tuple[float, float] = (2.0, 5.0)  # age of the replayed message
+
+
+@dataclass(frozen=True)
 class AttackConfig:
     enabled: tuple[str, ...] = ("ghost", "pos_offset")
     variant_mix: dict[str, float] = field(default_factory=lambda: {"naive": 0.5, "stealthy": 0.5})
@@ -155,6 +207,10 @@ class AttackConfig:
     classes: ClassLimits = field(default_factory=ClassLimits)
     ghost: GhostConfig = field(default_factory=GhostConfig)
     pos_offset: PosOffsetConfig = field(default_factory=PosOffsetConfig)
+    drop: DropConfig = field(default_factory=DropConfig)
+    vel_tamper: VelTamperConfig = field(default_factory=VelTamperConfig)
+    class_flip: ClassFlipConfig = field(default_factory=ClassFlipConfig)
+    replay: ReplayConfig = field(default_factory=ReplayConfig)
 
     def __post_init__(self) -> None:
         object.__setattr__(self, "enabled", tuple(str(a) for a in self.enabled))
@@ -169,6 +225,13 @@ class AttackConfig:
         lo, hi = self.episode_duration_s
         if not 0 < lo <= hi or self.min_gap_s < 0 or self.episodes_per_attacker < 0:
             raise ValueError("invalid episode duration, gap or count")
+        if set(self.vel_tamper.naive_modes) - {"double", "reverse"}:
+            raise ValueError("vel_tamper.naive_modes must be double and/or reverse")
+        names = set(CLASS_KEYS.values())
+        if not set(self.class_flip.naive_pair) | set(self.class_flip.stealthy_pair) <= names:
+            raise ValueError(f"class_flip pairs must use {sorted(names)}")
+        if self.replay.delay_s[0] < 2.0:
+            raise ValueError("replay.delay_s must be at least 2 s")
 
 
 def load_attack_config(path: str | Path) -> AttackConfig:
@@ -394,6 +457,9 @@ class _Scene:
     pool: dict[tuple[int | None, int], list[dict]]  # (station or None, cls) -> genuine objects
     first_ages: dict[int | None, list[int]]
     n_max: int
+    n_min: int
+    genuine: dict[str, dict[int, dict]]  # pristine copy of objs
+    visible: dict[tuple[int, int, str], float]  # (station, t, actor) -> max visible_frac
     cpm: CpmConfig
     lanes_fn: object
     _lanes: dict | None = None
@@ -413,8 +479,18 @@ def _pattern(row: dict) -> tuple[bool, ...]:
 def _scene(run_id: str, tx: dict, truth: dict, cpm: CpmConfig, lanes_fn) -> _Scene:
     msgs = {r["msg_id"]: dict(r) for r in tx["cpm_messages_tx"].to_pylist()}
     objs: dict[str, dict[int, dict]] = {m: {} for m in msgs}
+    genuine: dict[str, dict[int, dict]] = {m: {} for m in msgs}
     for r in tx["cpm_objects_tx"].to_pylist():
         objs[r["msg_id"]][r["local_object_id"]] = dict(r)
+        genuine[r["msg_id"]][r["local_object_id"]] = r
+    visible: dict[tuple[int, int, str], float] = {}
+    dets = truth.get("sensor_detections")
+    if dets is not None:
+        cols = [dets[c].to_pylist() for c in ("station_id", "t_ms", "source_actor_id",
+                                               "visible_frac")]  # fmt: skip
+        for s, t, actor, v in zip(*cols, strict=True):
+            if actor is not None and v > visible.get((s, t, actor), -1.0):
+                visible[(s, t, actor)] = v
     by_station: dict[int, list[str]] = defaultdict(list)
     for m, r in msgs.items():
         by_station[r["station_id"]].append(m)
@@ -441,7 +517,7 @@ def _scene(run_id: str, tx: dict, truth: dict, cpm: CpmConfig, lanes_fn) -> _Sce
     for s, ids in by_station.items():
         seen: dict[int, int] = {}
         for m in ids:
-            for lid, o in objs[m].items():
+            for lid, o in genuine[m].items():
                 counts[o["cls"]][_pattern(o)] += 1
                 pool[(s, o["cls"])].append(o)
                 pool[(None, o["cls"])].append(o)
@@ -453,9 +529,10 @@ def _scene(run_id: str, tx: dict, truth: dict, cpm: CpmConfig, lanes_fn) -> _Sce
     default = overall.most_common(1)[0][0] if overall else (True,) * 4 + (False,) * 4
     patterns = {c: (counts[c].most_common(1)[0][0] if counts[c] else default) for c in CLASS_KEYS}
     n_max = max((r["n_objects"] for r in msgs.values()), default=0)
+    n_min = min((r["n_objects"] for r in msgs.values()), default=0)
     return _Scene(run_id, msgs, objs,
                   dict(by_station), dict(sensors), track_times, source, patterns, dict(pool),
-                  dict(first_ages), n_max, cpm, lanes_fn)  # fmt: skip
+                  dict(first_ages), n_max, n_min, genuine, visible, cpm, lanes_fn)  # fmt: skip
 
 
 # --------------------------------------------------------------------- scheduling
@@ -793,7 +870,240 @@ def _pos_offset(sc: _Scene, ep: Episode, cfg: AttackConfig, rng, log: _Log) -> N
         log.add(ep, "modify", m, lid, sc.source.get((ep.station_id, t, lid)), params)
 
 
-HANDLERS = {AttackType.GHOST: _ghost, AttackType.POS_OFFSET: _pos_offset}
+def _actor(sc: _Scene, sid: int, t: int, lid: int) -> str | None:
+    return sc.source.get((sid, t, lid))
+
+
+def _weighted_pick(counts: Counter, rng) -> int | None:
+    if not counts:
+        return None
+    keys = sorted(counts)
+    w = np.asarray([counts[k] for k in keys], dtype=float)
+    return keys[int(rng.choice(len(keys), p=w / w.sum()))]
+
+
+def _drop(sc: _Scene, ep: Episode, cfg: AttackConfig, rng, log: _Log) -> None:
+    ids = _window(sc, ep)
+    sid = ep.station_id
+
+    def actor(m, lid):
+        return _actor(sc, sid, sc.msgs[m]["t_gen_ms"], lid)
+
+    def vis(m, lid):
+        return sc.visible.get((sid, sc.msgs[m]["t_gen_ms"], actor(m, lid)), 0.0)
+
+    thr = cfg.drop.stealthy_visible_frac
+    lid = None
+    if ep.variant == Variant.NAIVE:
+        for m in ids:  # the nearest real object at the first message that has one
+            near = [(math.hypot(o["dx"], o["dy"]), k) for k, o in sc.objs[m].items()
+                    if actor(m, k) is not None]  # fmt: skip
+            if near:
+                lid = min(near)[1]
+                break
+    else:  # the real object most often seen poorly by the sender during the episode
+        poor = Counter(k for m in ids for k in sc.objs[m]
+                       if actor(m, k) is not None and vis(m, k) < thr)  # fmt: skip
+        lid = _weighted_pick(poor, rng)
+    if lid is None:
+        return
+    for m in _target_messages(sc, ids, lid):
+        visible = vis(m, lid)
+        if ep.variant == Variant.STEALTHY and visible >= thr:
+            continue
+        if len(sc.objs[m]) - 1 < sc.n_min or actor(m, lid) is None:
+            continue
+        o = sc.objs[m].pop(lid)
+        params = {"range_m": round(math.hypot(o["dx"], o["dy"]), 3),
+                  "visible_frac": round(float(visible), 3)}  # fmt: skip
+        log.add(ep, "drop", m, lid, actor(m, lid), params)
+
+
+def _bias_offset(b_max: float, ramp: float, tau: float) -> tuple[float, float]:
+    """Bias (m/s) and its integral (m) tau seconds after onset for a ramp-limited bias."""
+    if ramp <= 0:
+        return b_max, b_max * tau
+    t_r = b_max / ramp
+    if tau <= t_r:
+        return ramp * tau, 0.5 * ramp * tau * tau
+    return b_max, 0.5 * ramp * t_r * t_r + b_max * (tau - t_r)
+
+
+def _bias_room(v: np.ndarray, u: np.ndarray, speed_cap: float) -> float:
+    """Largest b >= 0 with |v + b u| <= speed_cap (|u| = 1, |v| <= speed_cap)."""
+    vu = float(np.dot(v, u))
+    return max(0.0, -vu + math.sqrt(max(vu * vu - float(np.dot(v, v)) + speed_cap**2, 0.0)))
+
+
+def _vel_tamper(sc: _Scene, ep: Episode, cfg: AttackConfig, rng, log: _Log) -> None:
+    ids = _window(sc, ep)
+    lid = _weighted_pick(Counter(k for m in ids for k, o in sc.objs[m].items()
+                                 if o["vx"] is not None), rng)  # fmt: skip
+    if lid is None:
+        return
+    targets = [m for m in _target_messages(sc, ids, lid) if sc.objs[m][lid]["vx"] is not None]
+    vt, lim = cfg.vel_tamper, cfg.classes
+    sid = ep.station_id
+    o0 = sc.objs[targets[0]][lid]
+    key = CLASS_KEYS.get(o0["cls"], "car")
+    vmax = lim.speed_m_s[key]
+    if ep.variant == Variant.NAIVE:
+        mode = vt.naive_modes[int(rng.integers(len(vt.naive_modes)))]
+        factor = 2.0 if mode == "double" else -1.0
+    else:
+        mode, factor = "bias", None
+        speed0 = math.hypot(o0["vx"], o0["vy"])
+        if speed0 > 0.5:
+            u = np.array([o0["vx"], o0["vy"]]) / speed0
+        else:
+            a = float(rng.uniform(-math.pi, math.pi))
+            u = np.array([math.cos(a), math.sin(a)])
+        mag = float(rng.uniform(*vt.stealthy_bias_m_s))
+        signs = [sg for sg, ok in ((1.0, speed0 + mag <= vmax), (-1.0, speed0 - mag >= 0.0)) if ok]
+        sign = signs[int(rng.integers(len(signs)))] if signs else 1.0
+        u = sign * u
+        ramp = vt.stealthy_ramp_frac * lim.accel_m_s2[key]
+        t_first = sc.msgs[targets[0]]["t_gen_ms"]
+    for m in targets:
+        o = sc.objs[m][lid]
+        t = sc.msgs[m]["t_gen_ms"]
+        v = np.array([o["vx"], o["vy"]])
+        if factor is not None:
+            v_new, off = factor * v, np.zeros(2)
+        else:
+            b, integral = _bias_offset(mag, ramp, (t - t_first) / 1000.0)
+            b = min(b, _bias_room(v, u, max(vmax, float(np.hypot(*v)))))
+            v_new, off = v + b * u, integral * u
+        vx, vy = quantise_velocity(float(v_new[0])), quantise_velocity(float(v_new[1]))
+        dx, dy = quantise_position(o["dx"] + off[0]), quantise_position(o["dy"] + off[1])
+        dvx, dvy = round(vx - o["vx"], 2), round(vy - o["vy"], 2)
+        ox, oy = round(dx - o["dx"], 2), round(dy - o["dy"], 2)
+        if dvx == 0 and dvy == 0 and ox == 0 and oy == 0:
+            continue
+        o.update(vx=vx, vy=vy, dx=dx, dy=dy)
+        params = {"mode": mode, "dvx_m_s": dvx, "dvy_m_s": dvy,
+                  "magnitude_m_s": round(math.hypot(dvx, dvy), 3)}  # fmt: skip
+        if factor is None:
+            params.update(offset_x_m=ox, offset_y_m=oy, bias_m_s=round(mag, 4))
+        log.add(ep, "modify", m, lid, _actor(sc, sid, t, lid), params)
+
+
+CLASS_DIMS = {"pedestrian": (0.5, 0.5), "cyclist": (1.6, 0.65), "car": (4.5, 1.8),
+              "truck_bus": (12.0, 2.5)}  # fmt: skip
+
+
+def _conform(sc: _Scene, sid: int, m: str, lid: int, row: dict, cls: int, rng) -> None:
+    """Make row carry exactly the genuine null pattern of class cls."""
+    present = dict(zip(NULLABLE_OBJECT_COLUMNS, sc.patterns[cls], strict=True))
+    for c in NULLABLE_OBJECT_COLUMNS:
+        if not present[c]:
+            row[c] = None
+    if (present["vx"] and row["vx"] is None) or (present["vy"] and row["vy"] is None):
+        v = _finite_velocity(sc, sid, m, lid)
+        row["vx"], row["vy"] = quantise_velocity(v[0]), quantise_velocity(v[1])
+    if (present["sigma_vx"] and row["sigma_vx"] is None) or (
+        present["sigma_vy"] and row["sigma_vy"] is None
+    ):
+        sig = _sample_sigmas(sc, sid, cls, rng)
+        row["sigma_vx"], row["sigma_vy"] = (quantise_sigma(sig["sigma_vx"]),
+                                            quantise_sigma(sig["sigma_vy"]))  # fmt: skip
+    length, width = CLASS_DIMS[CLASS_KEYS[cls]]
+    for c, value in (("ax", 0.0), ("ay", 0.0), ("length", length), ("width", width)):
+        if present[c] and row[c] is None:
+            row[c] = value
+
+
+def _finite_velocity(sc: _Scene, sid: int, m: str, lid: int) -> tuple[float, float]:
+    """Velocity from the object's previous genuine report by the same sender (0 if none)."""
+    ids = sc.by_station[sid]
+    i = ids.index(m)
+    cur, h = sc.genuine[m].get(lid), sc.msgs[m]
+    for prev in reversed(ids[max(0, i - 20):i]):
+        o = sc.genuine[prev].get(lid)
+        if o is not None and cur is not None:
+            hp = sc.msgs[prev]
+            dt = (h["t_gen_ms"] - hp["t_gen_ms"]) / 1000.0
+            return ((h["ref_x"] + cur["dx"] - hp["ref_x"] - o["dx"]) / dt,
+                    (h["ref_y"] + cur["dy"] - hp["ref_y"] - o["dy"]) / dt)  # fmt: skip
+    return 0.0, 0.0
+
+
+def _class_flip(sc: _Scene, ep: Episode, cfg: AttackConfig, rng, log: _Log) -> None:
+    ids = _window(sc, ep)
+    flip = cfg.class_flip
+    names = flip.naive_pair if ep.variant == Variant.NAIVE else flip.stealthy_pair
+    code = {v: k for k, v in CLASS_KEYS.items()}
+    a, b = code[names[0]], code[names[1]]
+    lid = _weighted_pick(Counter(k for m in ids for k, o in sc.objs[m].items()
+                                 if o["cls"] in (a, b)), rng)  # fmt: skip
+    if lid is None:
+        return
+    sid = ep.station_id
+    conf = None
+    for m in _target_messages(sc, ids, lid):
+        o = sc.objs[m][lid]
+        if o["cls"] not in (a, b):
+            continue
+        old, new = o["cls"], (b if o["cls"] == a else a)
+        if ep.variant == Variant.STEALTHY and conf is None:  # a plausible confidence for `new`
+            conf = float(_sample_sigmas(sc, sid, new, rng)["cls_conf"])
+        o["cls"] = new
+        if conf is not None:
+            o["cls_conf"] = conf
+        _conform(sc, sid, m, lid, o, new, rng)
+        t = sc.msgs[m]["t_gen_ms"]
+        params = {"from_cls": int(old), "to_cls": int(new), "cls_conf": o["cls_conf"]}
+        log.add(ep, "modify", m, lid, _actor(sc, sid, t, lid), params)
+
+
+def _replay(sc: _Scene, ep: Episode, cfg: AttackConfig, rng, log: _Log) -> None:
+    sid = ep.station_id
+    ids = _window(sc, ep)
+    lo, hi = (round(d * 1000 / STEP_MS) for d in cfg.replay.delay_s)
+    delay = int(rng.integers(lo, hi + 1)) * STEP_MS
+    all_ids = sc.by_station[sid]
+    times = [sc.msgs[m]["t_gen_ms"] for m in all_ids]
+    for m in ids:
+        h = sc.msgs[m]
+        t = h["t_gen_ms"]
+        j = bisect_left(times, t - delay + 1) - 1  # latest message at least `delay` old
+        if j < 0:
+            continue
+        old_id = all_ids[j]
+        ho = sc.msgs[old_id]
+        t_old = ho["t_gen_ms"]
+        new: dict[int, dict] = {}
+        for lid, o in sc.genuine[old_id].items():
+            r = dict(o)
+            r["msg_id"] = m
+            r["dx"] = quantise_position(ho["ref_x"] + o["dx"] - h["ref_x"])
+            r["dy"] = quantise_position(ho["ref_y"] + o["dy"] - h["ref_y"])
+            if ep.variant == Variant.STEALTHY:  # old states presented as fresh
+                r["t_meas_ms"] = t
+                r["age_ms"] = o["age_ms"] + (t - t_old)
+            new[lid] = r
+        cur = sc.objs[m]
+        common = {"source_msg_id": old_id, "delay_ms": int(t - t_old)}
+        for lid in sorted(set(cur) | set(new)):
+            if lid in cur and lid not in new:
+                log.add(ep, "drop", m, lid, _actor(sc, sid, t, lid), dict(common))
+            elif lid in new and lid not in cur:
+                log.add(ep, "add", m, lid, _actor(sc, sid, t_old, lid), dict(common))
+            elif new[lid] != cur[lid]:
+                shift = math.hypot(new[lid]["dx"] - cur[lid]["dx"], new[lid]["dy"] - cur[lid]["dy"])
+                log.add(ep, "modify", m, lid, _actor(sc, sid, t, lid),
+                        {**common, "magnitude_m": round(shift, 3)})  # fmt: skip
+        sc.objs[m] = new
+
+
+HANDLERS = {
+    AttackType.GHOST: _ghost,
+    AttackType.POS_OFFSET: _pos_offset,
+    AttackType.DROP: _drop,
+    AttackType.VEL_TAMPER: _vel_tamper,
+    AttackType.CLASS_FLIP: _class_flip,
+    AttackType.REPLAY: _replay,
+}
 
 
 # --------------------------------------------------------------------- entry point
