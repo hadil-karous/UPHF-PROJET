@@ -39,6 +39,7 @@ where = ["."]
 include = ["exfmd", "exfmd.*"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]
 minversion = "9.0"
 testpaths = [
     "tests/contract",
