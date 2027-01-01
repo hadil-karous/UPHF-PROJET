@@ -1,0 +1,29 @@
+# V2X message generation (exfmd/sim/cam.py and exfmd/sim/cpm.py, task M1-4).
+# Kept apart from configs/scenarios so that message settings do not change the scenario
+# configs or the truth run IDs. Units SI; times in integer ms.
+
+# Ego localisation error: per-station AR(1) 2-D bias added to the true pose, shared by the
+# station's CAM position and CPM reference position. Each axis is stationary with standard
+# deviation loc_sigma_m and correlation time loc_tau_s.
+localisation:
+  loc_sigma_m: 0.5
+  loc_tau_s: 10.0
+
+# CPM generation (ETSI TS 103 324 V2.1.1, 6.1 and Annex F, ObjectInclusionConfig 1).
+cpm:
+  t_gen_cpm_min_ms: 100             # generation check period
+  t_gen_cpm_max_ms: 1000
+  sensor_info_period_ms: 1000       # sensor information container repetition
+  vehicle_position_m: 4.0           # include a vehicle when it moved more than this ...
+  vehicle_speed_m_s: 0.5            # ... or its ground speed changed more than this ...
+  vehicle_heading_deg: 4.0          # ... or its velocity orientation changed more than this ...
+  vehicle_max_age_ms: 1000          # ... or this long passed since its last inclusion
+  vru_group_ms: 500                 # include all VRUs when any VRU waited this long
+
+# CAM generation (ETSI EN 302 637-2 style triggers on the station's own state).
+cam:
+  t_gen_cam_min_ms: 100
+  t_gen_cam_max_ms: 1000
+  position_m: 4.0
+  speed_m_s: 0.5
+  heading_deg: 4.0
