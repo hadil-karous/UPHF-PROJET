@@ -33,6 +33,7 @@ LANES = {
     "W": A.Lane("W", np.array([[3000.0, 3.5], [-200.0, 3.5]]), 13.9),
 }
 MVP = A.load_attack_config(A.ATTACK_CONFIG_DIR / "attacks_mvp.yaml")
+FULL = A.load_attack_config(A.ATTACK_CONFIG_DIR / "attacks_full.yaml")
 
 
 def table(name: str, rows: list[dict]) -> pa.Table:
@@ -46,8 +47,11 @@ def scene(duration_ms: int = 40_000, attackers=(ATT,)):
     """Two senders transmitting every 200 ms; truck 4 only in every other message.
 
     Genuine pedestrians have no velocity (null vx, vy, sigma_vx, sigma_vy), vehicles have one.
+    The honest sender's first message is empty (sensor information only). Detections give
+    visible_frac 1.0 / 0.5 in alternate seconds for object 1, 1.0 for 2, 0.3 for 3 and no
+    detection for 4.
     """
-    msgs, objs, tracks, truth, sensors = [], [], [], [], []
+    msgs, objs, tracks, truth, sensors, dets = [], [], [], [], [], []
     for sid, (x0, y0, speed) in {ATT: (0.0, 0.0, EGO_SPEED), HON: (0.0, 20.0, 0.0)}.items():
         truth.append(dict(run_id=RUN, t_ms=0, actor_id=f"car_{sid}", cls=CAR, x=x0, y=y0,
                           heading=0.0, speed=speed, vx=speed, vy=0.0, ax=0.0, ay=0.0, length=4.5,
@@ -67,6 +71,8 @@ def scene(duration_ms: int = 40_000, attackers=(ATT,)):
             }
             if seq % 2:
                 present[4] = (ex + 45.0, ey - 3.5, 6.0, TRUCK)
+            if sid == HON and seq == 0:
+                present = {}
             msg_id = f"{sid}-{seq}"
             msgs.append(dict(run_id=RUN, msg_id=msg_id, station_id=sid, t_gen_ms=t, ref_x=ref_x,
                              ref_y=ref_y, ref_heading=0.0, ref_sigma=0.5, n_objects=len(present),
@@ -84,6 +90,11 @@ def scene(duration_ms: int = 40_000, attackers=(ATT,)):
                     cls_conf=0.8, ax=None, ay=None, length=None, width=None, age_ms=t + 300,
                 ))  # fmt: skip
         for t in range(0, duration_ms + 1, 100):  # observer tracks, incl. unsent IDs 5-9
+            for lid, vf in ((1, 1.0 if (t // 1000) % 2 == 0 else 0.5), (2, 1.0), (3, 0.3)):
+                dets.append(dict(run_id=RUN, t_ms=t, station_id=sid, det_id=f"d{lid}",
+                                 sensor_id="front_radar", x=0.0, y=0.0, cls_reported=CAR,
+                                 sigma_x=0.5, sigma_y=0.5, rho_xy=0.0, visible_frac=vf,
+                                 source_actor_id=f"actor_{sid}_{lid}"))  # fmt: skip
             for lid in range(1, 10):
                 if lid >= 5 and not (lid * 2000 <= t <= lid * 2000 + 1500):
                     continue
@@ -95,7 +106,8 @@ def scene(duration_ms: int = 40_000, attackers=(ATT,)):
           "cpm_objects_tx": table("cpm_objects_tx", objs),
           "sensors": table("sensors", sensors)}  # fmt: skip
     truth_tables = {"truth_actors": table("truth_actors", truth),
-                    "observer_tracks": table("observer_tracks", tracks)}  # fmt: skip
+                    "observer_tracks": table("observer_tracks", tracks),
+                    "sensor_detections": table("sensor_detections", dets)}  # fmt: skip
     for name, t in (*tx.items(), *truth_tables.items()):
         assert validate_table(name, t) == [], name
     return tx, truth_tables
@@ -105,7 +117,7 @@ def config(kind: str, variant: str, **kw) -> A.AttackConfig:
     base = dict(enabled=(kind,), variant_mix={variant: 1.0}, episodes_per_attacker=1,
                 episode_duration_s=(10.0, 10.0))  # fmt: skip
     base.update(kw)
-    return replace(MVP, **base)
+    return replace(FULL, **base)
 
 
 def run(cfg, seed=0, **kw):
@@ -123,8 +135,18 @@ def headers(t: pa.Table) -> dict[str, dict]:
     return {r["msg_id"]: r for r in t.to_pylist()}
 
 
-CASES = [("ghost", "naive"), ("ghost", "stealthy"), ("pos_offset", "naive"),
-         ("pos_offset", "stealthy")]  # fmt: skip
+KINDS = ("ghost", "pos_offset", "drop", "vel_tamper", "class_flip", "replay")
+CASES = [(k, v) for k in KINDS for v in ("naive", "stealthy")]
+PAYLOAD = {f.name for f in SCHEMAS["cpm_objects_tx"]} - {"run_id", "msg_id", "local_object_id"}
+CHANGEABLE = {
+    "pos_offset": {"dx", "dy"},
+    "vel_tamper": {"vx", "vy", "dx", "dy"},
+    "class_flip": {"cls", "cls_conf", "vx", "vy", "sigma_vx", "sigma_vy", "ax", "ay", "length",
+                   "width"},
+    "replay": PAYLOAD,
+}  # fmt: skip
+OPS = {"ghost": {"add"}, "pos_offset": {"modify"}, "drop": {"drop"}, "vel_tamper": {"modify"},
+       "class_flip": {"modify"}, "replay": {"add", "drop", "modify"}}  # fmt: skip
 
 
 # ---------------------------------------------------------------- scope and invariants
@@ -147,21 +169,25 @@ def test_attack_changes_only_its_episode_and_attacker(kind: str, variant: str) -
     for key, row in after.items():
         if key not in edited:
             assert before[key] == row
-    for key in before:
-        assert key in after  # increment A never drops objects
+    for key in before:  # an object disappears only through a logged drop
+        assert key in after or edited.get(key, {}).get("op") == "drop"
+    for key in after:  # and appears only through a logged add
+        assert key in before or edited[key]["op"] == "add"
     for m, h in h1.items():
         assert {k: v for k, v in h.items() if k != "n_objects"} == {
             k: v for k, v in h0[m].items() if k != "n_objects"}
         assert h["n_objects"] == sum(1 for k in after if k[0] == m)
     ops = {e["op"] for e in log}
+    assert ops <= OPS[kind] and (kind == "replay" or ops == OPS[kind])
     if kind == "ghost":
-        assert ops == {"add"} and all(k not in before for k in edited)
+        assert all(k not in before for k in edited)
         assert all(e["target_actor_id"] is None for e in log)
-    else:
-        assert ops == {"modify"}
-        for key in edited:
+    for key, e in edited.items():
+        if e["op"] == "modify":
             changed = {c for c in after[key] if after[key][c] != before[key][c]}
-            assert changed and changed <= {"dx", "dy"}
+            assert changed and changed <= CHANGEABLE[kind], changed
+        if e["op"] in ("modify", "drop") and kind != "replay":
+            assert e["target_actor_id"] == f"actor_{ATT}_{e['local_object_id']}"
 
 
 @pytest.mark.parametrize(("kind", "variant"), CASES)
@@ -174,6 +200,8 @@ def test_null_pattern_and_quantisation_match_genuine_objects(kind: str, variant:
             genuine.setdefault(r["cls"], set()).add(A._pattern(r))
         after = rows_by_key(out["cpm_objects_tx"])
         for e in log:
+            if e["op"] == "drop":
+                continue
             row = after[(e["msg_id"], e["local_object_id"])]
             attacked_classes.add(row["cls"])
             expected = genuine.get(row["cls"])
@@ -260,9 +288,13 @@ def test_schedule_respects_window_duration_gap_and_count() -> None:
 
 def test_config_files_load_and_unimplemented_types_are_rejected() -> None:
     assert MVP.enabled == ("ghost", "pos_offset")
-    assert MVP.episode_duration_s == (5.0, 20.0)
+    assert FULL.enabled == KINDS
+    assert MVP.episode_duration_s == FULL.episode_duration_s == (5.0, 20.0)
+    for bad in ("teleport", "conf_inflation"):  # optional study types are not implemented
+        with pytest.raises(ValueError):
+            replace(MVP, enabled=(bad,))
     with pytest.raises(ValueError):
-        replace(MVP, enabled=("teleport",))
+        replace(FULL, replay=A.ReplayConfig(delay_s=(1.0, 3.0)))
     with pytest.raises(ValueError):
         replace(MVP, variant_mix={"naive": 0.0})
 
@@ -460,6 +492,184 @@ def test_stealthy_offset_drifts_at_0_2_to_1_m_s_up_to_5_m() -> None:
     assert saw_cap
 
 
+# ---------------------------------------------------------------- drop
+
+
+def test_naive_drop_removes_the_nearest_object_in_every_window_message() -> None:
+    for seed in range(8):
+        tx, _, out, log, _ = run(config("drop", "naive"), seed=seed)
+        before = rows_by_key(tx["cpm_objects_tx"])
+        h = headers(tx["cpm_messages_tx"])
+        assert {e["local_object_id"] for e in log} == {3}  # pedestrian at 16.2 m is nearest
+        e0 = log[0]
+        window = [m for m, hd in h.items() if hd["station_id"] == ATT
+                  and e0["t_start_ms"] <= hd["t_gen_ms"] <= e0["t_end_ms"]]  # fmt: skip
+        assert [e["msg_id"] for e in log] == [m for m in window if (m, 3) in before]
+        after = rows_by_key(out["cpm_objects_tx"])
+        assert all((m, 3) not in after for m in window)
+
+
+def test_stealthy_drop_only_where_the_sender_sees_less_than_70_percent() -> None:
+    dropped_lids = set()
+    for seed in range(12):
+        tx, truth, out, log, _ = run(config("drop", "stealthy"), seed=seed)
+        vis = {(r["station_id"], r["t_ms"], r["source_actor_id"]): r["visible_frac"]
+               for r in truth["sensor_detections"].to_pylist()}  # fmt: skip
+        h = headers(tx["cpm_messages_tx"])
+        after = rows_by_key(out["cpm_objects_tx"])
+        for e in log:
+            t = h[e["msg_id"]]["t_gen_ms"]
+            expected = vis.get((ATT, t, e["target_actor_id"]), 0.0)
+            assert expected < 0.7 and json.loads(e["params_json"])["visible_frac"] == expected
+            dropped_lids.add(e["local_object_id"])
+        lid = log[0]["local_object_id"]
+        e0 = log[0]
+        for m, hd in h.items():  # well-seen reports of the target stay
+            t = hd["t_gen_ms"]
+            if hd["station_id"] == ATT and e0["t_start_ms"] <= t <= e0["t_end_ms"]:
+                if vis.get((ATT, t, f"actor_{ATT}_{lid}"), 0.0) >= 0.7 and (m, lid) in rows_by_key(
+                        tx["cpm_objects_tx"]):  # fmt: skip
+                    assert (m, lid) in after
+    assert dropped_lids <= {1, 3, 4} and 2 not in dropped_lids
+
+
+# ---------------------------------------------------------------- vel_tamper
+
+
+def tampered(tx, out, log):
+    before, after = rows_by_key(tx["cpm_objects_tx"]), rows_by_key(out["cpm_objects_tx"])
+    h = headers(out["cpm_messages_tx"])
+    return [(h[e["msg_id"]]["t_gen_ms"], before[k], after[k], json.loads(e["params_json"]))
+            for e in log for k in [(e["msg_id"], e["local_object_id"])]]  # fmt: skip
+
+
+def test_naive_vel_tamper_doubles_or_reverses_velocity_only() -> None:
+    modes = set()
+    for seed in range(10):
+        tx, _, out, log, _ = run(config("vel_tamper", "naive"), seed=seed)
+        rows = tampered(tx, out, log)
+        mode = {p["mode"] for *_, p in rows}
+        assert len(mode) == 1
+        factor = 2.0 if mode == {"double"} else -1.0
+        modes |= mode
+        for _, b, a, _ in rows:
+            assert (a["vx"], a["vy"]) == (quantise_velocity(factor * b["vx"]),
+                                          quantise_velocity(factor * b["vy"]))  # fmt: skip
+            assert (a["dx"], a["dy"]) == (b["dx"], b["dy"])
+    assert modes == {"double", "reverse"}
+
+
+def test_stealthy_vel_tamper_is_bounded_ramped_and_position_consistent() -> None:
+    lim, vt = FULL.classes, FULL.vel_tamper
+    for seed in range(12):
+        tx, _, out, log, _ = run(config("vel_tamper", "stealthy", episode_duration_s=(15.0, 15.0)),
+                                 seed=seed)  # fmt: skip
+        rows = tampered(tx, out, log)
+        assert rows, seed
+        cls = rows[0][1]["cls"]
+        key = A.CLASS_KEYS[cls]
+        bias = rows[0][3]["bias_m_s"]
+        assert 1.0 <= bias <= 3.0
+        ramp = vt.stealthy_ramp_frac * lim.accel_m_s2[key]
+        lid, e0 = log[0]["local_object_id"], log[0]
+        genuine = rows_by_key(tx["cpm_objects_tx"])
+        t0 = min(hd["t_gen_ms"] for m, hd in headers(tx["cpm_messages_tx"]).items()
+                 if hd["station_id"] == ATT and (m, lid) in genuine
+                 and e0["t_start_ms"] <= hd["t_gen_ms"] <= e0["t_end_ms"])  # fmt: skip
+        u0 = None
+        prev = None
+        for t, b, a, _ in rows:
+            dv = np.array([a["vx"] - b["vx"], a["vy"] - b["vy"]])
+            assert math.hypot(a["vx"], a["vy"]) <= lim.speed_m_s[key] + 0.02
+            assert np.linalg.norm(dv) <= 3.0 + 0.02
+            expected_b, integral = A._bias_offset(bias, ramp, (t - t0) / 1000)
+            assert abs(np.linalg.norm(dv) - expected_b) <= 0.02
+            if np.linalg.norm(dv) > 0.1:
+                u = dv / np.linalg.norm(dv)
+                u0 = u if u0 is None else u0
+                assert np.dot(u, u0) > 0.999  # fixed direction along the initial motion
+                off = math.hypot(a["dx"] - b["dx"], a["dy"] - b["dy"])
+                assert abs(off - integral) <= 0.015  # position integrates the false velocity
+            if prev is not None:  # the tampering adds at most the ramp acceleration
+                dt = (t - prev[0]) / 1000
+                assert np.linalg.norm(dv - prev[1]) <= ramp * dt + 0.03
+            prev = (t, dv)
+        v0 = np.array([rows[0][1]["vx"], rows[0][1]["vy"]])
+        assert abs(abs(np.dot(u0, v0 / np.linalg.norm(v0))) - 1.0) < 1e-3
+
+
+def test_stealthy_bias_never_raises_speed_above_class_bound_or_genuine_speed() -> None:
+    u = np.array([1.0, 0.0])
+    for v, cap in (((10.0, 0.0), 12.0), ((0.0, 5.0), 6.0), ((-3.0, 0.0), 2.0), ((30.0, 0.0), 30.0)):
+        v = np.array(v)
+        b = A._bias_room(v, u, max(cap, float(np.hypot(*v))))
+        assert b >= 0 and np.hypot(*(v + b * u)) <= max(cap, np.hypot(*v)) + 1e-9
+    assert A._bias_room(np.array([10.0, 0.0]), u, 12.0) == pytest.approx(2.0)
+    assert A._bias_room(np.array([30.0, 0.0]), u, 30.0) == pytest.approx(0.0)
+    assert A._bias_room(np.array([-3.0, 0.0]), u, 3.0) == pytest.approx(6.0)  # through zero
+
+
+# ---------------------------------------------------------------- class_flip
+
+
+def test_naive_class_flip_swaps_car_and_pedestrian_and_conforms_null_pattern() -> None:
+    seen = set()
+    for seed in range(10):
+        tx, _, out, log, _ = run(config("class_flip", "naive"), seed=seed)
+        for _, b, a, p in tampered(tx, out, log):
+            assert {b["cls"], a["cls"]} == {CAR, PED} and (p["from_cls"], p["to_cls"]) == (
+                b["cls"], a["cls"])
+            assert a["cls_conf"] == b["cls_conf"]
+            assert (a["vx"] is None) == (a["cls"] == PED)  # genuine pedestrians carry no velocity
+            seen.add((b["cls"], a["cls"]))
+    assert seen == {(CAR, PED), (PED, CAR)}
+
+
+def test_stealthy_class_flip_uses_pedestrian_cyclist_with_plausible_confidence() -> None:
+    for seed in range(6):
+        tx, _, out, log, _ = run(config("class_flip", "stealthy"), seed=seed)
+        confs = {r["cls_conf"] for r in tx["cpm_objects_tx"].to_pylist()}
+        rows = tampered(tx, out, log)
+        assert rows
+        for _, b, a, _ in rows:
+            assert (b["cls"], a["cls"]) == (PED, CYC)
+            assert a["cls_conf"] in confs
+            assert a["vx"] is not None  # no genuine cyclist: the run's dominant pattern applies
+
+
+# ---------------------------------------------------------------- replay
+
+
+@pytest.mark.parametrize("variant", ["naive", "stealthy"])
+def test_replay_resends_old_object_states_at_their_old_positions(variant: str) -> None:
+    for seed in range(6):
+        tx, _, out, log, _ = run(config("replay", variant), seed=seed)
+        h0 = headers(tx["cpm_messages_tx"])
+        before = rows_by_key(tx["cpm_objects_tx"])
+        after = rows_by_key(out["cpm_objects_tx"])
+        delays = {json.loads(e["params_json"])["delay_ms"] for e in log}
+        for m in {e["msg_id"] for e in log}:
+            p = [json.loads(e["params_json"]) for e in log if e["msg_id"] == m][0]
+            old = p["source_msg_id"]
+            assert 2000 <= p["delay_ms"] <= 5000 + 200
+            hm, ho = h0[m], h0[old]
+            assert hm["t_gen_ms"] - ho["t_gen_ms"] == p["delay_ms"] and ho["station_id"] == ATT
+            old_objs = {lid: r for (mm, lid), r in before.items() if mm == old}
+            new_objs = {lid: r for (mm, lid), r in after.items() if mm == m}
+            assert set(new_objs) == set(old_objs)
+            for lid, r in new_objs.items():
+                o = old_objs[lid]
+                assert abs(hm["ref_x"] + r["dx"] - ho["ref_x"] - o["dx"]) < 0.006
+                assert abs(hm["ref_y"] + r["dy"] - ho["ref_y"] - o["dy"]) < 0.006
+                assert (r["vx"], r["cls"], r["sigma_x"]) == (o["vx"], o["cls"], o["sigma_x"])
+                if variant == "naive":
+                    assert (r["t_meas_ms"], r["age_ms"]) == (o["t_meas_ms"], o["age_ms"])
+                else:
+                    assert r["t_meas_ms"] == hm["t_gen_ms"]
+                    assert r["age_ms"] == o["age_ms"] + p["delay_ms"]
+        assert len(delays) <= 2  # one delay per episode, up to the 200 ms message spacing
+
+
 # ---------------------------------------------------------------- pipeline (SUMO)
 
 
@@ -477,7 +687,10 @@ def check_attacked_run(run_dir) -> dict:
         assert h[e["msg_id"]]["station_id"] == e["attacker_station_id"]
         assert e["t_start_ms"] <= h[e["msg_id"]]["t_gen_ms"] <= e["t_end_ms"]
     patterns: dict[int, set] = {}
-    edited = {(e["msg_id"], e["local_object_id"]) for e in log}
+    edited = {(e["msg_id"], e["local_object_id"]) for e in log if e["op"] != "drop"}
+    for e in log:
+        if e["op"] == "drop":
+            assert (e["msg_id"], e["local_object_id"]) not in objs or e["attack_type"] == "replay"
     for k, r in objs.items():
         if k not in edited:
             patterns.setdefault(r["cls"], set()).add(A._pattern(r))
@@ -537,3 +750,14 @@ def test_gyrovia_120s_mvp_attacks(tmp_path) -> None:
             t = h[e["msg_id"]]["t_gen_ms"]
             ts = busy.get((e["attacker_station_id"], e["local_object_id"]), [])
             assert all(abs(x - t) > A.ID_GUARD_MS for x in ts)
+
+
+@pytest.mark.sumo
+@pytest.mark.slow
+def test_gyrovia_120s_full_attacks(tmp_path) -> None:
+    cfg = load_scenario(REPO_ROOT / "configs/scenarios/gyrovia_default.yaml")
+    run_dir, summary = A.generate(cfg, load_suite(SENSOR_CONFIG_DIR / "suites.yaml"),
+                                  load_tracker_config(), A.load_messages_config(), FULL, tmp_path)
+    res = check_attacked_run(run_dir)
+    print(json.dumps(summary["attacks"], indent=1))
+    assert res["log"]

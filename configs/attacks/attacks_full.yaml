@@ -1,0 +1,56 @@
+# M1-5 attack injection, all six contract attack types. See exfmd/sim/attacks.py.
+# Attackers are the stations with truth_actors.is_attacker (set by the scenario attacker_share).
+# Units: m, s, m/s, m/s^2, deg where named.
+enabled: [ghost, pos_offset, drop, vel_tamper, class_flip, replay]  # drawn uniformly per episode
+variant_mix:                       # probability weights of the two variants
+  naive: 0.5
+  stealthy: 0.5
+episodes_per_attacker: 3
+episode_duration_s: [5.0, 20.0]    # uniform, on the 100 ms grid
+min_gap_s: 5.0                     # between two episodes of one attacker
+min_active_s: 2.0                 # onset leaves at least this much of the attacker window
+max_schedule_tries: 100            # onset rejection sampling; an unplaceable episode is skipped
+
+classes:                           # plausible kinematics per class
+  speed_m_s: {pedestrian: 2.0, cyclist: 7.0, car: 36.0, truck_bus: 25.0}
+  accel_m_s2: {pedestrian: 1.5, cyclist: 2.0, car: 3.0, truck_bus: 1.5}
+  lat_accel_m_s2: 2.5
+
+ghost:
+  naive_ahead_m: [10.0, 60.0]      # distance ahead, inside a random declared FoV
+  naive_speed_factor: 1.5          # initial speed uniform up to this x class maximum
+  naive_walk_m_s2: 3.0             # velocity random walk, std per axis per sqrt(s)
+  naive_sigma_m: 0.5               # fixed declared sigmas of a naive ghost
+  naive_sigma_m_s: 0.5
+  naive_cls_conf: 0.9
+  stealthy_edge_m: 10.0            # birth band inside the declared range ...
+  stealthy_edge_deg: 5.0           # ... or inside the declared angular FoV border
+  stealthy_truck_share: 0.1        # otherwise a car
+  stealthy_speed_frac: [0.5, 1.0]  # target speed, fraction of min(lane limit, class max)
+  stealthy_accel_frac: 0.6         # longitudinal acceleration used, fraction of class bound
+  stealthy_jerk_m_s3: 1.0
+  stealthy_retarget_s: [3.0, 8.0]  # time between target-speed changes
+  stealthy_clearance_m: 5.0        # birth at least this far from genuine objects
+  stealthy_lookahead_m: 15.0       # the lane 15 m ahead must still be inside the FoV
+  stealthy_tries: 200
+  stealthy_coast_ms: 1000          # kept this long outside the FoV (tracker max_missed_ms)
+
+pos_offset:
+  naive_offset_m: [10.0, 50.0]     # constant offset, random direction
+  stealthy_rate_m_s: [0.2, 1.0]    # drift rate from the episode onset, random direction
+  stealthy_max_m: 5.0              # drift cap
+
+drop:
+  stealthy_visible_frac: 0.7       # stealthy drops only while the sender sees < 70 % of it
+
+vel_tamper:
+  naive_modes: [double, reverse]   # x2 or reversed velocity
+  stealthy_bias_m_s: [1.0, 3.0]    # additive bias along/against the motion, position integrated
+  stealthy_ramp_frac: 0.5          # bias ramps in at this fraction of the class accel bound
+
+class_flip:
+  naive_pair: [car, pedestrian]
+  stealthy_pair: [pedestrian, cyclist]
+
+replay:
+  delay_s: [2.0, 5.0]              # age of the replayed message (>= 2 s)
